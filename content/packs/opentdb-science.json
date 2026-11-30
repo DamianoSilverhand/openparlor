@@ -1,0 +1,2037 @@
+{
+  "type": "quiz",
+  "id": "opentdb-science",
+  "addTo": "science",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 17, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "The French scientists Louis Pasteur and Émile Roux developed the first rabies vaccination in 1885.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following plastic is commonly used for window frames, gutters and drain pipes?",
+      "a": "Polyvinylchloride (PVC)",
+      "w": [
+        "Polyethylene (PE)",
+        "Polypropylene (PP)",
+        "Polystyrene (PS)"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What did Gregory Mendel use to test genetic crossovers?",
+      "a": "Peas",
+      "w": [
+        "Cats",
+        "Flowers",
+        "Parrots"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+      "a": "Uranus",
+      "w": [
+        "Jupiter",
+        "Venus",
+        "Neptune"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Burning which of these metals will produce a bright white flame?",
+      "a": "Magnesium",
+      "w": [
+        "Copper",
+        "Lithium",
+        "Lead"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Apollo mission was the first one to land on the Moon?",
+      "a": "Apollo 11",
+      "w": [
+        "Apollo 10",
+        "Apollo 9",
+        "Apollo 13"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which part of the body does glaucoma affect?",
+      "a": "Eyes",
+      "w": [
+        "Throat",
+        "Stomach",
+        "Blood"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is the gluteus maximus muscle?",
+      "a": "Bottom",
+      "w": [
+        "Arm",
+        "Head",
+        "Chest"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the chemical formula for water?",
+      "a": "H2O",
+      "w": [
+        "CO2",
+        "H2O2",
+        "CH4"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many legs is it biologically impossible for a centipede to have?",
+      "a": "100",
+      "w": [
+        "26",
+        "50",
+        "74"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which NASA Space Shuttle broke apart during atmospheric re-entry on February 1, 2003?",
+      "a": "Columbia",
+      "w": [
+        "Challenger",
+        "Discovery",
+        "Endeavour"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Swiss psychologist is synonymous with the concepts of introvert and extrovert personalities?",
+      "a": "Carl Jung",
+      "w": [
+        "Jean Piaget",
+        "Alice Miller",
+        "Hermann Rorschach"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The medical term for the belly button is which of the following?",
+      "a": "Umbilicus",
+      "w": [
+        "Nevus",
+        "Nares",
+        "Paxillus"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many pairs of chromosomes are in most human body cells?",
+      "a": "23",
+      "w": [
+        "21",
+        "22",
+        "24"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first living creature in space?",
+      "a": "Fruit Flies",
+      "w": [
+        "Monkey",
+        "Dog",
+        "Mouse"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are human nails made of?",
+      "a": "Keratin",
+      "w": [
+        "Bone",
+        "Chitin",
+        "Calcium"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Alzheimer's disease primarily affects which part of the human body?",
+      "a": "Brain",
+      "w": [
+        "Lungs",
+        "Skin",
+        "Heart"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many laws of thermodynamics are there?",
+      "a": "Four",
+      "w": [
+        "Three",
+        "Two",
+        "Five"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "About how hot can the core of the Sun get?",
+      "a": "About 15 million °C",
+      "w": [
+        "About 1 million °C",
+        "About 4 billion °C",
+        "About 5,000 °C"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which moon is the only satellite in our solar system to possess a dense atmosphere?",
+      "a": "Titan",
+      "w": [
+        "Europa",
+        "Miranda",
+        "Callisto"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Male pandas do handstands while urinating on trees.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is isobutylphenylpropanoic acid more commonly known as?",
+      "a": "Ibuprofen",
+      "w": [
+        "Morphine",
+        "Ketamine",
+        "Aspirin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A person can get sunburned on a cloudy day.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The shape of the Earth is a perfect sphere.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the unit of electrical capacitance?",
+      "a": "Farad",
+      "w": [
+        "Gauss",
+        "Henry",
+        "Watt"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many types of quarks are there in the standard model of physics?",
+      "a": "6",
+      "w": [
+        "2",
+        "3",
+        "4"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the study of the cells and tissues of plants and animals?",
+      "a": "Histology",
+      "w": [
+        "Microbiology",
+        "Anatomy",
+        "Biochemistry"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Hippopotomonstrosesquippedaliophobia is the irrational fear of long words.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where did the dog breed \"Chihuahua\" originate?",
+      "a": "Mexico",
+      "w": [
+        "France",
+        "Spain",
+        "Russia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which element has the chemical symbol 'Fe'?",
+      "a": "Iron",
+      "w": [
+        "Gold",
+        "Silver",
+        "Tin"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which scientific unit is named after an Italian nobleman?",
+      "a": "Volt",
+      "w": [
+        "Pascal",
+        "Ohm",
+        "Hertz"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A defibrillator is used to start up a heartbeat once a heart has stopped beating.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these choices is not one of the phases of mitosis?",
+      "a": "Diplophase",
+      "w": [
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Myopia is the scientific term for which condition?",
+      "a": "Shortsightedness",
+      "w": [
+        "Farsightedness",
+        "Double Vision",
+        "Clouded Vision"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is the male pollen-producing reproductive part of a flower?",
+      "a": "Stamen",
+      "w": [
+        "Sepal",
+        "Pistil",
+        "Petal"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the standard SI unit for electric current?",
+      "a": "Ampere",
+      "w": [
+        "Volt",
+        "Ohm",
+        "Watt"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What produces the green colour of most plant leaves?",
+      "a": "Chlorophyll",
+      "w": [
+        "Light refraction",
+        "Natural pigments",
+        "UV radiation"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In human biology, a circadian rhythm lasts roughly how many hours?",
+      "a": "24",
+      "w": [
+        "8",
+        "16",
+        "32"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The medial meniscus forms which part of what joint in the human body?",
+      "a": "Knee",
+      "w": [
+        "Elbow",
+        "Ankle",
+        "Shoulder"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Tetsuya Fujita was a scientist that developed the scale for which natural disaster?",
+      "a": "Tornadoes",
+      "w": [
+        "Hurricanes",
+        "Earthquakes",
+        "Volcanoes"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which major extinction event was caused by an asteroid collision and eliminated the majority of non-avian dinosaurs?",
+      "a": "Cretaceous-Paleogene",
+      "w": [
+        "Triassic–Jurassic",
+        "Permian–Triassic",
+        "Ordovician–Silurian"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is an example of a bacterial pathogen?",
+      "a": "Cholera",
+      "w": [
+        "Measles",
+        "AIDS",
+        "Ringworm"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is the most abundant element in the universe?",
+      "a": "Hydrogen",
+      "w": [
+        "Helium",
+        "Lithium",
+        "Oxygen"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which psychological term refers to the stress of holding contrasting beliefs?",
+      "a": "Cognitive Dissonance",
+      "w": [
+        "Flip-Flop Syndrome",
+        "Split-Brain",
+        "Blind Sight"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which type of rock is created by intense heat AND pressure?",
+      "a": "Metamorphic",
+      "w": [
+        "Sedimentary",
+        "Igneous",
+        "Diamond"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "If you planted the seeds of Quercus robur what would grow?",
+      "a": "Trees",
+      "w": [
+        "Flowers",
+        "Vegtables",
+        "Grains"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which chemical element has the lowest boiling point?",
+      "a": "Helium",
+      "w": [
+        "Hydrogen",
+        "Neon",
+        "Nitrogen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+      "a": "Mars",
+      "w": [
+        "Saturn",
+        "Jupiter",
+        "Venus"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following blood vessels carries deoxygenated blood?",
+      "a": "Pulmonary Artery",
+      "w": [
+        "Pulmonary Vein",
+        "Aorta",
+        "Coronary Artery"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What mineral has the lowest number on the Mohs scale?",
+      "a": "Talc",
+      "w": [
+        "Quartz",
+        "Diamond",
+        "Gypsum"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How much radiation does a banana emit?",
+      "a": "0.1 Microsievert",
+      "w": [
+        "0.3 Microsievert",
+        "0.5 Microsievert",
+        "0.7 Microsievert"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Water always boils at 100°C, 212°F, 373.15K, no matter where you are.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many baby/milk teeth does a human child have in total?",
+      "a": "20",
+      "w": [
+        "10",
+        "15",
+        "25"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these needs is highest in Maslow's hierarchy of needs?",
+      "a": "Esteem",
+      "w": [
+        "Love",
+        "Safety",
+        "Physiological"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "An organism described as \"heliotropic\" has a tendancy to move towards which of these things?",
+      "a": "Light",
+      "w": [
+        "Water",
+        "Trees",
+        "Pollen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the colour of unoxidized blood?",
+      "a": "Red",
+      "w": [
+        "Blue",
+        "Purple",
+        "Green"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does the letter 'S' stand for in 'NASA'?",
+      "a": "Space",
+      "w": [
+        "Science",
+        "Society",
+        "Star"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Doppler effect applies to light.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is not one of the groups on the periodic table?",
+      "a": "Fluorines",
+      "w": [
+        "Alkali Metals",
+        "Halogens",
+        "Noble Gases"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Human cells typically have how many copies of each gene?",
+      "a": "2",
+      "w": [
+        "1",
+        "4",
+        "3"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "An exothermic reaction is a chemical reaction that releases energy by radiating electricity.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following men does not have a chemical element named after him?",
+      "a": "Sir Isaac Newton",
+      "w": [
+        "Albert Einstein",
+        "Niels Bohr",
+        "Enrico Fermi"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 'Islets of Langerhans' is found in which human organ?",
+      "a": "Pancreas",
+      "w": [
+        "Kidney",
+        "Liver",
+        "Brain"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the thin, outermost layer of the Earth?",
+      "a": "Crust",
+      "w": [
+        "Exosphere",
+        "Mantle",
+        "Outer Core"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the unit of electrical inductance?",
+      "a": "Henry",
+      "w": [
+        "Weber",
+        "Coulomb",
+        "Mho"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What lies at the center of our galaxy?",
+      "a": "A black hole",
+      "w": [
+        "A wormhole",
+        "A supernova",
+        "A quasar"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
+      "a": "Cardiopulmonary resuscitation",
+      "w": [
+        "Chronic pain relief",
+        "Cardiac pressure release",
+        "Chest pump routine"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What animal takes part in Schrödinger's most famous thought experiment?",
+      "a": "Cat",
+      "w": [
+        "Dog",
+        "Bat",
+        "Butterfly"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest living organism currently known to man?",
+      "a": "Honey Fungus",
+      "w": [
+        "Blue Whale",
+        "Redwood Tree",
+        "The Coral Reef"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the chemical element Curium named after?",
+      "a": "Marie & Pierre Curie",
+      "w": [
+        "Jacques Curie",
+        "The city of Curitiba",
+        "The Curiosity rover"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "At what depth should you make a decompression stop, or safety stop, on a typical scuba dive?",
+      "a": "15 Feet / 5 Meters",
+      "w": [
+        "25 Feet / 7.5 Meters",
+        "50 Feet / 15 Meters",
+        "75 Feet / 23 Meters"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What common name is given to the medial condition, tibial stress syndrome (MTSS)?",
+      "a": "Shin Splints",
+      "w": [
+        "Tennis Elbow",
+        "Carpal Tunnel",
+        "Housemaid's Knee"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these is scientific term for \"Brain Freeze\"?",
+      "a": "Sphenopalatine Ganglioneuralgia",
+      "w": [
+        "Hyacinthoides Italica",
+        "Amaranthus Retroflexus",
+        "Amblyomma Americanum"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the elemental symbol for mercury?",
+      "a": "Hg",
+      "w": [
+        "Me",
+        "Mc",
+        "Hy"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Approximately how long is a year on Uranus?",
+      "a": "84 Earth years",
+      "w": [
+        "47 Earth years",
+        "62 Earth years",
+        "109 Earth years"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The planet Mars has two moons orbiting it.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Sugar contains fat.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "On the Beaufort Scale of wind force, what wind name is given to number 8?",
+      "a": "Gale",
+      "w": [
+        "Storm",
+        "Hurricane",
+        "Breeze"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the common name of the chemical compound \"dihydrogen monoxide\"?",
+      "a": "Water",
+      "w": [
+        "Methane",
+        "Ammonia",
+        "Laughing Gas"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many objects are equivalent to one mole?",
+      "a": "6.022 x 10^23",
+      "w": [
+        "6.002 x 10^22",
+        "6.022 x 10^22",
+        "6.002 x 10^23"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who made the discovery of X-rays?",
+      "a": "Wilhelm Conrad Röntgen",
+      "w": [
+        "Thomas Alva Edison",
+        "James Watt",
+        "Albert Einstein"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Shrimp can swim backwards.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the hottest planet in the Solar System?",
+      "a": "Venus",
+      "w": [
+        "Mars",
+        "Mercury",
+        "Jupiter"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What term is best associated with Sigmund Freud?",
+      "a": "Psychoanalysis",
+      "w": [
+        "Cognitive-Behavioral Therapy",
+        "Theory of Gravity",
+        "Dialectical Behavior Therapy"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In aeronautics, flaps and slats are used to control what on an aircraft?",
+      "a": "Lift",
+      "w": [
+        "Thrust",
+        "Drag",
+        "Weight"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is radiation measured in?",
+      "a": "Gray",
+      "w": [
+        "Watt",
+        "Decibel",
+        "Kelvin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "An Astronomical Unit is the distance between Earth and the Moon.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The biggest distinction between a eukaryotic cell and a prokaryotic cell is:",
+      "a": "The presence or absence of a nucleus",
+      "w": [
+        "The overall size",
+        "The presence or absence of certain organelles",
+        "The mode of reproduction"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Deuterium is an isotope of which element?",
+      "a": "Hydrogen",
+      "w": [
+        "Nitrogen",
+        "Helium",
+        "Neon"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Rhinoplasty is a surgical procedure on what part of the human body?",
+      "a": "Nose",
+      "w": [
+        "Ears",
+        "Chin",
+        "Neck"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Sun is considered a star.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the chemical formula for ammonia?",
+      "a": "NH3",
+      "w": [
+        "CO2",
+        "NO3",
+        "CH4"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the atomic number of Uranium",
+      "a": "92",
+      "w": [
+        "235",
+        "17",
+        "167"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A comet's gaseous envelope (which creates the tail) is called what?",
+      "a": "The coma",
+      "w": [
+        "The wake",
+        "The backwash",
+        "The ablative"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is a major muscle of the back?",
+      "a": "Trapezius",
+      "w": [
+        "Trapezium",
+        "Trapezoid",
+        "Triquetrum"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the standard SI unit for temperature?",
+      "a": "Kelvin",
+      "w": [
+        "Fahrenheit",
+        "Celsius",
+        "Rankine"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the molecular formula of Glucose?",
+      "a": "C6H12O6",
+      "w": [
+        "C2H4O2",
+        "K+",
+        "CH4"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the medical term for low blood sugar?",
+      "a": "Hypoglycaemia",
+      "w": [
+        "Hypothyroidism",
+        "Hypothermia",
+        "Hypoxia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The human heart has how many chambers?",
+      "a": "4",
+      "w": [
+        "2",
+        "6",
+        "3"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Coulrophobia is the irrational fear of what?",
+      "a": "Clowns",
+      "w": [
+        "Cemeteries",
+        "Needles",
+        "Tunnels"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the standard SI unit for distance?",
+      "a": "Metre",
+      "w": [
+        "Angstrom",
+        "Foot",
+        "Fathom"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which year was Dolly the sheep, the first mammal cloned from an adult cell, born?",
+      "a": "1996",
+      "w": [
+        "2009",
+        "1999",
+        "1985"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which desert is the only desert in the world where the \"Saguaro\" cactus grows indigenously?",
+      "a": "The Sonoran Desert",
+      "w": [
+        "The Gobi Desert",
+        "The Yuma Desert",
+        "The Arabian Desert"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Tachycardia\" or \"Tachyarrhythmia\" refers to a resting heart-rate near or over 100 BPM.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Salt is 100% composed of Sodium.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the most potent toxin known?",
+      "a": "Botulinum toxin",
+      "w": [
+        "Ricin",
+        "Cyanide",
+        "Asbestos"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these elements on the Periodic Table is a Noble Gas?",
+      "a": "Neon",
+      "w": [
+        "Potassium",
+        "Iodine",
+        "Colbalt"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the chemical symbol for lead?",
+      "a": "Pb",
+      "w": [
+        "Ld",
+        "Le",
+        "Pm"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the scientific name for the extinct hominin known as \"Lucy\"?",
+      "a": "Australopithecus Afarensis",
+      "w": [
+        "Australopithecus Africanus",
+        "Australopithecus Architeuthis",
+        "Australopithecus Antaris"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Down Syndrome is usually caused by an extra copy of which chromosome?",
+      "a": "21",
+      "w": [
+        "23",
+        "15",
+        "24"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "About how old is Earth?",
+      "a": "4.5 Billion Years",
+      "w": [
+        "3.5 Billion Years",
+        "2.5 Billion Years",
+        "5.5 Billion Years"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the scientific term for 'taste'?",
+      "a": "Gustatory Perception",
+      "w": [
+        "Olfaction",
+        "Somatosensation",
+        "Auditory Perception"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is used to show that Earth spins on an axis?",
+      "a": "Foucault Pendulum",
+      "w": [
+        "Polaris",
+        "Sundial",
+        "Tectonic Plates"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Folic acid is the synthetic form of which vitamin?",
+      "a": "Vitamin B",
+      "w": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are the smallest blood vessels in the human body?",
+      "a": "Capillaries",
+      "w": [
+        "Arterioles",
+        "Veinules",
+        "Lymphatics"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the speed of light in a vacuum?",
+      "a": "299,792,458 m/s",
+      "w": [
+        "50,461 m/s",
+        "308,215,043 m/s",
+        "751,665,014,151 m/s"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The humerus, paired radius, and ulna come together to form what joint?",
+      "a": "Elbow",
+      "w": [
+        "Knee",
+        "Shoulder",
+        "Ankle"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Psychology is the science of behavior and mind.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Earth revolves around the Sun in one year.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "This element, when overcome with extreme heat and pressure, creates diamonds.",
+      "a": "Carbon",
+      "w": [
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Au on the Periodic Table refers to which element?",
+      "a": "Gold",
+      "w": [
+        "Silver",
+        "Oxygen",
+        "Nickel"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following bones is not in the leg?",
+      "a": "Radius",
+      "w": [
+        "Patella",
+        "Tibia",
+        "Fibula"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the cognitive bias wherein a person with low ability in a particular skill mistake themselves as being superior?",
+      "a": "Dunning-Kruger effect",
+      "w": [
+        "Meyers-Briggs effect",
+        "Müller-Lyer effect",
+        "Freud-Hall effect"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The \"Gympie Stinger\" is the deadliest plant in the world.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Earth and the Moon roughly have the same mass.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does LASER stand for?",
+      "a": "Light amplification by stimulated emission of radiation",
+      "w": [
+        "Lite analysing by stereo ecorazer",
+        "Light amplifier by standby energy of radio",
+        "Life antimatter by standing entry of range"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What causes Lyme disease?",
+      "a": "A bacteria",
+      "w": [
+        "A virus",
+        "A parasitic worm",
+        "An amoeba"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A positron is an antiparticle of a what?",
+      "a": "Electron",
+      "w": [
+        "Neutron",
+        "Proton",
+        "Photon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the chemical symbol for Helium?",
+      "a": "He",
+      "w": [
+        "H",
+        "Hg",
+        "Hs"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "All the following metal elements are liquids at or near room temperature EXCEPT:",
+      "a": "Beryllium",
+      "w": [
+        "Gallium",
+        "Caesium",
+        "Mercury"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "All planets in the Solar System orbit the Sun.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these scientists conducted the Gold Foil Experiment which concluded that atoms are mostly made of empty space?",
+      "a": "Ernest Rutherford",
+      "w": [
+        "Joseph John Thomson",
+        "Archimedes",
+        "Niels Henrik David Bohr"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which element has the atomic number of 7?",
+      "a": "Nitrogen",
+      "w": [
+        "Oxygen",
+        "Hydrogen",
+        "Neon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many protons are in an oxygen atom?",
+      "a": "Eight",
+      "w": [
+        "Four",
+        "Two",
+        "Six"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many teeth does an adult usually have, including wisdom teeth?",
+      "a": "32",
+      "w": [
+        "36",
+        "20",
+        "28"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "An average human can go two weeks without water.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What causes the sound of a heartbeat?",
+      "a": "Closure of the heart valves",
+      "w": [
+        "Contraction of the heart chambers",
+        "Blood exiting the heart",
+        "Relaxation of the heart chambers"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the first element on the periodic table?",
+      "a": "Hydrogen",
+      "w": [
+        "Helium",
+        "Oxygen",
+        "Lithium"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The asteroid belt is located between which two planets?",
+      "a": "Mars and Jupiter",
+      "w": [
+        "Jupiter and Saturn",
+        "Mercury and Venus",
+        "Earth and Mars"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Supermassive Black Hole in the centre of the Milky Way?",
+      "a": "Sagittarius A*",
+      "w": [
+        "Messier 87",
+        "Alpha Centauri",
+        "Andromeda"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who developed the first successful polio vaccine in the 1950s?",
+      "a": "Jonas Salk",
+      "w": [
+        "John F. Enders",
+        "Thomas Weller",
+        "Frederick Robbins"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first organic compound to be synthesized from inorganic compounds?",
+      "a": "Urea",
+      "w": [
+        "Propane",
+        "Ethanol",
+        "Formaldehyde"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is considered classical conditioning?",
+      "a": "Pavlov's dog experiments",
+      "w": [
+        "Skinner box experiment",
+        "Schrödinger's cat experiment",
+        "Harlow’s monkey experiments"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the same in Celsius and Fahrenheit?",
+      "a": "-40",
+      "w": [
+        "32",
+        "-39",
+        "-42"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Coeliac disease affects the heart and stops people from eating meat.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who discovered the Law of Gravity?",
+      "a": "Sir Isaac Newton",
+      "w": [
+        "Galileo Galilei",
+        "Charles Darwin",
+        "Albert Einstein"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where in the human body is the Pineal Gland located?",
+      "a": "Brain",
+      "w": [
+        "Groin",
+        "Chest",
+        "Throat"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is the longest bone in the human body?",
+      "a": "Femur",
+      "w": [
+        "Scapula",
+        "Fibula",
+        "Ulna"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The human right lung has how many lobes?",
+      "a": "3",
+      "w": [
+        "4",
+        "2",
+        "1"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "On the periodic table of elements, what is the symbol for Tin?",
+      "a": "Sn",
+      "w": [
+        "Ti",
+        "Ni",
+        "Na"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the unit of electrical resistance?",
+      "a": "Ohm",
+      "w": [
+        "Mho",
+        "Tesla",
+        "Joule"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The medical condition osteoporosis affects which part of the body?",
+      "a": "Bones",
+      "w": [
+        "Skin",
+        "Brain",
+        "Heart"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Polaris is the brightest star in the northern hemisphere night sky.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The word \"science\" stems from the word \"scire\" meaning what?",
+      "a": "To know",
+      "w": [
+        "To measure",
+        "To live",
+        "To count"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name for the auditory illusion of a note that seems to be rising infinitely?",
+      "a": "Shepard Tone",
+      "w": [
+        "Glissandro Illusion",
+        "Fransen Effect",
+        "McGurck Effect"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the standard SI unit for time?",
+      "a": "Second",
+      "w": [
+        "Minute",
+        "Hour",
+        "Day"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the standard SI unit for luminous intensity?",
+      "a": "Candela",
+      "w": [
+        "Lumen",
+        "Faraday",
+        "Coulomb"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Dry ice is the solid form of what substance?",
+      "a": "Carbon dioxide",
+      "w": [
+        "Nitrogen",
+        "Ammonia",
+        "Oxygen"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Autosomal-dominant Compelling Helio-Ophthalmic Outburst syndrome is the need to do what when seeing the Sun?",
+      "a": "Sneeze",
+      "w": [
+        "Cough",
+        "Yawn",
+        "Hiccup"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the standard SI unit for mass?",
+      "a": "Kilogram",
+      "w": [
+        "Tonne",
+        "Pound",
+        "Gram"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Type 1 diabetes is a result of the liver working improperly.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does DNA stand for?",
+      "a": "Deoxyribonucleic Acid",
+      "w": [
+        "Deoxyribogenetic Acid",
+        "Deoxyribogenetic Atoms",
+        "Detoxic Acid"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The value of one Calorie is different than the value of one calorie.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which continent do sweet potatoes originally come from?",
+      "a": "South America",
+      "w": [
+        "Asia",
+        "Africa",
+        "Europe"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Botanically speaking, which of these fruits is NOT a berry?",
+      "a": "Strawberry",
+      "w": [
+        "Blueberry",
+        "Banana",
+        "Concord Grape"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "An atom contains a nucleus.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is NOT a passive electrical component?",
+      "a": "Transistor",
+      "w": [
+        "Resistor",
+        "Capacitor",
+        "Inductor"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Sound can travel through a vacuum.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How long is a light-year?",
+      "a": "9.461 Trillion Kilometres",
+      "w": [
+        "1 AU",
+        "105.40 Earth-years",
+        "501.2 Million Miles"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What cell organelle is known as \"the powerhouse of the cell?\"",
+      "a": "Mitochondria",
+      "w": [
+        "Nucleus",
+        "Golgi apparatus",
+        "Endoplasmic reticulum"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the lowest layer of the Earth's atmosphere named?",
+      "a": "Troposphere",
+      "w": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "About what percentage of the Earth's surface is water?",
+      "a": "70%",
+      "w": [
+        "30%",
+        "50%",
+        "90%"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How old is the universe?",
+      "a": "13.8 Billion Years",
+      "w": [
+        "4.5 Billion Years",
+        "7.9 Billion Years",
+        "16.2 Billion Years"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which noble gas has the lowest atomic number?",
+      "a": "Helium",
+      "w": [
+        "Neon",
+        "Argon",
+        "Krypton"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What name is given to all baby marsupials?",
+      "a": "Joey",
+      "w": [
+        "Calf",
+        "Pup",
+        "Cub"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the periodic table, Potassium's symbol is the letter K.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the atomic mass of Carbon?",
+      "a": "12",
+      "w": [
+        "14",
+        "16",
+        "10"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Approximately what percentage of Earth's atmosphere is Oxygen?",
+      "a": "21%",
+      "w": [
+        "54%",
+        "78%",
+        "7%"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the scientific name of the knee cap?",
+      "a": "Patella",
+      "w": [
+        "Femur",
+        "Foramen Magnum",
+        "Scapula"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do you study if you are studying entomology?",
+      "a": "Insects",
+      "w": [
+        "Humans",
+        "the Brain",
+        "Fish"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Steel is an alloy of Iron and Carbon.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Sun consists of mostly which two elements?",
+      "a": "Hydrogen & Helium",
+      "w": [
+        "Hydrogen & Nitrogen",
+        "Carbon & Nitrogen",
+        "Carbon & Helium"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Ganymede is the largest moon of which planet?",
+      "a": "Jupiter",
+      "w": [
+        "Uranus",
+        "Neptune",
+        "Mars"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Not including false teeth; A human has two sets of teeth in their lifetime.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?",
+      "a": "Sputnik 1",
+      "w": [
+        "Soyuz 7K-OK",
+        "Zenit-2",
+        "Voskhod 3KV"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "After which Danish city is the 72th element on the periodic table named?",
+      "a": "Copenhagen",
+      "w": [
+        "Odense",
+        "Herning",
+        "Skagen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In quantum physics, which of these theorised sub-atomic particles has yet to be observed?",
+      "a": "Graviton",
+      "w": [
+        "Z boson",
+        "Tau neutrino",
+        "Gluon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the molecular formula of Ozone?",
+      "a": "O3",
+      "w": [
+        "C6H2O6",
+        "N2O",
+        "SO4"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is an alternative name for multiple personality disorder?",
+      "a": "Dissociative identity disorder",
+      "w": [
+        "Body integrity identity disorder",
+        "Identity crisis",
+        "Schizophrenia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many degrees Fahrenheit is 100 degrees Celsius?",
+      "a": "212",
+      "w": [
+        "326",
+        "100",
+        "451"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "type": "quiz",
+  "id": "opentdb-sports",
+  "addTo": "sports",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 21, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "What is the nickname of Northampton town's rugby union club?",
+      "a": "Saints",
+      "w": [
+        "Harlequins",
+        "Saracens",
+        "Wasps"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many league games did Arsenal play unbeaten in the 2003–04 Premier League season?",
+      "a": "38",
+      "w": [
+        "51",
+        "49",
+        "22"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What national team won the first UEFA Nations League?",
+      "a": "Portugal",
+      "w": [
+        "Netherlands",
+        "England",
+        "Switzerland"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "During Wimbledon, spectators in the grounds can buy the tennis balls that have been used in matches.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+      "a": "Italian Grand Prix",
+      "w": [
+        "Japanese Grand Prix",
+        "Monaco Grand Prix",
+        "Brazilian Grand Prix"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who did Steven Gerrard win the Champions League with?",
+      "a": "Liverpool",
+      "w": [
+        "Real Madrid",
+        "Chelsea",
+        "Man City"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the British professional wrestler Shirley Crabtree better known as?",
+      "a": "Big Daddy",
+      "w": [
+        "Giant Haystacks",
+        "Kendo Nagasaki",
+        "Masambula"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country hosted the 2022 FIFA World Cup?",
+      "a": "Qatar",
+      "w": [
+        "USA",
+        "Japan",
+        "Switzerland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many French Open's did Björn Borg win?",
+      "a": "6",
+      "w": [
+        "4",
+        "9",
+        "2"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What team did England beat to win in the 1966 World Cup final?",
+      "a": "West Germany",
+      "w": [
+        "Soviet Union",
+        "Portugal",
+        "Brazil"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Etihad Stadium is the home stadium for which team?",
+      "a": "Manchester City",
+      "w": [
+        "Manchester United",
+        "Arsenal",
+        "Blackpool"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Shaquille O’Neal has only made one three pointer in his career.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which team did England beat in the semi-final on the way to winning the 1966 World Cup?",
+      "a": "Portugal",
+      "w": [
+        "West Germany",
+        "Soviet Union",
+        "Brazil"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is Manchester United's leading appearance maker?",
+      "a": "Ryan Giggs",
+      "w": [
+        "David Beckham",
+        "Wayne Rooney",
+        "Eric Cantona"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where was the Games of the XXII Olympiad held?",
+      "a": "Moscow",
+      "w": [
+        "Barcelona",
+        "Tokyo",
+        "Los Angeles"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
+      "a": "84.39m",
+      "w": [
+        "100m",
+        "100yd",
+        "109.36yd"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what sport is a \"shuttlecock\" used?",
+      "a": "Badminton",
+      "w": [
+        "Table Tennis",
+        "Rugby",
+        "Cricket"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+      "a": "Europe",
+      "w": [
+        "South America",
+        "Africa",
+        "Asia"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these English football clubs is based in Liverpool?",
+      "a": "Everton",
+      "w": [
+        "West Ham United",
+        "Crystal Palace",
+        "Arsenal"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Formula One driver was nicknamed 'The Professor'?",
+      "a": "Alain Prost",
+      "w": [
+        "Ayrton Senna",
+        "Niki Lauda",
+        "Emerson Fittipaldi"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Wilt Chamberlain scored his infamous 100-point-game against the New York Knicks in 1962.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the full name of the footballer \"Cristiano Ronaldo\"?",
+      "a": "Cristiano Ronaldo dos Santos Aveiro",
+      "w": [
+        "Cristiano Ronaldo los Santos Diego",
+        "Cristiano Armando Diego Ronaldo",
+        "Cristiano Luis Armando Ronaldo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the highest belt you can get in Taekwondo?",
+      "a": "Black",
+      "w": [
+        "White",
+        "Red",
+        "Green"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?",
+      "a": "Hammer throw",
+      "w": [
+        "Pole vault",
+        "Long jump",
+        "Shot put"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following Grand Slam tennis tournaments occurs LAST?",
+      "a": "US Open",
+      "w": [
+        "French Open",
+        "Wimbledon",
+        "Australian Open"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+      "a": "American Football",
+      "w": [
+        "Wrestling",
+        "Archery",
+        "Horse-Racing"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?",
+      "a": "13",
+      "w": [
+        "11",
+        "20",
+        "22"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Los Angeles Dodgers were originally from what U.S. city?",
+      "a": "Brooklyn",
+      "w": [
+        "Las Vegas",
+        "Boston",
+        "Seattle"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which NFL team plays for New England?",
+      "a": "Patriots",
+      "w": [
+        "Chiefs",
+        "Dolphins",
+        "49ers"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year was hockey legend Wayne Gretzky born?",
+      "a": "1961",
+      "w": [
+        "1965",
+        "1959",
+        "1963"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is “The Sport of Kings”?",
+      "a": "Horse Racing",
+      "w": [
+        "Chess",
+        "Jousting",
+        "Fencing"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which basketball team has attended the most NBA grand finals?",
+      "a": "Los Angeles Lakers",
+      "w": [
+        "Boston Celtics",
+        "Philadelphia 76ers",
+        "Golden State Warriors"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which English football club has the nickname 'The Foxes'?",
+      "a": "Leicester City",
+      "w": [
+        "Northampton Town",
+        "Bradford City",
+        "West Bromwich Albion"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In association football, or soccer, a corner kick is when the game restarts after someone scores a goal.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which team won 2014 FIFA World Cup in Brazil?",
+      "a": "Germany",
+      "w": [
+        "Argentina",
+        "Brazil",
+        "Netherlands"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which player has scored the most goals in the England Premier League (EPL)?",
+      "a": "Alan Shearer",
+      "w": [
+        "Wayne Rooney",
+        "Lionel Messi",
+        "Didier Drogba"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which African American is in part responsible for integrating Major League baseball?",
+      "a": "Jackie Robinson",
+      "w": [
+        "Curt Flood",
+        "Roy Campanella",
+        "Satchell Paige"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the \"tool\" used to hit the white ball in snooker or billiards?",
+      "a": "Cue",
+      "w": [
+        "Racquet",
+        "Bat",
+        "Mallet"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In a game of snooker, what colour ball is worth 3 points?",
+      "a": "Green",
+      "w": [
+        "Yellow",
+        "Brown",
+        "Blue"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Hockey player Wayne Gretzky was born in what Canadian province?",
+      "a": "Ontario",
+      "w": [
+        "British Columbia",
+        "Quebec",
+        "Alberta"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Skateboarding was included in the 2020 Summer Olympics in Tokyo.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the top scorer of the 2014 FIFA World Cup?",
+      "a": "James Rodríguez",
+      "w": [
+        "Thomas Müller",
+        "Lionel Messi",
+        "Neymar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What sport features the terms love, deuce, match and volley?",
+      "a": "Tennis",
+      "w": [
+        "Cricket",
+        "Basketball",
+        "Curling"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which nation hosted the FIFA World Cup in 2006?",
+      "a": "Germany",
+      "w": [
+        "United Kingdom",
+        "Brazil",
+        "South Africa"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which team has won the most Stanley Cups in the NHL?",
+      "a": "Montreal Canadiens",
+      "w": [
+        "Chicago Blackhawks",
+        "Toronto Maple Leafs",
+        "Detroit Red Wings"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the most common type of pitch thrown by pitchers in baseball?",
+      "a": "Fastball",
+      "w": [
+        "Slowball",
+        "Screwball",
+        "Palmball"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which German sportswear company's logo is the 'Formstripe'?",
+      "a": "Puma",
+      "w": [
+        "Nike",
+        "Adidas",
+        "Reebok"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "At which bridge does the annual Oxford and Cambridge boat race start?",
+      "a": "Putney",
+      "w": [
+        "Hammersmith",
+        "Vauxhall",
+        "Battersea"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country hosted the 2020 Summer Olympics?",
+      "a": "Japan",
+      "w": [
+        "China",
+        "Australia",
+        "Germany"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following sports is not part of the triathlon?",
+      "a": "Horse-Riding",
+      "w": [
+        "Cycling",
+        "Swimming",
+        "Running"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who won the 1998 Daytona 500?",
+      "a": "Dale Earnhardt",
+      "w": [
+        "John Anderson",
+        "Jeff Gordon",
+        "Michael Walltrip"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Sir Donald Bradman's batting average in test matches?",
+      "a": "99.94",
+      "w": [
+        "100",
+        "69.51",
+        "44.78"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is Manchester United's top premier league goal scorer?",
+      "a": "Wayne Rooney",
+      "w": [
+        "Sir Bobby Charlton",
+        "Ryan Giggs",
+        "David Beckham"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who won the 2016 Formula 1 World Driver's Championship?",
+      "a": "Nico Rosberg",
+      "w": [
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Kimi Raikkonen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these teams isn't a member of the NHL's \"Original Six\" era?",
+      "a": "Philadelphia Flyers",
+      "w": [
+        "New York Rangers",
+        "Toronto Maple Leafs",
+        "Boston Bruins"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The song \"Three Lions\" by the Lightning Seeds was made for which major football event in 1996?",
+      "a": "European Championships",
+      "w": [
+        "World Cup",
+        "Champions League",
+        "Confederations Cup"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Edson Arantes do Nascimento is the full name of which legendary football player?",
+      "a": "Pelé",
+      "w": [
+        "Romário",
+        "Zico",
+        "Ronaldinho"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What city did the Lakers represent before relocating to Los Angeles?",
+      "a": "Minneapolis",
+      "w": [
+        "Philadelphia",
+        "Chicago",
+        "San Francisco"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What cricketing term denotes a batsman being dismissed with a score of zero?",
+      "a": "Duck",
+      "w": [
+        "Bye",
+        "Beamer",
+        "Carry"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+      "a": "2009",
+      "w": [
+        "2010",
+        "2007",
+        "2006"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who scored the injury time winning goal in the 1999 UEFA Champions League final between Manchester United and Bayern Munich?",
+      "a": "Ole Gunnar Solskjær",
+      "w": [
+        "Dwight Yorke",
+        "Andy Cole",
+        "David Beckham"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is regarded as the best Romanian footballer of all time?",
+      "a": "Gheorghe Hagi",
+      "w": [
+        "Cristian Chivu",
+        "Nicolae Dobrin",
+        "Gheorghe Popescu"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In golf, what name is given to a hole score of two under par?",
+      "a": "Eagle",
+      "w": [
+        "Birdie",
+        "Bogey",
+        "Albatross"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many scoring zones are there on a conventional dart board?",
+      "a": "82",
+      "w": [
+        "62",
+        "42",
+        "102"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these drivers won the Formula One World Championship seven times?",
+      "a": "Michael Schumacher",
+      "w": [
+        "Ayrton Senna",
+        "Fernando Alonso",
+        "Jim Clark"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In 2008, Usain Bolt set the world record for the 100 meters with one shoelace untied.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country won the 2018 FIFA World Cup hosted in Russia?",
+      "a": "France",
+      "w": [
+        "Croatia",
+        "Belgium",
+        "England"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following player scored a hat-trick during their Manchester United debut?",
+      "a": "Wayne Rooney",
+      "w": [
+        "Cristiano Ronaldo",
+        "Robin Van Persie",
+        "David Beckham"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+      "a": "7 - 1",
+      "w": [
+        "1 - 0",
+        "3 - 2",
+        "2 - 2"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year did Steaua București win the European Cup, actual UEFA Champions League, against FC Barcelona?",
+      "a": "1986",
+      "w": [
+        "1990",
+        "1982",
+        "1989"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what country were the 2014 Winter Olympics held in the town of Sochi?",
+      "a": "Russia",
+      "w": [
+        "South Korea",
+        "Norway",
+        "Canada"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "With which team did Michael Schumacher make his Formula One debut at the 1991 Belgian Grand Prix?",
+      "a": "Jordan",
+      "w": [
+        "Benetton",
+        "Ferrari",
+        "Mercedes"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many times did Martina Navratilova win the Wimbledon Singles Championship?",
+      "a": "Nine",
+      "w": [
+        "Ten",
+        "Seven",
+        "Eight"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these NHL teams originally played in Atlanta?",
+      "a": "Calgary Flames",
+      "w": [
+        "St. Louis Blues",
+        "Minnesota Wild",
+        "Vancouver Canucks"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these European cities was the first to host the modern Summer Olympic Games three times?",
+      "a": "London",
+      "w": [
+        "Paris",
+        "Athens",
+        "Rome"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who has played the most tournaments in the German national soccer team?",
+      "a": "Lothar Matthäus",
+      "w": [
+        "Miroslav Klose",
+        "Philipp Lahm",
+        "Oliver Kahn"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+      "a": "Roger Federer",
+      "w": [
+        "Bill Tilden",
+        "Boris Becker",
+        "Pete Sampras"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Soccer player Cristiano Ronaldo opened a museum dedicated to himself.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+      "a": "Leicester City",
+      "w": [
+        "Tottenham Hotspur",
+        "Watford",
+        "Stoke City"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+      "a": "India",
+      "w": [
+        "Australia",
+        "Turkey",
+        "Cambodia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which darts player has won the most World Championship titles?",
+      "a": "Phil Taylor",
+      "w": [
+        "Michael van Gerwen",
+        "Raymond van Barneveld",
+        "Eric Bristow"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What tool lends it's name to a last-stone advantage in an end in Curling?",
+      "a": "Hammer",
+      "w": [
+        "Wrench",
+        "Drill",
+        "Screwdriver"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Tennis was once known as Racquetball.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which city features all of their professional sports teams' jersey's with the same color scheme?",
+      "a": "Pittsburgh",
+      "w": [
+        "New York",
+        "Seattle",
+        "Tampa Bay"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A stimpmeter measures the speed of a ball over what surface?",
+      "a": "Golf Putting Green",
+      "w": [
+        "Football Pitch",
+        "Cricket Outfield",
+        "Pinball Table"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which year was the first official international football match played?",
+      "a": "1872",
+      "w": [
+        "1880",
+        "1863",
+        "1865"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which city did the former NHL team \"The Nordiques\" originiate from?",
+      "a": "Quebec City",
+      "w": [
+        "Houston",
+        "Montreal",
+        "New York"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which English football team is nicknamed 'The Tigers'?",
+      "a": "Hull City",
+      "w": [
+        "Cardiff City",
+        "Bristol City",
+        "Manchester City"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Stadium of Light\" is the home stadium for which soccer team?",
+      "a": "Sunderland FC",
+      "w": [
+        "Barcelona FC",
+        "Paris Saints-Germain",
+        "Manchester United"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which portuguese island is soccer player Cristiano Ronaldo from?",
+      "a": "Madeira",
+      "w": [
+        "Terceira",
+        "Santa Maria",
+        "Porto Santo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of Manchester United's home stadium?",
+      "a": "Old Trafford",
+      "w": [
+        "Anfield",
+        "City of Manchester Stadium",
+        "St James Park"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What national team won the 2016 edition of UEFA European Championship?",
+      "a": "Portugal",
+      "w": [
+        "France",
+        "Germany",
+        "England"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In bowling, what is the term used for getting three consecutive strikes?",
+      "a": "Turkey",
+      "w": [
+        "Flamingo",
+        "Birdie",
+        "Eagle"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}

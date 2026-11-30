@@ -1,0 +1,2885 @@
+{
+  "type": "quiz",
+  "id": "opentdb-geography",
+  "addTo": "geography",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 22, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "Which country has the largest Muslim population?",
+      "a": "Indonesia",
+      "w": [
+        "Pakistan",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which city is the capital of Michigan?",
+      "a": "Lansing",
+      "w": [
+        "Kalamazoo",
+        "Ann Arbor",
+        "Detroit"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A lion brandishing a sword is depicted on the national flag of which country?",
+      "a": "Sri Lanka",
+      "w": [
+        "Albania",
+        "Zambia",
+        "Moldova"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country does Austria not border?",
+      "a": "France",
+      "w": [
+        "Slovenia",
+        "Switzerland",
+        "Slovakia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What name was historically used for the Turkish city currently known as Istanbul?",
+      "a": "Constantinople",
+      "w": [
+        "Hüdavendigar",
+        "Söğüt",
+        "Adrianople"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Africa is a country.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Into which body of water does the Jordan River flow?",
+      "a": "Dead Sea",
+      "w": [
+        "Aral Sea",
+        "Caspian Sea",
+        "Salton Sea"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which ocean is the Réunion island?",
+      "a": "Indian Ocean",
+      "w": [
+        "Atlantic Ocean",
+        "South Pacific Ocean",
+        "North Pacific Ocean"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "All of the following countries have official claims to territory in Antartica EXCEPT:",
+      "a": "United States",
+      "w": [
+        "Australia",
+        "Chile",
+        "Norway"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Canada's largest island?",
+      "a": "Baffin Island",
+      "w": [
+        "Prince Edward Island",
+        "Vancouver Island",
+        "Newfoundland"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following countries is an island?",
+      "a": "Cyprus",
+      "w": [
+        "Azerbaijan",
+        "El Salvador",
+        "Djibouti"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these countries is NOT located in Africa?",
+      "a": "Suriname",
+      "w": [
+        "Burkina Faso",
+        "Mozambique",
+        "Algeria"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Capital of the United States?",
+      "a": "Washington, D.C.",
+      "w": [
+        "Los Angeles, CA",
+        "New York City, NY",
+        "Houston, TX"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest country in the world ?",
+      "a": "Russian Federation",
+      "w": [
+        "China",
+        "Canada",
+        "Brazil"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which stretch of water connects the Atlantic Ocean to the Mediterranean Sea?",
+      "a": "Strait of Gibraltar",
+      "w": [
+        "Gibraltar Way",
+        "Spanish Straits",
+        "Channelle de Tangiers"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the peninsula containing Spain and Portugal?",
+      "a": "Iberian Peninsula",
+      "w": [
+        "European Peninsula",
+        "Peloponnesian Peninsula",
+        "Scandinavian Peninsula"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Canada's smallest province?",
+      "a": "Prince Edward Island",
+      "w": [
+        "New Brunswick",
+        "Nova Scotia",
+        "Yukon"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Peru?",
+      "a": "Lima",
+      "w": [
+        "Santiago",
+        "Montevideo",
+        "Buenos Aires"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The flag of South Africa features 7 colours.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Mongolia\" was a part of the now non-existent U.S.S.R.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is the city of Haarlem located?",
+      "a": "The Netherlands",
+      "w": [
+        "Germany",
+        "United States",
+        "Switzerland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which ocean borders the west coast of the United States?",
+      "a": "Pacific",
+      "w": [
+        "Atlantic",
+        "Indian",
+        "Arctic"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Jamaica?",
+      "a": "Kingston",
+      "w": [
+        "San Juan",
+        "Port-au-Prince",
+        "Bridgetown"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "California is larger than Japan.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What North American tourist attraction is served by the \"Maid of the Mist\" tour company?",
+      "a": "Niagara Falls",
+      "w": [
+        "Whistler, British Columbia",
+        "Disney World",
+        "Yosemite National Park"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country was NOT formerly part of Yugoslavia?",
+      "a": "Albania",
+      "w": [
+        "Croatia",
+        "Serbia",
+        "Macedonia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many time zones are in Russia?",
+      "a": "11",
+      "w": [
+        "8",
+        "5",
+        "2"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "St. Louis is the capital of the US State Missouri.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Nova Scotia is on the east coast of Canada.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Greenland is a part of which kingdom?",
+      "a": "Denmark",
+      "w": [
+        "Sweden",
+        "Norway",
+        "United Kingdom"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Polish city known to Germans as Danzig?",
+      "a": "Gdańsk",
+      "w": [
+        "Warsaw",
+        "Zakopane",
+        "Poznań"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "If soccer is called football in England, what is American football called in England?",
+      "a": "American football",
+      "w": [
+        "Combball",
+        "Handball",
+        "Touchdown"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Spain?",
+      "a": "Madrid",
+      "w": [
+        "Barcelona",
+        "Sevilla",
+        "Toledo"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Principality of Sealand is an unrecognized micronation off the coast of what country?",
+      "a": "The United Kingdom",
+      "w": [
+        "Japan",
+        "Austrailia",
+        "Argentina"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Lithuania?",
+      "a": "Vilnius",
+      "w": [
+        "Tallinn",
+        "Helsinki",
+        "Riga"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Vatican City, the smallest country in the world, is fully enclosed by which country?",
+      "a": "Italy",
+      "w": [
+        "France",
+        "Spain",
+        "Germany"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the fifth largest country by area?",
+      "a": "Brazil",
+      "w": [
+        "United States",
+        "Australia",
+        "India"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the only nation that borders both Uruguay and Venezuela?",
+      "a": "Brazil",
+      "w": [
+        "Mexico",
+        "Chile",
+        "Panama"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The formerly East-Prussian city of Königsberg is known as which Russian City today?",
+      "a": "Kaliningrad",
+      "w": [
+        "Kazan",
+        "Kursk",
+        "Krasnodar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which country is the city of Rio de Janeiro?",
+      "a": "Brazil",
+      "w": [
+        "Peru",
+        "Chile",
+        "Venezuela"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country was NOT part of the Soviet Union?",
+      "a": "Romania",
+      "w": [
+        "Turkmenistan",
+        "Belarus",
+        "Tajikistan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Toronto is the capital city of the North American country of Canada.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Southeast Asian island of Borneo is politically divided among 3 countries.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of New Zealand's indigenous people?",
+      "a": "Maori",
+      "w": [
+        "Vikings",
+        "Polynesians",
+        "Samoans"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many independent countries are there within the continent of South America?",
+      "a": "12",
+      "w": [
+        "8",
+        "9",
+        "10"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the only remaining Grand Duchy in the world ?",
+      "a": "Luxembourg",
+      "w": [
+        "Montenegro",
+        "Liechtenstein",
+        "Andorra"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Laos?",
+      "a": "Vientiane",
+      "w": [
+        "Tarawa",
+        "Vaduz",
+        "Tegucigalpa"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Chile?",
+      "a": "Santiago",
+      "w": [
+        "Valparaíso",
+        "Copiapó",
+        "Antofagasta"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the official national language of Pakistan?",
+      "a": "Urdu",
+      "w": [
+        "Indian",
+        "Punjabi",
+        "Pashto"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The land of Gotland is located in which European country?",
+      "a": "Sweden",
+      "w": [
+        "Denmark",
+        "Norway",
+        "Germany"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Pyrenees mountains are located on the border of which two countries?",
+      "a": "France and Spain",
+      "w": [
+        "Italy and Switzerland",
+        "Norway and Sweden",
+        "Russia and Ukraine"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Montreal is in which Canadian province?",
+      "a": "Quebec",
+      "w": [
+        "Ontario",
+        "Nova Scotia",
+        "Alberta"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of the American state of Arizona?",
+      "a": "Phoenix",
+      "w": [
+        "Montgomery",
+        "Tallahassee",
+        "Raleigh"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The capital of Brazil is Rio de Janeiro.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the highest mountain in the world?",
+      "a": "Mt. Everest",
+      "w": [
+        "Mount Godwin Austen",
+        "Kangchenjunga",
+        "Annapurna"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Greenland is covered with grass and Iceland covered with ice.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What country has a horizontal bicolor red and white flag?",
+      "a": "Monaco",
+      "w": [
+        "Bahrain",
+        "Malta",
+        "Liechenstein"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the northernmost human settlement with year round inhabitants?",
+      "a": "Alert, Canada",
+      "w": [
+        "Nagurskoye, Russia",
+        "McMurdo Station, Antarctica",
+        "Honningsvåg, Norway"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The prefix Sino- (As in Sino-American) is used to refer to what nationality?",
+      "a": "Chinese",
+      "w": [
+        "Japanese",
+        "Russian",
+        "Indian"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Harvard University is located in which city?",
+      "a": "Cambridge",
+      "w": [
+        "Providence",
+        "New York",
+        "Washington D.C."
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Washington, D.C. is considered a US state.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is the longest river in Europe?",
+      "a": "Volga",
+      "w": [
+        "Danube",
+        "Ural",
+        "Dnieper"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which US state has the highest population?",
+      "a": "California",
+      "w": [
+        "New York",
+        "Texas",
+        "Florida"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which city is the biggest in Canada?",
+      "a": "Toronto",
+      "w": [
+        "Montreal",
+        "Vancouver",
+        "Ottawa"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Borough is the farthest in the north of New York City?",
+      "a": "Bronx",
+      "w": [
+        "Queens",
+        "Brooklyn",
+        "Manhattan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How tall is One World Trade Center in New York City?",
+      "a": "1,776 ft",
+      "w": [
+        "1,888 ft",
+        "1,225 ft",
+        "1,960 ft"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "On which continent does the Andes mountain range lie?",
+      "a": "South America",
+      "w": [
+        "Europe",
+        "Asia",
+        "Africa"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Guyana is in which continent?",
+      "a": "South America",
+      "w": [
+        "Africa",
+        "North America",
+        "Asia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Only one country in the world starts with the letter Q.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The capital of the US State Ohio is the city of Chillicothe.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What event led to Liechenstein adding a crown to its flag?",
+      "a": "The 1936 Olympics",
+      "w": [
+        "Coronation of Prince Johann I Joseph in 1805",
+        "Charles VI's decree in 1719",
+        "Signing of the 1862 Constitution of Liechtenstein"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is NOT a capital city?",
+      "a": "Sydney",
+      "w": [
+        "Cairo",
+        "Moscow",
+        "Beijing"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Slovakia?",
+      "a": "Bratislava",
+      "w": [
+        "Sofia",
+        "Ljubljana",
+        "Sarajevo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The mountainous Khyber Pass connects which of the two following countries?",
+      "a": "Afghanistan and Pakistan",
+      "w": [
+        "India and Nepal",
+        "Pakistan and India",
+        "Tajikistan and Kyrgyzstan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Wisconsin, USA?",
+      "a": "Madison",
+      "w": [
+        "Milwaukee",
+        "Wisconsin Dells",
+        "Green Bay"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Republic of Malta is the smallest microstate worldwide.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Miami is Florida's largest city.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What national museum will you find in Cooperstown, New York?",
+      "a": "National Baseball Hall of Fame",
+      "w": [
+        "Metropolitan Museum of Art",
+        "National Toy Hall of Fame",
+        "Museum of Modern Art"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where would you find the \"Spanish Steps\"?",
+      "a": "Rome, Italy",
+      "w": [
+        "Barcelona, Spain",
+        "Berlin, Germany",
+        "London, England"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Until 1939, Laos was called Siam.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Oceanian nation is known in Māori as Aotearoa?",
+      "a": "New Zealand",
+      "w": [
+        "Australia",
+        "Solomon Islands",
+        "New Caledonia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these African countries list \"Spanish\" as an official language?",
+      "a": "Equatorial Guinea",
+      "w": [
+        "Guinea",
+        "Cameroon",
+        "Angola"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these countries is \"doubly landlocked\" (surrounded entirely by one or more landlocked countries)?",
+      "a": "Uzbekistan",
+      "w": [
+        "Switzerland",
+        "Bolivia",
+        "Ethiopia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Cyprus?",
+      "a": "Nicosia",
+      "w": [
+        "Paphos",
+        "Limassol",
+        "Larnaca"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Burkina Faso?",
+      "a": "Ouagadougou",
+      "w": [
+        "Yaoundé",
+        "Yamoussoukro",
+        "Abidjan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The third largest country (by square kilometres) in South America is Colombia.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Denmark?",
+      "a": "Copenhagen",
+      "w": [
+        "Aarhus",
+        "Odense",
+        "Aalborg"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Washington, D.C. what does the \"C\" stand for?",
+      "a": "Columbia",
+      "w": [
+        "Caledonia",
+        "Corinthia",
+        "City"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these countries is not a United Nations member state?",
+      "a": "Niue",
+      "w": [
+        "Tuvalu",
+        "South Sudan",
+        "Montenegro"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What tiny principality lies between Spain and France?",
+      "a": "Andorra",
+      "w": [
+        "Liechtenstein",
+        "Monaco",
+        "San Marino"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "There are no roads in/out of Juneau, Alaska.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Vietnam?",
+      "a": "Hanoi",
+      "w": [
+        "Da Nang",
+        "Hai Phong",
+        "Ho Chi Minh City"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?",
+      "a": "Europe and Africa",
+      "w": [
+        "Europe, Africa and Asia",
+        "Europe",
+        "Europe and Asia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the land connecting North America and South America?",
+      "a": "Isthmus of Panama",
+      "w": [
+        "Isthmus of Suez",
+        "Urals",
+        "Australasia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following languages does NOT use the Latin alphabet?",
+      "a": "Georgian",
+      "w": [
+        "Turkish",
+        "Swahili",
+        "Vietnamese"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Bangladesh?",
+      "a": "Dhaka",
+      "w": [
+        "Khulna",
+        "Chittagong",
+        "Lahore"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of the U.S. state Texas?",
+      "a": "Austin",
+      "w": [
+        "Dallas",
+        "Santa Fe",
+        "Houston"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What city is the Terracotta Army located in?",
+      "a": "Xi'an",
+      "w": [
+        "Beijing",
+        "Shanghai",
+        "Hong Kong"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which area of Eastern Europe is famous for its association with vampires?",
+      "a": "Transylvania",
+      "w": [
+        "Silesia",
+        "Macedonia",
+        "Slovakia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "There are 47 prefectures in Japan.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which UK country features a dragon on their flag?",
+      "a": "Wales",
+      "w": [
+        "England",
+        "Northern Ireland",
+        "Scotland"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Bosnia and Herzegovina is a country located in the Baltic region in Europe.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is Hadrian's Wall?",
+      "a": "Northern England",
+      "w": [
+        "Southern Italy",
+        "Northern France",
+        "Eastern Ireland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The body of the Egyptian Sphinx was based on which animal?",
+      "a": "Lion",
+      "w": [
+        "Bull",
+        "Horse",
+        "Dog"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country is the home of the largest Japanese population outside of Japan?",
+      "a": "Brazil",
+      "w": [
+        "China",
+        "Russia",
+        "The United States"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Broome is a town in which state of Australia?",
+      "a": "Western Australia",
+      "w": [
+        "Northern Territory",
+        "South Australia",
+        "Tasmania"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country inside the United Kingdom does NOT appear on its flag, the Union Jack?",
+      "a": "Wales",
+      "w": [
+        "Scotland",
+        "Ireland",
+        "Isle of Wight"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT an Australian state or territory?",
+      "a": "Alberta",
+      "w": [
+        "New South Wales",
+        "Victoria",
+        "Queensland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many federal states does Germany have?",
+      "a": "16",
+      "w": [
+        "13",
+        "32",
+        "25"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Liechtenstein does not have an airport.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Greenland?",
+      "a": "Nuuk",
+      "w": [
+        "Sisimiut",
+        "Narsaq",
+        "Maniitsoq"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Kuala Lumpur is the capital of which country?",
+      "a": "Malaysia",
+      "w": [
+        "Indonesia",
+        "Singapore",
+        "Thailand"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT a province in China?",
+      "a": "Yangtze",
+      "w": [
+        "Fujian",
+        "Sichuan",
+        "Guangdong"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Eritrea, which became the 182nd member of the UN in 1993, is in the continent of?",
+      "a": "Africa",
+      "w": [
+        "Europe",
+        "Asia",
+        "South America"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest lake in the African continent?",
+      "a": "Lake Victoria",
+      "w": [
+        "Lake Tanganyika",
+        "Lake Malawi",
+        "Lake Turkana"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries are larger than Australia?",
+      "a": "5",
+      "w": [
+        "4",
+        "3",
+        "6"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Estonia?",
+      "a": "Tallinn",
+      "w": [
+        "Helsinki",
+        "Tartu",
+        "Riga"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "San Marino is the only country completely surrounded by another country.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is an official currency of the Cook Islands?",
+      "a": "New Zealand Dollar",
+      "w": [
+        "United States Dollar",
+        "British Pound",
+        "Australian Dollar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Finnish word for \"Finland\"?",
+      "a": "Suomi",
+      "w": [
+        "Eesti",
+        "Magyarország",
+        "Sverige"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Bridgetown is the capital of which island country in the Carribean?",
+      "a": "Barbados",
+      "w": [
+        "Cuba",
+        "Jamaica‎",
+        "Dominica"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is the largest of these 4 islands?",
+      "a": "Borneo",
+      "w": [
+        "Great Britain",
+        "Cuba",
+        "Madagascar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Andaman and Nicobar Islands in South East Asia are controlled by which country?",
+      "a": "India",
+      "w": [
+        "Vietnam",
+        "Thailand",
+        "Indonesia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which Indian city can the Taj Mahal be found?",
+      "a": "Agra",
+      "w": [
+        "Mumbai",
+        "Faridabad",
+        "Thane"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these American cities has fewer than 1,000,000 people?",
+      "a": "San Francisco, California",
+      "w": [
+        "Phoenix, Arizona",
+        "San Antonio, Texas",
+        "Philadelphia, Pennsylvania"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT a city in India?",
+      "a": "Islamabad",
+      "w": [
+        "Hyderabad",
+        "Ahmedabad",
+        "Ghaziabad"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following European languages is classified as a \"language isolate?\"",
+      "a": "Basque",
+      "w": [
+        "Galician",
+        "Maltese",
+        "Hungarian"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where was the ancient city of Pompeii?",
+      "a": "Italy",
+      "w": [
+        "Greece",
+        "Spain",
+        "Turkey"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What African country has Portuguese as its official language?",
+      "a": "Mozambique",
+      "w": [
+        "Botswana",
+        "Gabon",
+        "Togo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital city of Slovenia?",
+      "a": "Ljubljana",
+      "w": [
+        "Maribor",
+        "Velenje",
+        "Trbovlje"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of India?",
+      "a": "New Delhi",
+      "w": [
+        "Mumbai",
+        "Kolkata",
+        "Bangalore"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT a city in Saudi Arabia?",
+      "a": "Dubai",
+      "w": [
+        "Riyadh",
+        "Mecca",
+        "Medina"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are the four corner states of the US?",
+      "a": "Utah, Colorado, Arizona, New Mexico",
+      "w": [
+        "Oregon, Idaho, Nevada, Utah",
+        "Kansas, Oklahoma, Arkansas, Louisiana",
+        "South Dakota, Minnesota, Nebraska, Iowa"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "On a London Underground map, what colour is the Circle Line?",
+      "a": "Yellow",
+      "w": [
+        "Red",
+        "Blue",
+        "Green"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Scotland?",
+      "a": "Edinburgh",
+      "w": [
+        "Glasgow",
+        "Dundee",
+        "London"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT a real tectonic plate?",
+      "a": "Atlantic Plate",
+      "w": [
+        "North American Plate",
+        "Eurasian Plate",
+        "Nazca Plate"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which nation claims ownership of Antarctica?",
+      "a": "No one, but there are claims.",
+      "w": [
+        "United States of America",
+        "United Nations",
+        "Australia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many US states start with the letter K?",
+      "a": "Two",
+      "w": [
+        "One",
+        "None",
+        "Three"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What's the first National Park designated in the United States?",
+      "a": "Yellowstone",
+      "w": [
+        "Sequoia",
+        "Yosemite",
+        "Rocky Mountain"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+      "a": "Anglesey",
+      "w": [
+        "Pembrokeshire",
+        "Wrexham",
+        "Bridgend"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Vatican City is a country.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many counties are there in the Republic of Ireland?",
+      "a": "26",
+      "w": [
+        "32",
+        "28",
+        "30"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the original name of Ho Chi Minh City?",
+      "a": "Saigon",
+      "w": [
+        "Hanoi",
+        "Dar Es Salaam",
+        "Angkor Wat"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which city is the capital of Switzerland?",
+      "a": "Bern",
+      "w": [
+        "Zürich",
+        "Frankfurt",
+        "Wien"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Australia is greater than Greenland in size.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Russia's second-largest city?",
+      "a": "Saint Petersburg",
+      "w": [
+        "Minsk",
+        "Nizhny Novgorod",
+        "Vladivostok"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these Mediterranian islands is under the sovereign rule of France?",
+      "a": "Corsica",
+      "w": [
+        "Majorca",
+        "Sardinia",
+        "Malta"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Canadian province of Alberta, the city of Calgary is located further north than the city of Edmonton.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Suez Canal is located in which African country?",
+      "a": "Egypt",
+      "w": [
+        "Libya",
+        "Ghana",
+        "Nigeria"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is the largest city in Morocco?",
+      "a": "Casablanca",
+      "w": [
+        "Rabat",
+        "Fes",
+        "Sale"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What colour is the circle on the Japanese flag?",
+      "a": "Red",
+      "w": [
+        "White",
+        "Yellow",
+        "Black"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Japanese district Akihabara is also known by what nickname?",
+      "a": "Electric Town",
+      "w": [
+        "Moon Walk River",
+        "Otaku Central",
+        "Big Eyes"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many stars are featured on New Zealand's flag?",
+      "a": "4",
+      "w": [
+        "5",
+        "2",
+        "0"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What country is the second largest in the world by area?",
+      "a": "Canada",
+      "w": [
+        "Russia",
+        "China",
+        "United States of America"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Vietnam is the only country in the world that starts with V.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the African nation of Zimbabwe formerly known as?",
+      "a": "Rhodesia",
+      "w": [
+        "Zambia",
+        "Mozambique",
+        "Bulawayo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the ocean that Hawaii is located in?",
+      "a": "Pacific",
+      "w": [
+        "Atlantic",
+        "Indian",
+        "Arctic"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Switzerland has four national languages, English being one of them.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which US state is furthest north east?",
+      "a": "Maine",
+      "w": [
+        "New York",
+        "Georgia",
+        "Florida"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The flag of Belarus has a red and white embroidery pattern on the hoist side.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries share a land border with Russia? (Not including disputed territories)",
+      "a": "14",
+      "w": [
+        "12",
+        "10",
+        "8"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Belarus?",
+      "a": "Minsk",
+      "w": [
+        "Warsaw",
+        "Kiev",
+        "Vilnius"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Maluku islands (informally known as the Spice Islands) belong to which country?",
+      "a": "Indonesia",
+      "w": [
+        "Chile",
+        "New Zealand",
+        "Fiji"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The historical city Timbuktu is located in which West African country?",
+      "a": "Mali",
+      "w": [
+        "Senegal",
+        "Niger",
+        "Burkina Faso"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country ranks first in the number of historically active volcanoes?",
+      "a": "Indonesia",
+      "w": [
+        "Japan",
+        "USA",
+        "India"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the busiest port in Europe?",
+      "a": "Port of Rotterdam",
+      "w": [
+        "Port of Antwerp",
+        "Port of Hamburg",
+        "Port of Amsterdam"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Canadian national anthem?",
+      "a": "O Canada",
+      "w": [
+        "O Red Maple",
+        "Leaf-Spangled Banner",
+        "March of the Puck Drop"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Romania?",
+      "a": "Bucharest",
+      "w": [
+        "Bratislava",
+        "Belgrade",
+        "Budapest"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "You could walk from Norway to North Korea while only passing through Russia.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these Japanese islands is the largest by area?",
+      "a": "Shikoku",
+      "w": [
+        "Iki",
+        "Odaiba",
+        "Okinawa"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
+      "a": "Kashmir",
+      "w": [
+        "Andorra",
+        "Gibraltar",
+        "Quin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Tokyo is the capital of Japan.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Mauritius?",
+      "a": "Port Louis",
+      "w": [
+        "Port Moresby",
+        "Port Vila",
+        "Port-au-Prince"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Space Needle is located in which city?",
+      "a": "Seattle",
+      "w": [
+        "Los Angles",
+        "Toronto",
+        "Vancouver"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Italy and Ireland are the only countries in Europe that start with the letter I.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Route 66 in the United States spans the entire mainland of America, from California to New York.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Ecuador?",
+      "a": "Quito",
+      "w": [
+        "Bogota",
+        "Santiago",
+        "Santa Fé"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the official language of Costa Rica?",
+      "a": "Spanish",
+      "w": [
+        "English",
+        "Portuguese",
+        "Creole"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which English county is Stonehenge?",
+      "a": "Wiltshire",
+      "w": [
+        "Somerset",
+        "Cumbria",
+        "Herefordshire"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Senegal?",
+      "a": "Dakar",
+      "w": [
+        "Nouakchott",
+        "Conakry",
+        "Monrovia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is the ancient city of Petra located?",
+      "a": "Jordan",
+      "w": [
+        "Egypt",
+        "Israel",
+        "Italy"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The two largest ethnic groups of Belgium are Flemish and Walloon.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "New Haven is the capital city of the state of Connecticut in the United States.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is the \"Sonoran Desert\" located?",
+      "a": "North America",
+      "w": [
+        "South America",
+        "Asia",
+        "Africa"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these countries borders with Poland?",
+      "a": "Lithuania",
+      "w": [
+        "France",
+        "Norway",
+        "Netherlands"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Alps are a mountain range on which continent?",
+      "a": "Europe",
+      "w": [
+        "North America",
+        "Asia",
+        "Africa"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries does the United States share a land border with?",
+      "a": "2",
+      "w": [
+        "1",
+        "3",
+        "4"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the smallest country in South America by area?",
+      "a": "Suriname",
+      "w": [
+        "Brazil",
+        "Uruguay",
+        "Chile"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A group of islands is called an 'archipelago'.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Bikini Atoll is in which country?",
+      "a": "Marshall Islands",
+      "w": [
+        "Fiji",
+        "Christmas Islands",
+        "Bahamas"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country has the abbreviation \"CH\"?",
+      "a": "Switzerland",
+      "w": [
+        "China",
+        "Canada",
+        "No Country"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which US state is also known as the \"Lone Star State\"?",
+      "a": "Texas",
+      "w": [
+        "Alabama",
+        "Tennessee",
+        "Kentucky"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country is completely landlocked by South Africa?",
+      "a": "Lesotho",
+      "w": [
+        "Swaziland",
+        "Botswana",
+        "Zimbabwe"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The capital of Indonesia is Bali.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Colombia is named after Christopher Columbus.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries border Kyrgyzstan?",
+      "a": "4",
+      "w": [
+        "3",
+        "1",
+        "6"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the official language in Liechtenstein?",
+      "a": "German",
+      "w": [
+        "French",
+        "English",
+        "Italian"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these country's capitals starts with the letter B?",
+      "a": "Lebanon",
+      "w": [
+        "Jordan",
+        "Kuwait",
+        "Qatar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these archipelagos are NOT a part of the United Kingdom?",
+      "a": "The Channel Islands",
+      "w": [
+        "Orkney Islands",
+        "Isles of Scilly",
+        "Shetland Islands"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The country of Belize borders which country?",
+      "a": "Guatemala",
+      "w": [
+        "Laos",
+        "Perú",
+        "Kenya"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries are inside the United Kingdom?",
+      "a": "Four",
+      "w": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries does Mexico border?",
+      "a": "3",
+      "w": [
+        "2",
+        "4",
+        "1"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "With which country does France share its largest land border",
+      "a": "Brazil",
+      "w": [
+        "Germany",
+        "Spain",
+        "Canada"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following former Yugoslavian states is landlocked?",
+      "a": "Serbia",
+      "w": [
+        "Bosnia and Herzegovina",
+        "Montenegro",
+        "Croatia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Santorini is an island belonging to what European Country?",
+      "a": "Greece",
+      "w": [
+        "Italy",
+        "Spain",
+        "Turkey"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following Japanese islands is the biggest?",
+      "a": "Honshu",
+      "w": [
+        "Hokkaido",
+        "Shikoku",
+        "Kyushu"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "There is an island in Japan called Ōkunoshima, A.K.A. \"Rabbit Island\", so named because of it's huge population of rabbits.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the only state in the United States that does not have a flag in a shape with 4 edges?",
+      "a": "Ohio",
+      "w": [
+        "Florida",
+        "Idaho",
+        "New Mexico"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the nickname for the US state Delaware?",
+      "a": "The First State",
+      "w": [
+        "The Fiftieth State",
+        "The Second State",
+        "The Sixteenth State"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The White Cliffs of Dover is located in which country?",
+      "a": "United Kingdom",
+      "w": [
+        "United States",
+        "Netherlands",
+        "Sweden"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Svalbard Archipelago is a dependency of which country?",
+      "a": "Norway",
+      "w": [
+        "Denmark",
+        "Iceland",
+        "Russia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is the only US state located entirely within the Appalachia region?",
+      "a": "West Virginia",
+      "w": [
+        "Pennsylvania",
+        "Alabama",
+        "Kentucky"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What European country is not a part of the EU?",
+      "a": "Norway",
+      "w": [
+        "Lithuania",
+        "Ireland",
+        "Czechia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Seychelles?",
+      "a": "Victoria",
+      "w": [
+        "Luanda",
+        "N'Djamena",
+        "Tripoli"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT an island that is part of the Philippines?",
+      "a": "Java",
+      "w": [
+        "Luzon",
+        "Mindanao",
+        "Palawan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Bir Tawil, an uninhabited track of land claimed by no country, is located along the border of which two countries?",
+      "a": "Egypt and Sudan",
+      "w": [
+        "Israel and Jordan",
+        "Chad and Libya",
+        "Iraq and Saudi Arabia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many countries share a land border with Luxembourg?",
+      "a": "3",
+      "w": [
+        "4",
+        "2",
+        "5"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "On which continent is the country of Angola located?",
+      "a": "Africa",
+      "w": [
+        "South America",
+        "Europe",
+        "Asia"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many states are in Australia?",
+      "a": "6",
+      "w": [
+        "7",
+        "8",
+        "5"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of rocky region that spans most of eastern Canada?",
+      "a": "Canadian Shield",
+      "w": [
+        "Rocky Mountains",
+        "Appalachian Mountains",
+        "Himalayas"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What country is not a part of Scandinavia?",
+      "a": "Finland",
+      "w": [
+        "Norway",
+        "Sweden",
+        "Denmark"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Norway has a larger land area than Sweden.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The title of the 1969 film \"Krakatoa, East_of Java\" is incorrect, as Krakatoa is in fact west of Java.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of the US State of New York?",
+      "a": "Albany",
+      "w": [
+        "Buffalo",
+        "New York",
+        "Rochester"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "When does Finland celebrate their independence day?",
+      "a": "December 6th",
+      "w": [
+        "January 2nd",
+        "November 12th",
+        "February 8th"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "About how many countries are there in the world?",
+      "a": "200",
+      "w": [
+        "100",
+        "300",
+        "500"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is the area commonly known as the Bermuda Triangle?",
+      "a": "North Atlantic Ocean, between Florida and Puerto Rico",
+      "w": [
+        "North Pacific Ocean, between Japan and the USA",
+        "In the Caribbean Sea",
+        "South Pacific Ocean, far off Chile"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Gibraltar, located just south of the Iberian peninsula, is a territory of which West Europe country?",
+      "a": "United Kingdom",
+      "w": [
+        "Spain",
+        "Portugal",
+        "France"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the official language of Bhutan?",
+      "a": "Dzongkha",
+      "w": [
+        "Ladakhi",
+        "Karen",
+        "Groma"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Gothenburg is the capital of Sweden.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest country, by area, that has only one time zone?",
+      "a": "China",
+      "w": [
+        "Canada",
+        "India",
+        "Russia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest city and commercial capital of Sri Lanka?",
+      "a": "Colombo",
+      "w": [
+        "Moratuwa",
+        "Negombo",
+        "Kandy"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital city of Bermuda?",
+      "a": "Hamilton",
+      "w": [
+        "Santo Dominigo",
+        "San Juan",
+        "Havana"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the state capital of South Dakota?",
+      "a": "Pierre",
+      "w": [
+        "Sioux Falls",
+        "Rapid City",
+        "Watertown"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Gambia is a nation found on which continent?",
+      "a": "Africa",
+      "w": [
+        "Asia",
+        "South America",
+        "Europe"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the tallest mountain in Canada?",
+      "a": "Mount Logan",
+      "w": [
+        "Mont Tremblant",
+        "Whistler Mountain",
+        "Blue Mountain"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The World Health Organization headquarters is located in which European country?",
+      "a": "Switzerland",
+      "w": [
+        "United Kingdom",
+        "France",
+        "Belgium"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Japan has left-hand side traffic.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which islands below have been claimed by both Japan and Russia?",
+      "a": "Kuril Islands",
+      "w": [
+        "Paracel Islands",
+        "Chagos Islands",
+        "Spratly Islands"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Finland?",
+      "a": "Helsinki",
+      "w": [
+        "Oslo",
+        "Stockholm",
+        "Tallinn"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which European city is known as the \"City of Light\"?",
+      "a": "Paris",
+      "w": [
+        "Rome",
+        "London",
+        "Madrid"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest freshwater lake by volume?",
+      "a": "Lake Baikal",
+      "w": [
+        "Lake Superior",
+        "Lake Huron",
+        "Lake Michigan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Greenland is almost as big as Africa.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The land mass of modern day Turkey is called what?",
+      "a": "Anatolia",
+      "w": [
+        "Ismuth of Ottoma",
+        "Ottoma",
+        "Ismuth of Anatolia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the former country that was succeeded by countries such as Serbia, Croatia and Slovenia?",
+      "a": "Yugoslavia",
+      "w": [
+        "Czechoslovakia",
+        "Abkhazia",
+        "South Ossetia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which English county is the city of Portsmouth?",
+      "a": "Hampshire",
+      "w": [
+        "Oxfordshire",
+        "Buckinghamshire",
+        "Surrey"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which English county will you find the University of East Anglia?",
+      "a": "Norfolk",
+      "w": [
+        "Suffolk",
+        "Essex",
+        "Cambridgeshire"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which German city is located on the River Isar?",
+      "a": "Munich",
+      "w": [
+        "Berlin",
+        "Hamburg",
+        "Dortmund"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country has three capital cities?",
+      "a": "South Africa",
+      "w": [
+        "Somalia",
+        "China",
+        "United Kingdom"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following cities is the capital of Latvia?",
+      "a": "Riga",
+      "w": [
+        "Minsk",
+        "Tallinn",
+        "Vilnius"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Portugal's modern territory was once a part of the Roman Empire.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of the State of Washington, United States?",
+      "a": "Olympia",
+      "w": [
+        "Washington D.C.",
+        "Seattle",
+        "Yukon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which state of the United States is the smallest?",
+      "a": "Rhode Island",
+      "w": [
+        "Maine",
+        "Vermont",
+        "Massachusetts"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which continent is considered the largest and most populous continent in the world?",
+      "a": "Asia",
+      "w": [
+        "Africa",
+        "Europe",
+        "North America"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is special about Lake Titicaca?",
+      "a": "Highest navigable lake",
+      "w": [
+        "Longest lake in the world",
+        "Deepest lake in the world",
+        "Remains frozen all year round"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Tasmania is an island state of Australia.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of Suriname?",
+      "a": "Paramaribo",
+      "w": [
+        "Antananarivo",
+        "Tegucigalpa",
+        "Sucre"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many provinces are in the Netherlands?",
+      "a": "12",
+      "w": [
+        "14",
+        "10",
+        "13"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many rivers are in Saudi Arabia?",
+      "a": "0",
+      "w": [
+        "1",
+        "2",
+        "3"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the formerly rich fishing grounds off the island of Newfoundland, Canada?",
+      "a": "Grand Banks",
+      "w": [
+        "Great Barrier Reef",
+        "Mariana Trench",
+        "Hudson Bay"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Alaska and Hawaii are the only US states that have their own timezones.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is the world's oldest still operational space launch facility located?",
+      "a": "Kazakhstan",
+      "w": [
+        "Russia",
+        "Iran",
+        "United States"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of the US state Nevada?",
+      "a": "Carson City",
+      "w": [
+        "Las Vegas",
+        "Henderson",
+        "Reno"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Lake Titicaca is located between which two nations?",
+      "a": "Peru and Bolivia",
+      "w": [
+        "Kenya and Uganda",
+        "Mexico and the United States",
+        "India and Bangladesh"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest hot desert in the world?",
+      "a": "Sahara",
+      "w": [
+        "Gobi",
+        "Mojave",
+        "Kalahari"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the capital of British Columbia, Canada?",
+      "a": "Victoria",
+      "w": [
+        "Vancouver",
+        "Hope",
+        "Kelowna"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?",
+      "a": "Atoll",
+      "w": [
+        "Peninsula",
+        "Isthmus",
+        "Delta"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What state is the largest state of the United States of America?",
+      "a": "Alaska",
+      "w": [
+        "California",
+        "Texas",
+        "Washington"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Antarctica is the largest desert in the world.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the only country in the world with a flag that doesn't have four right angles?",
+      "a": "Nepal",
+      "w": [
+        "Panama",
+        "Angola",
+        "Egypt"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}
