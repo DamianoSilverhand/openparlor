@@ -3,7 +3,7 @@
   "id": "opentdb",
   "name": "Trivia Mix",
   "license": "CC-BY-SA-4.0",
-  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), CC BY-SA 4.0. Chosen for family play, reworded in places, and with difficulty set for OpenParlor's tiers.",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), CC BY-SA 4.0. Chosen for family play, reworded in places, fun facts added, and difficulty set for OpenParlor's tiers.",
   "questions": [
     {
       "q": "Batman and Robin are often called the what duo?",
@@ -247,6 +247,238 @@
         "Anthropolegic",
         "Anthrologic",
         "Anthrogenetic"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "If you add two odd numbers together, the answer is always odd.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "f": "Odd plus odd is always even, like 3 + 5 = 8.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Seoul is the capital of North Korea.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "f": "Seoul is the capital of South Korea. North Korea's capital is Pyongyang.",
+      "src": "opentdb"
+    },
+    {
+      "q": "When you set up a chess board, each king starts on a square of its own colour.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "It's the queen that goes on her own colour.",
+      "src": "opentdb"
+    },
+    {
+      "q": "The French word for \"to travel\" is \"travail\".",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "\"Travail\" means work. \"To travel\" is \"voyager\".",
+      "src": "opentdb"
+    },
+    {
+      "q": "Linus Torvalds created both Linux and Git.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Albert Einstein won his Nobel Prize for the theory of relativity.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "It was for explaining the photoelectric effect.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Albert Einstein was bad at maths at school.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "A popular myth: he had taught himself calculus by about 15.",
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Second World War, Britain used inflatable dummy tanks to fool Germany about where the D-Day landings would be.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Hundred Years' War lasted more than a hundred years.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "f": "It ran from 1337 to 1453, which is 116 years.",
+      "src": "opentdb"
+    },
+    {
+      "q": "A caterpillar has more muscles than a person.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "f": "A caterpillar has around 4,000 muscles; a person has about 600.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Muse is a rock band from England.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "A plant whose life cycle lasts more than a year is called an annual.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "An annual lives for one year. Plants that live longer are biennials or perennials.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Slovakia is a member of the European Union.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "f": "It joined in 2004.",
+      "src": "opentdb"
+    },
+    {
+      "q": "The United States was the first country to send a person into space.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "The Soviet Union was first, with Yuri Gagarin in 1961.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Minecraft was first called \"Cave Game\".",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Formula E races use hybrid cars that run on petrol and electricity.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "f": "Formula E cars are fully electric.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Aleph-null is the size (cardinality) of the set of all natural numbers.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Victory in Europe Day (VE Day) fell on US President Harry Truman's birthday.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "f": "VE Day was 8 May 1945, Truman's 61st birthday.",
+      "src": "opentdb"
+    },
+    {
+      "q": "The binary number 101001101 is 334 in decimal.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "f": "It is 333.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Frederick Banting and John Macleod won a Nobel Prize for their work on quantum mechanics.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "f": "Their 1923 prize was for discovering insulin.",
+      "src": "opentdb"
+    },
+    {
+      "q": "The element lithium is named after the country Lithuania.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "f": "It comes from the Greek \"lithos\", meaning stone.",
+      "src": "opentdb"
+    },
+    {
+      "q": "The name IMAX comes from \"Image Maximum\".",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Most of the US state of Rhode Island is on the mainland, despite its name.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Upwelling in the ocean brings cold, nutrient-rich water up towards the surface.",
+      "a": "True",
+      "w": [
+        "False"
       ],
       "d": 3,
       "src": "opentdb"

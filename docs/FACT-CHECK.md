@@ -24,10 +24,16 @@ figures, and questions that assume one country's customs (for example Halloween,
 
 ## Trivia Mix (Open Trivia DB)
 
-`content/packs/opentdb.json` has 22 questions picked from one batch of 50 from the Open Trivia Database (CC BY-SA 4.0).
-True/false questions were left out (a quiz question needs three wrong answers), and so were ones that do not suit a
-family evening (violent games and films, a terror attack, adult cartoons) or are too niche (anime studios, album counts).
-The answers were read once against general knowledge, not checked against sources, so they need the same human check.
+`content/packs/opentdb.json` has 46 questions from the Open Trivia Database (CC BY-SA 4.0): 22 multiple choice picked from
+a batch of 50, and 24 true/false picked from a batch of 50 true/false. Left out: questions that do not suit a family
+evening (violent games and films, a terror attack, adult cartoons, gambling, politics), very niche ones (anime studios,
+album counts) and ambiguous ones. The answers were read once against general knowledge, not checked against sources, so
+they need the same human check.
+
+True/false facts go out of date easily. Two from the batch were dropped for that reason: "Russia's surface area is
+slightly larger than Pluto's" (Open Trivia DB says true, but with Pluto's measured size it is the other way round) and
+"Minecraft can be played with a VR headset" (support ended in 2025). Statements were reworded where the original was
+loose, for example the date Germany surrendered became a question about VE Day.
 
 ## Word Match and Word Builder (skimmed)
 
