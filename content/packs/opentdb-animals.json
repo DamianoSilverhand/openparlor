@@ -1,0 +1,660 @@
+{
+  "type": "quiz",
+  "id": "opentdb-animals",
+  "addTo": "animals",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 27, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "What is the average lifespan of a domestic rabbit?",
+      "a": "8-12 years",
+      "w": [
+        "1-2 years",
+        "4-7 years",
+        "14-20 years"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+      "a": "Nuts",
+      "w": [
+        "Nothing",
+        "Fruit",
+        "Seaweed"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What colour is the female blackbird?",
+      "a": "Brown",
+      "w": [
+        "Black",
+        "White",
+        "Yellow"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which breed of dog is traditionally associated with firefighters?",
+      "a": "Dalmatians",
+      "w": [
+        "German Shepherd",
+        "Great Dane",
+        "Mastiff"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Under their striped fur, tigers have plain skin of a single colour.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "About how much of their body weight in food do sea otters eat every day?",
+      "a": "25%",
+      "w": [
+        "10%",
+        "80%",
+        "45%"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does \"hippopotamus\" mean, and in which language?",
+      "a": "River Horse (Greek)",
+      "w": [
+        "River Horse (Latin)",
+        "Fat Pig (Greek)",
+        "Fat Pig (Latin)"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What bird is born with claws on its wing digits?",
+      "a": "Hoatzin",
+      "w": [
+        "Cormorant",
+        "Cassowary",
+        "Secretary bird"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is the national animal of India?",
+      "a": "Tiger",
+      "w": [
+        "Lion",
+        "Horse",
+        "Camel"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Hyenas are more closely related to cats than to dogs.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Platypus is a mammal.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What color/colour is a polar bear's skin?",
+      "a": "Black",
+      "w": [
+        "White",
+        "Pink",
+        "Green"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the family that the domestic cat is a member of?",
+      "a": "Felidae",
+      "w": [
+        "Felinae",
+        "Felis",
+        "Cat"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the fastest animal?",
+      "a": "Peregrine Falcon",
+      "w": [
+        "Golden Eagle",
+        "Cheetah",
+        "Horsefly"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The internet browser Firefox is named after the Red Panda.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do you call a baby bat?",
+      "a": "Pup",
+      "w": [
+        "Cub",
+        "Chick",
+        "Kid"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Cashmere is the wool from which kind of animal?",
+      "a": "Goat",
+      "w": [
+        "Sheep",
+        "Camel",
+        "Llama"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "An octopus can fit through any hole larger than its beak.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Kangaroos keep food in their pouches next to their children.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Why do snakes and lizards flick their tongues?",
+      "a": "Capture scent particles",
+      "w": [
+        "Taste the sweet air",
+        "Threaten other species",
+        "Attract female mates"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Axolotl is an amphibian that can spend its whole life in a larval state.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Sea sponges can have hearts.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Rabbits can't vomit.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the collective noun for bears?",
+      "a": "Sloth",
+      "w": [
+        "Drove",
+        "Tribe",
+        "Husk"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In 2016, the IUCN reclassified the status of Giant Pandas from endangered to vulnerable.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The axolotl, a freshwater amphibian, can regrow its limbs.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the collective noun for vultures?",
+      "a": "Wake",
+      "w": [
+        "Ambush",
+        "Building",
+        "Gaze"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The dish Fugu, is made from what family of fish?",
+      "a": "Pufferfish",
+      "w": [
+        "Bass",
+        "Salmon",
+        "Mackerel"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Zebras are white with black stripes.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Rabbits are rodents.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the scientific name for modern day humans?",
+      "a": "Homo Sapiens",
+      "w": [
+        "Homo Ergaster",
+        "Homo Erectus",
+        "Homo Neanderthalensis"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+      "a": "Mad Cow disease",
+      "w": [
+        "Weil's disease",
+        "Milk fever",
+        "Foot-and-mouth disease"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is NOT a venomous snake?",
+      "a": "Reticulated python",
+      "w": [
+        "Malayan Krait",
+        "Yellow bellied sea snake",
+        "Black mamba"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the collective noun for rats?",
+      "a": "Mischief",
+      "w": [
+        "Pack",
+        "Race",
+        "Drift"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "You can tell the age of a ladybird by counting the spots on its back.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which species of Brown Bear is not extinct?",
+      "a": "Syrian Brown Bear",
+      "w": [
+        "California Grizzly Bear",
+        "Atlas Bear",
+        "Mexican Grizzly Bear"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Elephants are physically unable to jump.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which class of animals are newts members of?",
+      "a": "Amphibian",
+      "w": [
+        "Fish",
+        "Reptiles",
+        "Mammals"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What type of animal is a natterjack?",
+      "a": "Toad",
+      "w": [
+        "Bird",
+        "Fish",
+        "Insect"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "To which biological phylum do all mammals, birds and reptiles belong?",
+      "a": "Chordata",
+      "w": [
+        "Echinodermata",
+        "Annelida",
+        "Placazoa"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are rhino's horn made of?",
+      "a": "Keratin",
+      "w": [
+        "Bone",
+        "Ivory",
+        "Skin"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "A bear does NOT defecate during hibernation.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The echidna is a monotreme.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Cats have whiskers on the backs of their front legs.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many known living species of hyenas are there?",
+      "a": "4",
+      "w": [
+        "8",
+        "2",
+        "6"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Otters have pockets under their arms for carrying their favourite snacks and rocks.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Decapods\" are an order of ten-footed crustaceans. Which of these are NOT decapods?",
+      "a": "Krill",
+      "w": [
+        "Lobsters",
+        "Shrimp",
+        "Crabs"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these species is not extinct?",
+      "a": "Komodo dragon",
+      "w": [
+        "Japanese sea lion",
+        "Tasmanian tiger",
+        "Saudi gazelle"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Rabbits can see what's behind themselves without turning their heads.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Finnish Lapphund dogs were used for herding reindeer.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the world's longest venomous snake?",
+      "a": "King Cobra",
+      "w": [
+        "Green Anaconda",
+        "Inland Taipan",
+        "Yellow Bellied Sea Snake"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Wombats are native to which Country?",
+      "a": "Australia",
+      "w": [
+        "New Zealand",
+        "Papua New Guinea",
+        "Palau"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of a rabbit's abode?",
+      "a": "Burrow",
+      "w": [
+        "Nest",
+        "Den",
+        "Dray"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name for a male bee that comes from an unfertilized egg?",
+      "a": "Drone",
+      "w": [
+        "Soldier",
+        "Worker",
+        "Male"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Hippocampus is the Latin name for which marine creature?",
+      "a": "Seahorse",
+      "w": [
+        "Dolphin",
+        "Whale",
+        "Octopus"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which animal was part of an Russian domestication experiment in 1959?",
+      "a": "Foxes",
+      "w": [
+        "Pigeons",
+        "Bears",
+        "Alligators"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What type of creature is a Bonobo?",
+      "a": "Ape",
+      "w": [
+        "Lion",
+        "Parrot",
+        "Wildcat"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is a colony of polyps and not a jellyfish?",
+      "a": "Portuguese Man-of-War",
+      "w": [
+        "Sea Wasp",
+        "Irukandji",
+        "Sea Nettle"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
+      "a": "New Zealand",
+      "w": [
+        "South Africa",
+        "Australia",
+        "Madagascar"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these animals is NOT a lizard?",
+      "a": "Tuatara",
+      "w": [
+        "Komodo Dragon",
+        "Gila Monster",
+        "Green Iguana"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Gray Wolf's scientific name?",
+      "a": "Canis Lupus",
+      "w": [
+        "Canis Aureus",
+        "Canis Latrans",
+        "Canis Lupus Lycaon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "By definition, where does an abyssopelagic animal live?",
+      "a": "At the bottom of the ocean",
+      "w": [
+        "In the desert",
+        "On top of a mountain",
+        "Inside a tree"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Unlike on most salamanders, this part of a newt is flat?",
+      "a": "Tail",
+      "w": [
+        "Head",
+        "Teeth",
+        "Feet"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    }
+  ]
+}

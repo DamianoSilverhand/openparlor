@@ -1,0 +1,530 @@
+{
+  "type": "quiz",
+  "id": "opentdb-maths",
+  "addTo": "numbers",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 19, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "What's the square root of 49?",
+      "a": "7",
+      "w": [
+        "4",
+        "12",
+        "9"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these dice is NOT a Platonic solid?",
+      "a": "10-sided die",
+      "w": [
+        "12-sided die",
+        "20-sided die",
+        "8-sided die"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Pythagorean theorem states that the square of the hypotenuse is equal to the product of the squares of the other two sides.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Roman numeral for 500?",
+      "a": "D",
+      "w": [
+        "L",
+        "C",
+        "X"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many sides does a trapezium have?",
+      "a": "4",
+      "w": [
+        "3",
+        "5",
+        "6"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the least number of sides a polygon can have?",
+      "a": "3",
+      "w": [
+        "1",
+        "2",
+        "7"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What type of angle is greater than 90° but less than 180°?",
+      "a": "Obtuse",
+      "w": [
+        "Acute",
+        "Right",
+        "Straight"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following famous mathematicians died in a duel at the age of 20?",
+      "a": "Galois",
+      "w": [
+        "Abel",
+        "Euler",
+        "Gauss"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who proved Fermat's Last Theorem?",
+      "a": "Andrew Wiles",
+      "w": [
+        "Leonhard Euler",
+        "Carl Friedrich Gauss",
+        "Srinivasa Ramanujan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A scalene triangle has two sides of equal length.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many degrees make a full circle?",
+      "a": "360",
+      "w": [
+        "180",
+        "90",
+        "720"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What shape does sin(x) or cos(x) make on a graph?",
+      "a": "Waves",
+      "w": [
+        "A Parabola",
+        "A Straight Line",
+        "Zig-Zags"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What type of function is x²+2x+1?",
+      "a": "Quadratic",
+      "w": [
+        "Rational",
+        "Linear",
+        "Exponential"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Integration is the reverse of which mathematical operation?",
+      "a": "Differentiation",
+      "w": [
+        "Division",
+        "Multiplication",
+        "Subtraction"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "111,111,111 x 111,111,111 = 12,345,678,987,654,321",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which two men are credited with independently discovering differential calculus?",
+      "a": "Newton and Leibniz",
+      "w": [
+        "Euclid and Pythagoras",
+        "Descartes and Fermat",
+        "Galileo and Kepler"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A mathematical constant, known as \"The Golden Ratio\", is most commonly represented by which greek letter?",
+      "a": "Φ (phi)",
+      "w": [
+        "π (pi)",
+        "Ψ (psi)",
+        "Τ (tau)"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the formula for the volume of a sphere?",
+      "a": "(4/3)πr³",
+      "w": [
+        "4πr²",
+        "(1/3)πr²h",
+        "πr⁴"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are the first 6 digits of the number \"Pi\"?",
+      "a": "3.14159",
+      "w": [
+        "3.14169",
+        "3.12423",
+        "3.25812"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Roman Numerals, what does XL equate to?",
+      "a": "40",
+      "w": [
+        "60",
+        "15",
+        "90"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The decimal number 31 in hexadecimal would be what?",
+      "a": "1F",
+      "w": [
+        "3D",
+        "2E",
+        "1B"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following mathematicians made major contributions to game theory?",
+      "a": "John Von Neumann",
+      "w": [
+        "Carl Friedrich Gauss",
+        "Leonhard Euler",
+        "Stefan Banach"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?",
+      "a": "1729",
+      "w": [
+        "91",
+        "561",
+        "4104"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What prime number comes next after 19?",
+      "a": "23",
+      "w": [
+        "25",
+        "21",
+        "27"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What comes after a Million, a Billion, and a Trillion?",
+      "a": "Quadrillion",
+      "w": [
+        "Sextillion",
+        "Quintillion",
+        "Septillion"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many square faces does a cube have?",
+      "a": "6",
+      "w": [
+        "4",
+        "8",
+        "10"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many sides does a heptagon have?",
+      "a": "7",
+      "w": [
+        "5",
+        "4",
+        "9"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What Greek letter is used to signify summation?",
+      "a": "Sigma",
+      "w": [
+        "Delta",
+        "Alpha",
+        "Omega"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "You can square root a negative number with an imaginary number \"i\".",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of a nine sided polygon?",
+      "a": "Nonagon",
+      "w": [
+        "Hexagon",
+        "Octagon",
+        "Heptagon"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The idea of \"the set of all sets that do not contain themselves\" is a paradox named after which British philosopher?",
+      "a": "Bertrand Russell",
+      "w": [
+        "Francis Bacon",
+        "John Locke",
+        "Alfred North Whitehead"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the only Millennium Prize Problem that has been solved so far?",
+      "a": "Poincaré conjecture",
+      "w": [
+        "P vs. NP problem",
+        "Riemann Hypothesis",
+        "Fermat's conjecture"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "An isosceles triangle has two sides of equal length as opposed to three.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "An equilateral triangle always has every angle measuring 60°.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the approximate value of mathematical constant e?",
+      "a": "2.72",
+      "w": [
+        "3.14",
+        "1.62",
+        "1.41"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the area of a circle 20 inches across, taking π as 3.1415?",
+      "a": "314.15 square inches",
+      "w": [
+        "380.12 square inches",
+        "3141.5 square inches",
+        "1256.6 square inches"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is a polygon with eight sides called?",
+      "a": "Octagon",
+      "w": [
+        "Hexagon",
+        "Nonagon",
+        "Heptagon"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the derivative of Acceleration with respect to time?",
+      "a": "Jerk",
+      "w": [
+        "Shift",
+        "Bump",
+        "Slide"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many books are in Euclid's Elements of Geometry?",
+      "a": "13",
+      "w": [
+        "8",
+        "10",
+        "17"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In a normal distribution, 95% of the data lies within how many standard deviations of the mean?",
+      "a": "2",
+      "w": [
+        "1",
+        "3",
+        "4"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many sides does a Möbius strip have?",
+      "a": "1",
+      "w": [
+        "2",
+        "3",
+        "4"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Zero factorial is equal to zero.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the mathematician Euler's first name?",
+      "a": "Leonhard",
+      "w": [
+        "Lionel",
+        "Andrin",
+        "Ajan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many zeros are there in a googol?",
+      "a": "100",
+      "w": [
+        "10",
+        "1,000",
+        "1,000,000"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mathematician refused the Fields Medal?",
+      "a": "Grigori Perelman",
+      "w": [
+        "Andrew Wiles",
+        "Terence Tao",
+        "Edward Witten"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "To the nearest whole number, how many radians are in a whole circle?",
+      "a": "6",
+      "w": [
+        "3",
+        "4",
+        "5"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 'Squaring the Circle' problem is solvable.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the alphanumeric representation of the imaginary number?",
+      "a": "i",
+      "w": [
+        "e",
+        "n",
+        "x"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "If you could fold a piece of paper in half 50 times, its' thickness will be 3/4th the distance from the Earth to the Sun.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    }
+  ]
+}

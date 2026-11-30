@@ -1,0 +1,862 @@
+{
+  "type": "quiz",
+  "id": "opentdb-books",
+  "addTo": "words",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 10, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "According to The Hitchhiker's Guide to the Galaxy, what is the answer to life, the universe and everything?",
+      "a": "42",
+      "w": [
+        "7",
+        "Love",
+        "Chocolate"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the gang that Ponyboy is a part of in the book, The Outsiders?",
+      "a": "The Greasers",
+      "w": [
+        "The Outsiders",
+        "The Mafia",
+        "The Socs"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the \"Harry Potter\" series, what is Headmaster Dumbledore's full name?",
+      "a": "Albus Percival Wulfric Brian Dumbledore",
+      "w": [
+        "Albus Valum Jetta Mobius Dumbledore",
+        "Albus James Lunae Otto Dumbledore",
+        "Albus Valencium Horatio Kul Dumbledore"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the pen name of novelist, Mary Ann Evans?",
+      "a": "George Eliot",
+      "w": [
+        "George Orwell",
+        "George Bernard Shaw",
+        "George Saunders"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which famous book is sub-titled 'The Modern Prometheus'?",
+      "a": "Frankenstein",
+      "w": [
+        "Dracula",
+        "The Strange Case of Dr. Jekyll and Mr. Hyde",
+        "The Legend of Sleepy Hollow"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the \"Harry Potter\" novels, what must a Hogwarts student do to enter the Ravenclaw Common Room?",
+      "a": "Answer a riddle",
+      "w": [
+        "Rhythmically tap barrels with a wand",
+        "Speak a password",
+        "Knock in sequence"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Green Eggs And Ham\" is a book by which author?",
+      "a": "Dr. Seuss",
+      "w": [
+        "Beatrix Potter",
+        "Roald Dahl",
+        "A.A. Milne"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is not a work authored by Fyodor Dostoevsky?",
+      "a": "Anna Karenina",
+      "w": [
+        "Notes from the Underground",
+        "Crime and Punishment",
+        "The Brothers Karamazov"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the author of the 1954 novel, \"Lord of the Flies\"?",
+      "a": "William Golding",
+      "w": [
+        "Stephen King",
+        "F. Scott Fitzgerald",
+        "Hunter Fox"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Hermione Granger's middle name?",
+      "a": "Jean",
+      "w": [
+        "Jane",
+        "Emma",
+        "Jo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of Sherlock Holmes's brother?",
+      "a": "Mycroft Holmes",
+      "w": [
+        "Mortimer Holmes",
+        "Martin Holmes",
+        "Malcolm Holmes"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "By what name was the author Eric Blair better known?",
+      "a": "George Orwell",
+      "w": [
+        "Aldous Huxley",
+        "Ernest Hemingway",
+        "Ray Bradbury"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following authors was not born in England?",
+      "a": "Arthur Conan Doyle",
+      "w": [
+        "Graham Greene",
+        "H G Wells",
+        "Arthur C Clarke"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many Harry Potter books are there?",
+      "a": "7",
+      "w": [
+        "8",
+        "5",
+        "6"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "By what nickname is Jack Dawkins known in the Charles Dickens novel, 'Oliver Twist'?",
+      "a": "The Artful Dodger",
+      "w": [
+        "Fagin",
+        "Bull’s-eye",
+        "Mr. Fang"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Beatrix Potter books, what type of animal is Tommy Brock?",
+      "a": "Badger",
+      "w": [
+        "Fox",
+        "Frog",
+        "Rabbit"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the three-headed dog in the first Harry Potter book?",
+      "a": "Fluffy",
+      "w": [
+        "Spike",
+        "Poofy",
+        "Spot"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Originally, the character Charlie from Charlie and the Chocolate Factory was going to be black.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote the young adult novel \"The Fault in Our Stars\"?",
+      "a": "John Green",
+      "w": [
+        "Stephenie Meyer",
+        "Suzanne Collins",
+        "Stephen Chbosky"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Lord of the Rings, who is the father of the dwarf Gimli?",
+      "a": "Gloin",
+      "w": [
+        "Thorin Oakenshield",
+        "Bombur",
+        "Dwalin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Russian author wrote the epic novel War and Peace?",
+      "a": "Leo Tolstoy",
+      "w": [
+        "Fyodor Dostoyevsky",
+        "Alexander Pushkin",
+        "Vladimir Nabokov"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the children's book series, where is Paddington Bear originally from?",
+      "a": "Peru",
+      "w": [
+        "India",
+        "Iceland",
+        "Canada"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Abel Magwitch is a character from which Charles Dickens novel?",
+      "a": "Great Expectations",
+      "w": [
+        "The Pickwick Papers",
+        "Nicholas Nickleby",
+        "Oliver Twist"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Green Eggs and Ham\" consists of only 50 different words.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "American illustrator and writer Maurice Sendak is most well-known for writing which children's book?",
+      "a": "Where The Wild Things Are",
+      "w": [
+        "The Neverending Story",
+        "Charlie and the Chocolate Factory",
+        "The Cat in the Hat"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Rudyard Kipling's \"The Jungle Book\", what type of snake was Kaa?",
+      "a": "Python",
+      "w": [
+        "Cobra",
+        "Anaconda",
+        "Viper"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The book 1984 was published in 1949.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the town in which Lily and James Potter are buried?",
+      "a": "Godric's Hollow",
+      "w": [
+        "Hogsmeade",
+        "Ottery St. Catchpole",
+        "Little Hangleton"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the title of the first Sherlock Holmes book by Arthur Conan Doyle?",
+      "a": "A Study in Scarlet",
+      "w": [
+        "The Sign of the Four",
+        "A Case of Identity",
+        "The Doings of Raffles Haw"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote \"The Scarlet Letter\", published in 1850?",
+      "a": "Nathaniel Hawthorne",
+      "w": [
+        "Washington Irving",
+        "James Fenimore Cooper",
+        "Catherine Maria Sedgwick"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name of Captain Nemo's submarine in \"20,000 Leagues Under the Sea\"?",
+      "a": "The Nautilus",
+      "w": [
+        "The Neptune",
+        "The Poseidon",
+        "The Atlantis"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote \"Harry Potter\"?",
+      "a": "J.K. Rowling",
+      "w": [
+        "J.R.R. Tolkien",
+        "Terry Pratchett",
+        "Daniel Radcliffe"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Shakespeare play follows two \"star-crossed lovers\"?",
+      "a": "Romeo and Juliet",
+      "w": [
+        "Hamlet",
+        "The Tempest",
+        "King Lear"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"The Lord of the Rings,\" who is the owner of Asfaloth, the horse which brings Frodo to Rivendell?",
+      "a": "Glorfindel",
+      "w": [
+        "Arwen",
+        "Aragorn",
+        "Haldir"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the book \"The Martian\", how long was Mark Watney trapped on Mars (in Sols)?",
+      "a": "549 sols",
+      "w": [
+        "765 sols",
+        "401 sols",
+        "324 sols"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which is NOT a book in the Harry Potter Series?",
+      "a": "The House Elf",
+      "w": [
+        "The Chamber of Secrets",
+        "The Prisoner of Azkaban",
+        "The Deathly Hallows"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The novel \"Jane Eyre\" was written by what author?",
+      "a": "Charlotte Brontë",
+      "w": [
+        "Emily Brontë",
+        "Jane Austen",
+        "Louisa May Alcott"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the novel 1984, written by George Orwell, what is the name of the totalitarian regime that controls Oceania?",
+      "a": "INGSOC",
+      "w": [
+        "Neo-Bolshevism",
+        "Obliteration of the Self",
+        "Earth Alliance"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what Harry Potter book was a Horcrux first encountered?",
+      "a": "The Chamber of Secrets",
+      "w": [
+        "The Half-Blood Prince",
+        "The Goblet of Fire",
+        "The Deathly Hallows"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which classic novel is there a character named Homer Simpson?",
+      "a": "The Day of the Locust",
+      "w": [
+        "Catch-22",
+        "Of Mice and Men",
+        "A Separate Peace"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Michael Crichton's novel \"Jurassic Park\", John Hammond meets his demise at the claws of which dinosaur?",
+      "a": "Procompsognathus",
+      "w": [
+        "Dilophosaurus",
+        "Tyrannosaurus Rex",
+        "Velociraptor"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Sir Handel's original name in \"The Railway Series\" and it's animated counterpart \"Thomas and Friends?\"",
+      "a": "Falcon",
+      "w": [
+        "Eagle",
+        "Kyte",
+        "Swallow"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many books are in the Chronicles of Narnia series?",
+      "a": "7",
+      "w": [
+        "6",
+        "8",
+        "5"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Terry Pratchett's Discworld novel 'Wyrd Sisters', which of these are not one of the three main witches?",
+      "a": "Winny Hathersham",
+      "w": [
+        "Granny Weatherwax",
+        "Nanny Ogg",
+        "Magrat Garlick"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the novel \"Lord of the Rings\", how many rings of power were given to the race of man?",
+      "a": "9",
+      "w": [
+        "5",
+        "11",
+        "13"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"The Hobbit\", who slays the dragon Smaug?",
+      "a": "Bard",
+      "w": [
+        "Bilbo Baggins",
+        "Gandalf the Grey",
+        "Frodo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Elementary, my dear Watson\" is a phrase that is never truly said within the Conan Doyle books of Sherlock Holmes.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which American author was also a budding travel writer and wrote of his adventures with his dog Charley?",
+      "a": "John Steinbeck",
+      "w": [
+        "F. Scott Fitzgerald",
+        "Ernest Hemingway",
+        "William Faulkner"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Alice in Wonderland, what is the name of Alice's kitten?",
+      "a": "Dinah",
+      "w": [
+        "Oscar",
+        "Heath",
+        "Smokey"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the author of book series 'Percy Jackson'?",
+      "a": "Rick Riordan",
+      "w": [
+        "J.K. Rowling",
+        "Sandra Bullock",
+        "Roald Dahl"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Dracula is destroyed by contact with sunlight",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"Little Women\", which of the March sisters married Laurie?",
+      "a": "Amy",
+      "w": [
+        "Beth",
+        "Jo",
+        "Meg"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which poet wrote \"The Ballad of Reading Gaol\" whilst imprisoned for being gay?",
+      "a": "Oscar Wilde",
+      "w": [
+        "Lord Byron",
+        "William Blake",
+        "Wilfred Owen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these book series is by James Patterson?",
+      "a": "Maximum Ride",
+      "w": [
+        "Harry Potter",
+        "The Legend of Xanth",
+        "The Bartemaeus Trilogy"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote \"A Tale of Two Cities\"?",
+      "a": "Charles Dickens",
+      "w": [
+        "Charles Darwin",
+        "Mark Twain",
+        "Roald Dahl"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which classic novel by Mark Twain did a beggar and Prince of Wales switch clothes, and learn about social class inequality?",
+      "a": "The Prince and the Pauper",
+      "w": [
+        "The Adventures of Tom Sawyer",
+        "Adventures of Huckleberry Finn",
+        "A Connecticut Yankee in King Arthur's Court"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Harry Potter was born on July 31st, 1980.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name of the Mysterious Island, in Jules Verne's \"The Mysterious Island\"?",
+      "a": "Lincoln Island",
+      "w": [
+        "Vulcania Island",
+        "Prometheus Island",
+        "Neptune Island"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the original author of Frankenstein?",
+      "a": "Mary Shelley",
+      "w": [
+        "Edgar Allan Poe",
+        "Bram Stoker",
+        "H. P. Lovecraft"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which classic book opens with the line \"Call me Ishmael\"?",
+      "a": "Moby Dick",
+      "w": [
+        "A Tale of Two Cities",
+        "Kidnapped",
+        "Wuthering Heights"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which author and poet famously wrote the line, \"The female of the species is more deadly than the male\"?",
+      "a": "Rudyard Kipling",
+      "w": [
+        "Edgar Allan Poe",
+        "William Shakespeare",
+        "William Wordsworth"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote the novel \"Moby-Dick\"?",
+      "a": "Herman Melville",
+      "w": [
+        "William Golding",
+        "William Shakespeare",
+        "J. R. R. Tolkien"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is NOT a work done by Shakespeare?",
+      "a": "Trial of Temperance",
+      "w": [
+        "Measure For Measure",
+        "Titus Andronicus",
+        "Cymbeline"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which famous spy novelist wrote the childrens' story \"Chitty-Chitty-Bang-Bang\"?",
+      "a": "Ian Fleming",
+      "w": [
+        "Joseph Conrad",
+        "John Buchan",
+        "Graham Greene"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to Bram Stoker's novel, in which British coastal town did Dracula come ashore?",
+      "a": "Whitby",
+      "w": [
+        "Scarborough",
+        "Brighton",
+        "Portsmouth"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What position does Harry Potter play in Quidditch?",
+      "a": "Seeker",
+      "w": [
+        "Beater",
+        "Chaser",
+        "Keeper"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The \"Berenstein Bears\" is the correct spelling of the educational children's book series' name.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Harry Potter's father's name?",
+      "a": "James Potter",
+      "w": [
+        "Sirius Potter",
+        "Arthur Potter",
+        "Albus Potter"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Harry Potter series of books, combined, are over 1,000,000 words in length.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which fictional English county was the setting for Thomas Hardy's novels?",
+      "a": "Wessex",
+      "w": [
+        "Barsetshire",
+        "Fulchester",
+        "Ambridge"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Harry Potter universe, who does Draco Malfoy end up marrying?",
+      "a": "Astoria Greengrass",
+      "w": [
+        "Pansy Parkinson",
+        "Millicent Bulstrode",
+        "Hermione Granger"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The book \"The Little Prince\" was written by...",
+      "a": "Antoine de Saint-Exupéry",
+      "w": [
+        "Miguel de Cervantes Saavedra",
+        "Jane Austen",
+        "F. Scott Fitzgerald"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of Eragon's dragon in \"Eragon\"?",
+      "a": "Saphira",
+      "w": [
+        "Glaedr",
+        "Thorn",
+        "Arya"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "J.K. Rowling completed \"Harry Potter and the Deathly Hallows\" in which hotel in Edinburgh, Scotland?",
+      "a": "The Balmoral",
+      "w": [
+        "The Dunstane Hotel",
+        "Hotel Novotel",
+        "Sheraton Grand Hotel & Spa"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The novel \"Of Mice And Men\" was written by what author?",
+      "a": "John Steinbeck",
+      "w": [
+        "George Orwell",
+        "Mark Twain",
+        "Harper Lee"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the last message of the Dolphins in \"The Hitchhiker's Guide to the Galaxy\"?",
+      "a": "\"So long, and thanks for all the fish.\"",
+      "w": [
+        "\"The answer is 42.\"",
+        "\"Land of the brave.\"",
+        "\"Goodbye cruel world!\""
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The book \"Fahrenheit 451\" was written by whom?",
+      "a": "Ray Bradbury",
+      "w": [
+        "R. L. Stine",
+        "Wolfgang Amadeus Mozart",
+        "Stephen King"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Under what pseudonym did Stephen King publish five novels between 1977 and 1984?",
+      "a": "Richard Bachman",
+      "w": [
+        "J. D. Robb",
+        "Mark Twain",
+        "Lewis Carroll"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote the children's story \"The Little Match Girl\"?",
+      "a": "Hans Christian Andersen",
+      "w": [
+        "Charles Dickens",
+        "Lewis Carroll",
+        "Oscar Wilde"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}
