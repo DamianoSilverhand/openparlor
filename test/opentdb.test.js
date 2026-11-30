@@ -66,7 +66,10 @@ test('a quiz pack can add its questions to an existing topic', (t) => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'op-addto-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   fs.cpSync(path.join(ROOT, 'content'), dir, { recursive: true });
-  const extra = Array.from({ length: 5 }, (_, i) => ({ q: `Extra music question ${i}?`, a: 'Yes', w: ['No', 'Maybe', 'Never'], d: 2 }));
+  // Only the core files, so the count below does not depend on the packs that ship with the game.
+  fs.rmSync(path.join(dir, 'packs'), { recursive: true, force: true });
+  fs.mkdirSync(path.join(dir, 'packs'));
+  const extra =Array.from({ length: 5 }, (_, i) => ({ q: `Extra music question ${i}?`, a: 'Yes', w: ['No', 'Maybe', 'Never'], d: 2 }));
   fs.writeFileSync(path.join(dir, 'packs', 'more-music.json'), JSON.stringify({ type: 'quiz', id: 'more-music', addTo: 'music', questions: extra }));
   fs.writeFileSync(path.join(dir, 'packs', 'lost.json'), JSON.stringify({ type: 'quiz', id: 'lost', addTo: 'nowhere', questions: extra }));
   const script = `process.env.CONTENT_DIR = ${JSON.stringify(dir)}; const c = require('./server/content'); const v = c.validateAll();

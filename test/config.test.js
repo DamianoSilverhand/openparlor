@@ -58,12 +58,15 @@ test('older saved levels (kid, grownup) map onto the configured bands', async (t
   const host = await connect(s, code, 'Host', { level: 'grownup' });
   const kid = await connect(s, code, 'Kiddo', { level: 'kid' });
   const odd = await connect(s, code, 'Odd', { level: 'wizard' });
-  assert.equal(host.last.players.find((p) => p.name === 'Host').level, 'adult');
-  assert.equal(host.last.players.find((p) => p.name === 'Kiddo').level, 'kid');
-  assert.equal(host.last.players.find((p) => p.name === 'Odd').level, null, 'an unknown level is not accepted');
+  // Room updates are batched (about ten a second), so wait until the host has seen everyone rather than reading at once.
+  const seen = (name) => host.last.players.find((p) => p.name === name);
+  for (let i = 0; i < 50 && !seen('Odd'); i++) await sleep(40);
+  assert.equal(seen('Host').level, 'adult');
+  assert.equal(seen('Kiddo').level, 'kid');
+  assert.equal(seen('Odd').level, null, 'an unknown level is not accepted');
   kid.send({ t: 'level', level: 'teen' });
-  await sleep(100);
-  assert.equal(host.last.players.find((p) => p.name === 'Kiddo').level, 'teen');
+  for (let i = 0; i < 50 && seen('Kiddo').level !== 'teen'; i++) await sleep(40);
+  assert.equal(seen('Kiddo').level, 'teen');
   void odd;
 });
 
