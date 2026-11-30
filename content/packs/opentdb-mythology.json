@@ -1,0 +1,583 @@
+{
+  "type": "quiz",
+  "id": "opentdb-mythology",
+  "name": "Mythology",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 20, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "In Greek Mythology, who was the daughter of King Minos?",
+      "a": "Ariadne",
+      "w": [
+        "Athena",
+        "Ariel",
+        "Alana"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+      "a": "Enkidu",
+      "w": [
+        "Ishtar",
+        "Inanna",
+        "Agga"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A wyvern is the same as a dragon.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Japanese god Izanagi successfully returned his wife Izanami from the Underworld.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which weak point of Achilles did the Trojan prince Paris exploit?",
+      "a": "Heel",
+      "w": [
+        "Neck",
+        "Back",
+        "Calf"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Norse mythology, what is Yggdrasil?",
+      "a": "Tree",
+      "w": [
+        "Mountain",
+        "Temple",
+        "Castle"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+      "a": "A Horse",
+      "w": [
+        "A Dragon",
+        "A Tiger",
+        "A Lion"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Japanese folklore, what is the favourite food of the Kappa?",
+      "a": "Cucumbers",
+      "w": [
+        "Kabocha",
+        "Nasu",
+        "Soba"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Talos, the mythical giant bronze man, was the protector of which island?",
+      "a": "Crete",
+      "w": [
+        "Sardinia",
+        "Sicily",
+        "Cyprus"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the King of Gods in Ancient Greek mythology?",
+      "a": "Zeus",
+      "w": [
+        "Apollo",
+        "Hermes",
+        "Poseidon"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which minor Greek god looked after arts such as cheese making and beekeeping?",
+      "a": "Aristaeus",
+      "w": [
+        "Autonoe",
+        "Carme",
+        "Cephisso"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is not one of the Greek Fates?",
+      "a": "Narcissus",
+      "w": [
+        "Clotho",
+        "Atropos",
+        "Lachesis"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Norse mythology, what is the name of the serpent which eats the roots of the ash tree Yggdrasil?",
+      "a": "Nidhogg",
+      "w": [
+        "Bragi",
+        "Odin",
+        "Ymir"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The ancient Roman god of war was commonly known as which of the following?",
+      "a": "Mars",
+      "w": [
+        "Jupiter",
+        "Juno",
+        "Ares"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the Egyptian god of fertility and lettuce?",
+      "a": "Min",
+      "w": [
+        "Menu",
+        "Mut",
+        "Meret"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Skaði is the Norse Goddess of skiing, mountains, winter and bowhunting.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Norse mythology, Thor once dressed as a woman.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT a god in Norse mythology?",
+      "a": "Jens",
+      "w": [
+        "Loki",
+        "Tyr",
+        "Snotra"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Roman god Jupiter is the same god the Greeks called Zeus.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Greek & Roman god was known as the god of music, truth and prophecy, healing, the sun and light, plague, poetry, and more?",
+      "a": "Apollo",
+      "w": [
+        "Aphrodite",
+        "Artemis",
+        "Athena"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "A minotaur is half human half what?",
+      "a": "Bull",
+      "w": [
+        "Cow",
+        "Horse",
+        "Eagle"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Greek god of blacksmiths?",
+      "a": "Hephaestus",
+      "w": [
+        "Dyntos",
+        "Vulcan",
+        "Artagatus"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Hel was the daughter of which Norse Mythological figure?",
+      "a": "Loki",
+      "w": [
+        "Thor",
+        "Odin",
+        "Balder"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the first human being in Norse mythology?",
+      "a": "Ask",
+      "w": [
+        "Asmund",
+        "Ake",
+        "Asger"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the father of Icarus, who flew too close to the sun?",
+      "a": "Daedalus",
+      "w": [
+        "Minos",
+        "Perseus",
+        "Zeus"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Norse god Odin has two ravens named Huginn and Muninn. What do their names mean?",
+      "a": "Thought & Memory",
+      "w": [
+        "Power & Peace",
+        "War & Learning",
+        "Sleeping & Waking"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mythological creatures have women's faces and the bodies of birds?",
+      "a": "Harpies",
+      "w": [
+        "Mermaids",
+        "Nymph",
+        "Lilith"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Greek mythology, Hera is the goddess of harvest.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to Greek Mythology, Zeus can control lightning.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Norse God has a horse named Sleipnir?",
+      "a": "Odin",
+      "w": [
+        "Thor",
+        "Frigg",
+        "Balder"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Neptune's greek name was...",
+      "a": "Poseidon",
+      "w": [
+        "Ares",
+        "Zeus",
+        "Apollo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+      "a": "Jason",
+      "w": [
+        "Castor",
+        "Daedalus",
+        "Odysseus"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Sisyphus's punishment for his trickery?",
+      "a": "Rolling a boulder up a hill forever",
+      "w": [
+        "Being tied to a rock and pecked by birds",
+        "Standing in water he could never drink",
+        "Chopping a tree that grew back after every swing"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the Roman god of fire?",
+      "a": "Vulcan",
+      "w": [
+        "Apollo",
+        "Jupiter",
+        "Mercury"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "An Ankh is the Egyptian Hieroglyph for what?",
+      "a": "Life",
+      "w": [
+        "Love",
+        "Hatred",
+        "Poison"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Nike brand takes its name from the Greek goddess of what?",
+      "a": "Victory",
+      "w": [
+        "Courage",
+        "Strength",
+        "Honor"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to Norse mythology, Loki is a mother.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Greek god of peaceful deaths?",
+      "a": "Thanatos",
+      "w": [
+        "Tartarus",
+        "Hades",
+        "Moros"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+      "a": "Eris",
+      "w": [
+        "Hades",
+        "Ares",
+        "Artemis"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to Greek Mythology, Atlas was an Olympian God.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In most traditions, who was the wife of Zeus?",
+      "a": "Hera",
+      "w": [
+        "Aphrodite",
+        "Athena",
+        "Hestia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+      "a": "Orpheus",
+      "w": [
+        "Hercules",
+        "Perseus",
+        "Daedalus"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Greek goddess is the goddess of battle strategy, among other things?",
+      "a": "Athena",
+      "w": [
+        "Ares",
+        "Artemis",
+        "Apollo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Poseidon was the Greek god of what?",
+      "a": "The Sea",
+      "w": [
+        "War",
+        "Sun",
+        "Fire"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the God Loki's son?",
+      "a": "Fenrir",
+      "w": [
+        "Odin",
+        "Hel",
+        "Sigyn"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the only god from Greece who did not get a name change in Rome?",
+      "a": "Apollo",
+      "w": [
+        "Demeter",
+        "Zeus",
+        "Athena"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
+      "a": "Pomegranate",
+      "w": [
+        "Sunflower",
+        "Orange",
+        "Fig"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Hera is the Greek goddess of what?",
+      "a": "Marriage",
+      "w": [
+        "Agriculture",
+        "Sea",
+        "War"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+      "a": "Janus",
+      "w": [
+        "Vulcan",
+        "Juno",
+        "Mars"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+      "a": "New Zealand",
+      "w": [
+        "Vanuatu",
+        "Fiji",
+        "Hawaii"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+      "a": "Spider",
+      "w": [
+        "Wild dog",
+        "Monkey",
+        "Crocodile"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Greek Mythology, the Gorgon can turn those who behold her to stone.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who did Hippomenes defeat in a footrace?",
+      "a": "Atalanta",
+      "w": [
+        "Peleus",
+        "Theseus",
+        "Jason"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+      "a": "Centaur",
+      "w": [
+        "Minotaur",
+        "Pegasus",
+        "Gorgon"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    }
+  ]
+}

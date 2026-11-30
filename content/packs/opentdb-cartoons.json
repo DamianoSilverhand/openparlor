@@ -1,0 +1,554 @@
+{
+  "type": "quiz",
+  "id": "opentdb-cartoons",
+  "name": "Cartoons & Animation",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 32, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?",
+      "a": "Rose Marene",
+      "w": [
+        "Pinkie Pie",
+        "Maud Pie",
+        "Rainbow Dash"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Maggie Simpson's first canonical word, not including the Tracey Ullman shorts?",
+      "a": "Daddy.",
+      "w": [
+        "Sequel?",
+        "Ja!",
+        "Rusty!"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1968 Cartoon Show \"Wacky Races\" what was the name of cavemen duo who rode in The Boulder Mobile?",
+      "a": "The Slag Brothers",
+      "w": [
+        "The Slate Brothers",
+        "The Rock Brothers",
+        "The Stone Brothers"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following films was Don Bluth both the writer, director, and producer for?",
+      "a": "All Dogs Go To Heaven",
+      "w": [
+        "Titan A.E.",
+        "Anastasia",
+        "The Land Before Time"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name of the sea witch in the 1989 Disney film \"The Little Mermaid\"?",
+      "a": "Ursula",
+      "w": [
+        "Madam Mim",
+        "Maleficent",
+        "Lady Tremaine"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of Sid's dog in \"Toy Story\"?",
+      "a": "Scud",
+      "w": [
+        "Buster",
+        "Whiskers",
+        "Mr. Jones"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Dipper's real name from \"Gravity Falls\"?",
+      "a": "Mason Pines",
+      "w": [
+        "Mable Pines",
+        "Jason Pines",
+        "Mark Pines"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Waylon Smithers from \"The Simpsons\" was originally black when he first appeared in the series.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Nickelodeon rejected the pilot to Adventure Time.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Postman Pat, what is the surname of one of the male teachers?",
+      "a": "Pringle",
+      "w": [
+        "Walker",
+        "Thompson",
+        "Baker"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"Avatar: The Last Airbender\", which element does Aang begin to learn after being defrosted?",
+      "a": "Water",
+      "w": [
+        "Air",
+        "Earth",
+        "Fire"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Night on Bald Mountain was one of the musical pieces featured in Disney's 1940's film Fantasia.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is lost in Hawaiian and is also the name of a little girl in a 2002 film which features a alien named \"Stitch\"?",
+      "a": "Lilo",
+      "w": [
+        "Lolo",
+        "Lucy",
+        "Lulu"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is not a Flintstones character?",
+      "a": "Lord Rockingham IX",
+      "w": [
+        "Rockhead Slate",
+        "The Great Gazoo",
+        "Barney Rubble"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"SpongeBob SquarePants\", which character lives in a pineapple under the sea?",
+      "a": "SpongeBob SquarePants",
+      "w": [
+        "Patrick Star",
+        "Squidward Tentacles",
+        "Mr. Krabs"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Pixar film, \"Toy Story\" what was the name of the child who owned the toys?",
+      "a": "Andy",
+      "w": [
+        "Edward",
+        "Danny",
+        "Matt"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who voiced Finn in Adventure Time?",
+      "a": "Jeremy Shada",
+      "w": [
+        "Nolan North",
+        "John DiMaggio",
+        "Tom Kenny"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Bill Cipher in the show \"Gravity Falls\" is the good guy.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT a Disney cartoon character?",
+      "a": "Daffy Duck",
+      "w": [
+        "Donald Duck",
+        "Daisy Duck",
+        "Scrooge McDuck"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these cartoon girlfriends of popular characters first appeared before their boyfriends?",
+      "a": "Olive Oyl",
+      "w": [
+        "Minnie Mouse",
+        "Lola Bunny",
+        "Daisy Duck"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who created the Cartoon Network series \"Adventure Time\"?",
+      "a": "Pendleton Ward",
+      "w": [
+        "J. G. Quintel",
+        "Ben Bocquelet",
+        "Rebecca Sugar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Teenage Mutant Ninja Turtle traditionally wears an orange bandana?",
+      "a": "Michelangelo",
+      "w": [
+        "Leonardo",
+        "Donatello",
+        "Raphael"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year was the Disney film \"A Goofy Movie\" released?",
+      "a": "1995",
+      "w": [
+        "1999",
+        "2001",
+        "1997"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the city that The Flintstones is based in?",
+      "a": "Bedrock",
+      "w": [
+        "Stoneville",
+        "Rockhampton",
+        "Boulder City"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Benny, Brain, Fancy-Fancy, Spook and Choo-Choo were known associates of what Hanna Barbera cartoon character?",
+      "a": "Top Cat",
+      "w": [
+        "Yogi Bear",
+        "Snagglepuss",
+        "Scooby-Doo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the show \"Foster's Home For Imaginary Friends\", which character had an obsession with basketball?",
+      "a": "Wilt",
+      "w": [
+        "Coco",
+        "Mac",
+        "Cheese"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who voiced the Genie in Disney's \"Aladdin\"?",
+      "a": "Robin Williams",
+      "w": [
+        "Billy Crystal",
+        "Adam Sandler",
+        "Jim Carrey"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Hanna-Barbera cartoon character travelled with a canine companion named Beegle Beagle?",
+      "a": "Grape Ape",
+      "w": [
+        "Boss Gator",
+        "Wally Gator",
+        "Yogi Bear"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What ability does Princess Sofia the First have from her amulet that allows her to breathe underwater?",
+      "a": "Mermaid Transformation",
+      "w": [
+        "Artificial Gills",
+        "Bubble Head",
+        "Bubble Shield"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which \"Toy Story\" character was voiced by Don Rickles?",
+      "a": "Mr. Potato Head",
+      "w": [
+        "Slinky Dog",
+        "Hamm",
+        "Rex"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In My Little Pony, what is the name of Applejack's younger sister?",
+      "a": "Apple Bloom",
+      "w": [
+        "Red Delicious",
+        "Apple Sweets",
+        "Apple Fritter"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is Winnie the Pooh's gloomy donkey friend?",
+      "a": "Eeyore",
+      "w": [
+        "Piglet",
+        "Tigger",
+        "Kanga"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"My Little Pony: Friendship is Magic\", which of these ponies represents the quality of honesty?",
+      "a": "Applejack",
+      "w": [
+        "Twilight Sparkle",
+        "Pinkie Pie",
+        "Rarity"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What town was \"Springfield\" from \"The Simpsons\" originally named after?",
+      "a": "Springfield, Oregon",
+      "w": [
+        "Springfield, Missouri",
+        "Springfield, Illinois",
+        "Springfield, Massachusetts"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Blue Danube was one of the musical pieces featured in Disney's 1940's film Fantasia.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Scooby Doo's full name?",
+      "a": "Scoobert Doo",
+      "w": [
+        "Scooter Doo",
+        "Scooby Dooby Doo",
+        "Scoobity Doo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name of Jonny's pet dog in The Adventures of Jonny Quest?",
+      "a": "Bandit",
+      "w": [
+        "Lucky",
+        "Rocky",
+        "Max"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which city did Anger berate for ruining pizza in \"Inside Out\"?",
+      "a": "San Francisco",
+      "w": [
+        "Minnesota",
+        "Washington",
+        "California"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"Gravity Falls\", the character Bill Cipher remarks that \"the universe is what?\"",
+      "a": "A hologram",
+      "w": [
+        "An illusion",
+        "A simulation",
+        "Corrupting"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the villain of \"The Lion King\"?",
+      "a": "Scar",
+      "w": [
+        "Jafar",
+        "Shere Khan",
+        "Hades"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these cartoons had a character named Heinz Doofenshmirtz?",
+      "a": "Phineas & Ferb",
+      "w": [
+        "Ren & Stimpy",
+        "Ben 10",
+        "Batman: The Animated Series"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What type of animal is Disney's Bambi?",
+      "a": "Deer",
+      "w": [
+        "Elephant",
+        "Wolf",
+        "Mouse"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Dreamworks animated movie \"Madagascar,\" who voices Maurice the lemur?",
+      "a": "Cedric the Entertainer",
+      "w": [
+        "Jack Black",
+        "Sacha Baron Cohen",
+        "Chris Rock"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"SpongeBob SquarePants\", what is the name of Sandy Cheek's place of residence?",
+      "a": "Sandy's Treedome",
+      "w": [
+        "\"The Dome\"",
+        "Sandy's Bubble",
+        "Auquatic Reseach Centre"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these characters from \"SpongeBob SquarePants\" is not a squid?",
+      "a": "Gary",
+      "w": [
+        "Orvillie",
+        "Squidward",
+        "Squidette"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
+      "a": "Jay Baruchel",
+      "w": [
+        "Jack Brauchel",
+        "John Powell",
+        "Gerard Butler"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Before becoming the Autobot leader, Optimus Prime was known by what name on Cybertron?",
+      "a": "Orion Pax",
+      "w": [
+        "Long Haul",
+        "P-138",
+        "Teletran-1"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the \"Shrek\" film franchise, Donkey is played by Eddie Murphy.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which cartoon family lives in 742 Evergreen Terrace, Springfield USA?",
+      "a": "The Simpsons",
+      "w": [
+        "The Hills",
+        "The Flintstones",
+        "The Griffins"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Donald Duck played the role of Bob Cratchit in Disney's 1983 adaptation of A Christmas Carol.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"Avatar: The Last Airbender\" and \"The Legend of Korra\", Lavabending is a specialized bending technique of Firebending.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    }
+  ]
+}

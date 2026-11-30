@@ -1,0 +1,413 @@
+{
+  "type": "quiz",
+  "id": "opentdb-art",
+  "name": "Art",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 25, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "Who painted \"American Gothic\"?",
+      "a": "Grant Wood",
+      "w": [
+        "Anita Malfatti",
+        "Pablo Picasso",
+        "Marc Chagall"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A typical trait of the Expressionist art movement is to distort the world radically for emotional effect.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is another name for La Gioconda / La Joconde?",
+      "a": "The Mona Lisa",
+      "w": [
+        "The Girl with a Pearl Earring",
+        "The Starry Night",
+        "Sunflowers"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is a key feature of Gothic architecture?",
+      "a": "The pointed arch",
+      "w": [
+        "Coffered ceilings",
+        "Façades topped by a pediment",
+        "Painted frescoes inside"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What nationality was the famous artist Van Gogh?",
+      "a": "Dutch",
+      "w": [
+        "French",
+        "Russian",
+        "Polish"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who painted the epic mural Guernica?",
+      "a": "Pablo Picasso",
+      "w": [
+        "Francisco Goya",
+        "Leonardo da Vinci",
+        "Henri Matisse"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these paintings did Johannes Vermeer not paint?",
+      "a": "Bacchus",
+      "w": [
+        "Girl with a Pearl Earring",
+        "The Milkmaid",
+        "The Lacemaker"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who painted the painting \"Nighthawks\"?",
+      "a": "Edward Hopper",
+      "w": [
+        "Johannes Vermeer",
+        "Vincent van Gogh",
+        "Salvador Dali"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+      "a": "Phidias",
+      "w": [
+        "Scopas",
+        "Hesiod",
+        "Praxiteles"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these colours is NOT in Mondrian's Broadway Boogie-Woogie?",
+      "a": "Green",
+      "w": [
+        "Blue",
+        "Yellow",
+        "Red"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The painting \"The Starry Night\" by Vincent van Gogh was part of which art movement?",
+      "a": "Post-Impressionism",
+      "w": [
+        "Romanticism",
+        "Neoclassical",
+        "Impressionism"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first successful and commercially viable photographic technique?",
+      "a": "The Daguerreotype",
+      "w": [
+        "Collodion process",
+        "The Turin Shroud",
+        "Kodachrome film"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Leonardo da Vinci was not the creator of the Mona Lisa.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+      "a": "Salvador Dali",
+      "w": [
+        "Jackson Pollock",
+        "Vincent van Gogh",
+        "Edgar Degas"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which painting was not made by Vincent Van Gogh?",
+      "a": "The Ninth Wave",
+      "w": [
+        "Café Terrace at Night",
+        "Bedroom In Arles",
+        "Starry Night"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Pablo Picasso is one of the founding fathers of \"Cubism.\"",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who sculpted the statue of David?",
+      "a": "Michelangelo",
+      "w": [
+        "Gian Lorenzo Bernini",
+        "Auguste Rodin",
+        "Donatello"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where did Paul Gauguin move to in 1895?",
+      "a": "Tahiti",
+      "w": [
+        "Paris",
+        "Morocco",
+        "Lithuania"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What nationality was the famous artist Pablo Picasso?",
+      "a": "Spanish",
+      "w": [
+        "French",
+        "Italian",
+        "German"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who painted the Sistine Chapel?",
+      "a": "Michelangelo",
+      "w": [
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Raphael"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who designed the Chupa Chups logo?",
+      "a": "Salvador Dali",
+      "w": [
+        "Pablo Picasso",
+        "Andy Warhol",
+        "Vincent van Gogh"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What were Marcel Duchamp's readymades?",
+      "a": "utilitarian objects elevated to the status of art",
+      "w": [
+        "a series focused on color and light as opposed to line and shape",
+        "paintings with a barely visible outlined square",
+        "a group of identical steel boxes jutting from the wall"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year did Albrecht Dürer create the painting \"The Young Hare\"?",
+      "a": "1502",
+      "w": [
+        "1702",
+        "1402",
+        "1602"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which artist's style was to use small different colored dots to create a picture?",
+      "a": "Georges Seurat",
+      "w": [
+        "Paul Cézanne",
+        "Vincent Van Gogh",
+        "Henri Rousseau"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who painted \"The Scream\"?",
+      "a": "Edvard Munch",
+      "w": [
+        "Vincent Van Gogh",
+        "Picasso",
+        "Henri Matisse"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The name \"Impressionism\" came from a critic's mocking review of a Monet painting.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+      "a": "Origami",
+      "w": [
+        "Sumi-e",
+        "Ukiyo-e",
+        "Haiku"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Ancient Greek and Roman sculptors often colored their statues.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which artist’s studio was known as 'The Factory'?",
+      "a": "Andy Warhol",
+      "w": [
+        "Roy Lichtenstein",
+        "David Hockney",
+        "Peter Blake"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Venus of Willendorf, one of the oldest known works of art, shows the planets Mars and Venus embracing.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What French sculptor designed the Statue of Liberty?",
+      "a": "Frédéric Auguste Bartholdi",
+      "w": [
+        "Jean-Léon Gérôme",
+        "Auguste Rodin",
+        "Henri Matisse"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which artist is famous for cutting off his ear?",
+      "a": "Vincent van Gogh",
+      "w": [
+        "Salvador Dali",
+        "Rembrandt",
+        "Michelangelo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When was Salvador Dali's painting, \"The Persistence of Memory,\" completed?",
+      "a": "1931",
+      "w": [
+        "1932",
+        "1929",
+        "1934"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What color is produced by mixing black and white?",
+      "a": "Grey",
+      "w": [
+        "Black",
+        "Brown",
+        "White"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+      "a": "Magritte",
+      "w": [
+        "Matisse",
+        "Modigliani",
+        "Munch"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Leonardo da Vinci's Mona Lisa does not have eyebrows.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+      "a": "Leonardo da Vinci",
+      "w": [
+        "Piero della Francesca",
+        "Paolo Uccello",
+        "Luca Pacioli"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Albrecht Dürer was born and died in which city?",
+      "a": "Nuremberg",
+      "w": [
+        "Augsburg",
+        "Bamberg",
+        "Berlin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    }
+  ]
+}

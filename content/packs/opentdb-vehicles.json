@@ -1,0 +1,437 @@
+{
+  "type": "quiz",
+  "id": "opentdb-vehicles",
+  "name": "Vehicles",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 28, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "What manufacturer made the car used in Back to the Future?",
+      "a": "DeLorean",
+      "w": [
+        "Ford",
+        "Toyota",
+        "Daihatsu"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which country are Ferrari cars made?",
+      "a": "Italy",
+      "w": [
+        "Romania",
+        "Germany",
+        "Russia"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "When was Tesla founded?",
+      "a": "2003",
+      "w": [
+        "2008",
+        "2005",
+        "2007"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following car manufacturers had a war named after it?",
+      "a": "Toyota",
+      "w": [
+        "Honda",
+        "Ford",
+        "Volkswagen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Jaguar Cars was previously owned by which car manfacturer?",
+      "a": "Ford",
+      "w": [
+        "Chrysler",
+        "General Motors",
+        "Fiat"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Mitsubishi Motors has had a 30-year partnership with Jackie Chan, whose movies have prominently featured their vehicles.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of Nissan's best-known electric car?",
+      "a": "Leaf",
+      "w": [
+        "Micra",
+        "Juke",
+        "Qashqai"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Enzo Ferrari was originally an auto racer for what manufacturer before founding his own car company?",
+      "a": "Alfa Romeo",
+      "w": [
+        "Auto Union",
+        "Mercedes Benz",
+        "Bentley"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Italian city is home of the car manufacturer 'Fiat'?",
+      "a": "Turin",
+      "w": [
+        "Maranello",
+        "Modena",
+        "Rome"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many wheels does a unicycle have?",
+      "a": "1",
+      "w": [
+        "4",
+        "3",
+        "6"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which supercar company is from Sweden?",
+      "a": "Koenigsegg",
+      "w": [
+        "Bugatti",
+        "Lamborghini",
+        "McLaren"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which car tire manufacturer is famous for its \"P Zero\" line?",
+      "a": "Pirelli",
+      "w": [
+        "Goodyear",
+        "Bridgestone",
+        "Michelin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which car brand does NOT belong to General Motors?",
+      "a": "Ford",
+      "w": [
+        "Buick",
+        "Cadillac",
+        "Chevrolet"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one is NOT the function of engine oil in car engines?",
+      "a": "Combustion",
+      "w": [
+        "Lubrication",
+        "Cooling",
+        "Reduce corrosion"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What country was the Trabant 601 manufactured in?",
+      "a": "East Germany",
+      "w": [
+        "Soviet Union",
+        "Hungary",
+        "France"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The full English name of the car manufacturer BMW is Bavarian Motor Works",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When BMW was founded in 1916, it made cars.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What animal is pictured on the logo of the automobile manufacturer Porsche?",
+      "a": "Horse",
+      "w": [
+        "Bull",
+        "Lion",
+        "Cheetah"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Complete the following analogy: Audi is to Volkswagen as Infiniti is to ?",
+      "a": "Nissan",
+      "w": [
+        "Honda",
+        "Hyundai",
+        "Subaru"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which animal features on the logo for Abarth, the motorsport division of Fiat?",
+      "a": "Scorpion",
+      "w": [
+        "Snake",
+        "Bull",
+        "Horse"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In 1991, Mazda became the first Japanese car manufacturer to win Le Mans.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What nickname was given to Air Canada Flight 143 after it ran out of fuel and glided to safety in 1983?",
+      "a": "Gimli Glider",
+      "w": [
+        "Gimli Microlight",
+        "Gimli Chaser",
+        "Gimli Superb"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of the following is NOT a sub-company of the Volkswagen Group?",
+      "a": "Opel",
+      "w": [
+        "Porsche",
+        "Bugatti",
+        "Bentley"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do the 4 Rings in Audi's Logo represent?",
+      "a": "Previously independent automobile manufacturers",
+      "w": [
+        "States in which Audi makes the most sales",
+        "Main cities vital to Audi",
+        "Countries in which Audi makes the most sales"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country has the international vehicle registration letter 'A'?",
+      "a": "Austria",
+      "w": [
+        "Afghanistan",
+        "Australia",
+        "Armenia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "When was Cadillac founded?",
+      "a": "1902",
+      "w": [
+        "1964",
+        "1898",
+        "1985"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Japanese company is the world's largest manufacturer of motorcycles?",
+      "a": "Honda",
+      "w": [
+        "Yamaha",
+        "Suzuki",
+        "Kawasaki"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Automobiles produced by Tesla Motors operate on which form of energy?",
+      "a": "Electricity",
+      "w": [
+        "Gasoline",
+        "Diesel",
+        "Nuclear"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of the following is not made by Ford?",
+      "a": "Camry",
+      "w": [
+        "Fusion",
+        "Model A",
+        "F-150"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following collision avoidance systems helps airplanes avoid colliding with each other?",
+      "a": "TCAS",
+      "w": [
+        "GPWS",
+        "OCAS",
+        "TAWS"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What part of an automobile engine uses lobes to open and close intake and exhaust valves, and allows an air/fuel mixture into the engine?",
+      "a": "Camshaft",
+      "w": [
+        "Piston",
+        "Drive shaft",
+        "Crankshaft"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which car tire manufacturer is famous for its \"Eagle\" brand of tires, and is the official tire supplier of NASCAR?",
+      "a": "Goodyear",
+      "w": [
+        "Pirelli",
+        "Bridgestone",
+        "Michelin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What car manufacturer gave away their patent for the seat-belt in the interest of saving lives?",
+      "a": "Volvo",
+      "w": [
+        "Ferrari",
+        "Ford",
+        "Renault"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which car manufacturer created the \"Aventador\"?",
+      "a": "Lamborghini",
+      "w": [
+        "Ferrari",
+        "Pagani",
+        "Bugatti"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are the cylinder-like parts that pump up and down within the engine?",
+      "a": "Pistons",
+      "w": [
+        "Leaf Springs",
+        "Radiators",
+        "ABS"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which car is the first mass-produced hybrid vehicle?",
+      "a": "Toyota Prius",
+      "w": [
+        "Chevrolet Volt",
+        "Honda Fit",
+        "Peugeot 308 R HYbrid"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Italian automaker Lamborghini uses what animal as its logo?",
+      "a": "Bull",
+      "w": [
+        "Bat",
+        "Horse",
+        "Snake"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Honda Motor Corporation originates in Japan",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The first true automobile ever made was the 1886 Benz Patent-Motorwagen.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these companies does NOT manufacture motorcycles?",
+      "a": "Toyota",
+      "w": [
+        "Honda",
+        "Kawasaki",
+        "Yamaha"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}

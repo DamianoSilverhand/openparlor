@@ -1,0 +1,395 @@
+{
+  "type": "quiz",
+  "id": "opentdb-board-games",
+  "name": "Board Games",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 16, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "In a standard game of Monopoly, what colour are the two cheapest properties?",
+      "a": "Brown",
+      "w": [
+        "Green",
+        "Yellow",
+        "Blue"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "At the start of a standard game of the Monopoly, if you throw a double six, which square would you land on?",
+      "a": "Electric Company",
+      "w": [
+        "Water Works",
+        "Chance",
+        "Community Chest"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "On the standard US Monopoly board, how much does Tennessee Avenue cost?",
+      "a": "$180",
+      "w": [
+        "$200",
+        "$160",
+        "$220"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these games includes the phrase \"Do not pass Go, do not collect $200\"?",
+      "a": "Monopoly",
+      "w": [
+        "Pay Day",
+        "Cluedo",
+        "Coppit"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The board game \"Monopoly\" is a variation of what board game?",
+      "a": "The Landlord's Game",
+      "w": [
+        "Territorial Dispute",
+        "Property Feud",
+        "The Monopolist's Game"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the first official world chess champion?",
+      "a": "Wilhelm Steinitz",
+      "w": [
+        "José Raúl Capablanca",
+        "Emanuel Lasker",
+        "Bobby Fischer"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following tabletop games is the oldest?",
+      "a": "Go",
+      "w": [
+        "Chess",
+        "Mahjong",
+        "Shogi"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Snakes and Ladders was originally created in India?",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many rooms are there in the board game Cluedo (Clue), not counting the hallways and stairs?",
+      "a": "9",
+      "w": [
+        "8",
+        "6",
+        "10"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The top human players can easily beat the top computers at chess",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Chess, the Queen has the combined movement of which two pieces?",
+      "a": "Bishop and Rook",
+      "w": [
+        "Rook and King",
+        "Knight and Bishop",
+        "King and Knight"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the world's oldest board game?",
+      "a": "Senet",
+      "w": [
+        "Chess",
+        "Checkers",
+        "Go"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was world chess champion from 1894 to 1921?",
+      "a": "Emanuel Lasker",
+      "w": [
+        "José Raúl Capablanca",
+        "Wilhelm Steinitz",
+        "Bobby Fischer"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What happens when you roll 3 doubles in a row in Monopoly?",
+      "a": "Go to jail",
+      "w": [
+        "Get paid $200",
+        "Pay $200",
+        "Move to Free Parking"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Rich Uncle Pennybags\" from the board game \"Monopoly\" wears a monocle.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many dice are used in the game of Yahtzee?",
+      "a": "Five",
+      "w": [
+        "Four",
+        "Six",
+        "Eight"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these cities is NOT featured in the Pandemic board game?",
+      "a": "Berlin",
+      "w": [
+        "Ho Chi Minh City",
+        "Lagos",
+        "Karachi"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In US Monopoly, what is the rent on Park Place with no houses?",
+      "a": "$35",
+      "w": [
+        "$30",
+        "$50",
+        "$45"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following characters is not in the board game Clue?",
+      "a": "Mister Indigo",
+      "w": [
+        "Colonel Mustard",
+        "Reverend Green",
+        "Miss Scarlet"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The board game Monopoly takes its street names from which real American city?",
+      "a": "Atlantic City, New Jersey",
+      "w": [
+        "Las Vegas, Nevada",
+        "Duluth, Minnesota",
+        "Charleston, South Carolina"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Wooden molding scraps were used to make the original Monopoly houses and hotels.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many dots are there in total on a standard six-sided die?",
+      "a": "21",
+      "w": [
+        "24",
+        "15",
+        "18"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "On a standard Monopoly board, which square is diagonally opposite 'Go'?",
+      "a": "Free Parking",
+      "w": [
+        "Go to Jail",
+        "Jail",
+        "The Electric Company"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many pieces are there on the board at the start of a game of chess?",
+      "a": "32",
+      "w": [
+        "16",
+        "20",
+        "36"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Carcassonne is based on which French town?",
+      "a": "Carcassonne",
+      "w": [
+        "Paris",
+        "Marseille",
+        "Clermont-Ferrand"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many spaces are there on a standard Monopoly board?",
+      "a": "40",
+      "w": [
+        "28",
+        "55",
+        "36"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In board games, an extra rule that a particular group of players adds is known as a what rule?",
+      "a": "House",
+      "w": [
+        "Custom",
+        "Extra",
+        "Change"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year was the card game Magic: the Gathering first introduced?",
+      "a": "1993",
+      "w": [
+        "1987",
+        "1998",
+        "2003"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the sum of all the tiles in a standard box of Scrabble?",
+      "a": "187",
+      "w": [
+        "207",
+        "197",
+        "177"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In chess, which is a characteristic of the King's Gambit?",
+      "a": "Sacrificing a pawn",
+      "w": [
+        "Sacrificing the king for a queen",
+        "Castling kingside",
+        "Moving the king on the 2nd move"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Board Game, Settlers of Catan, a die roll of what number causes the Robber to attack?",
+      "a": "7",
+      "w": [
+        "3",
+        "10",
+        "1"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many points is the Z tile worth in Scrabble?",
+      "a": "10",
+      "w": [
+        "8",
+        "5",
+        "6"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which board game was first released on February 6th, 1935?",
+      "a": "Monopoly",
+      "w": [
+        "Risk",
+        "Clue",
+        "Candy Land"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The board game \"Ra\" was designed by which designer?",
+      "a": "Reiner Knizia",
+      "w": [
+        "Bruno Cathala",
+        "Uwe Rosenburg",
+        "Allison Kline"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The board game Go has more possible legal positions than the number of atoms in the visible universe.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these board games do NOT utilize standard 6-sided dice?",
+      "a": "The Game of Life",
+      "w": [
+        "Monopoly",
+        "Risk",
+        "Snakes and Ladders"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}
