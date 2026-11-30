@@ -1,0 +1,255 @@
+{
+  "type": "quiz",
+  "id": "opentdb",
+  "name": "Trivia Mix",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), CC BY-SA 4.0. Chosen for family play, reworded in places, and with difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "Batman and Robin are often called the what duo?",
+      "a": "Dynamic",
+      "w": [
+        "Dangerous",
+        "Dynastic",
+        "Delirious"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country gave the Statue of Liberty to the United States?",
+      "a": "France",
+      "w": [
+        "Spain",
+        "England",
+        "Germany"
+      ],
+      "d": 2,
+      "f": "It was a gift for the 100th anniversary of American independence, and arrived in 1885 in 350 pieces.",
+      "src": "opentdb"
+    },
+    {
+      "q": "Which US state is nicknamed \"The Golden State\"?",
+      "a": "California",
+      "w": [
+        "Florida",
+        "New Mexico",
+        "Alaska"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many moons does Pluto have?",
+      "a": "Five",
+      "w": [
+        "Two",
+        "Three",
+        "One"
+      ],
+      "d": 2,
+      "f": "The biggest is Charon; the others are Nix, Hydra, Kerberos and Styx.",
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the last letter of the Greek alphabet?",
+      "a": "Omega",
+      "w": [
+        "Mu",
+        "Epsilon",
+        "Kappa"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which country are the Nazca Lines?",
+      "a": "Peru",
+      "w": [
+        "Brazil",
+        "Colombia",
+        "Ecuador"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which part of the body makes insulin?",
+      "a": "Pancreas",
+      "w": [
+        "Kidney",
+        "Liver",
+        "Stomach"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is NOT one of Aesop's fables?",
+      "a": "The Fox and the Hound",
+      "w": [
+        "The Fox and the Grapes",
+        "The Tortoise and the Hare",
+        "The Frog and the Ox"
+      ],
+      "d": 2,
+      "f": "The Fox and the Hound is a 1967 novel, later a Disney film.",
+      "src": "opentdb"
+    },
+    {
+      "q": "What kind of animal is a \"mountain chicken\"?",
+      "a": "A frog",
+      "w": [
+        "A chicken",
+        "A goat",
+        "A fly"
+      ],
+      "d": 2,
+      "f": "It is one of the largest frogs in the world, found on Dominica and Montserrat.",
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Bank of America originally called?",
+      "a": "Bank of Italy",
+      "w": [
+        "Bank of Long Island",
+        "Bank of Pennsylvania",
+        "Bank of Charlotte"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the main character of J. D. Salinger's novel \"The Catcher in the Rye\"?",
+      "a": "Holden Caulfield",
+      "w": [
+        "Holden David",
+        "Jerome Caulfield",
+        "Jerome David"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Harry Potter books, what is Ron Weasley's middle name?",
+      "a": "Bilius",
+      "w": [
+        "Arthur",
+        "John",
+        "Dominic"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A chemical compound is an alcohol if it has which group of atoms?",
+      "a": "Hydroxyl",
+      "w": [
+        "Carbonyl",
+        "Alkyl",
+        "Aldehyde"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Calvin and Hobbes, what is the name of Susie's toy rabbit?",
+      "a": "Mr. Bun",
+      "w": [
+        "Mr. Bunbun",
+        "Mr. Rabbit",
+        "Mr. Hoppy"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Elvis Presley song did UB40 cover with a reggae beat?",
+      "a": "Can't Help Falling in Love",
+      "w": [
+        "Jailhouse Rock",
+        "In the Ghetto",
+        "Wooden Heart"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What were the disputes between the UK and Iceland over North Atlantic fishing rights called?",
+      "a": "The Cod Wars",
+      "w": [
+        "The Lobster Wars",
+        "The Halibut Wars",
+        "The Mackerel Wars"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who won the first season of American Idol in 2002?",
+      "a": "Kelly Clarkson",
+      "w": [
+        "Justin Guarini",
+        "Ruben Studdard",
+        "Chris Daughtry"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which river was dammed to make Gatun Lake, part of the Panama Canal?",
+      "a": "Chagres River",
+      "w": [
+        "Tuira River",
+        "Chucunaque River",
+        "Chepo River"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which band won Best British Group at the first Brit Awards, in 1977?",
+      "a": "The Beatles",
+      "w": [
+        "Pink Floyd",
+        "The Rolling Stones",
+        "The Who"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"We Built This City\" was a number one hit in 1985 for which American band?",
+      "a": "Starship",
+      "w": [
+        "Kansas",
+        "Jefferson Airplane",
+        "Aerosmith"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In DNA, which base pairs with guanine?",
+      "a": "Cytosine",
+      "w": [
+        "Thymine",
+        "Adenine",
+        "Uracil"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Cartoon animals that walk and talk like people, such as Bugs Bunny, are called what?",
+      "a": "Anthropomorphic",
+      "w": [
+        "Anthropolegic",
+        "Anthrologic",
+        "Anthrogenetic"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    }
+  ]
+}

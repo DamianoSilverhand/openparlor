@@ -121,6 +121,9 @@ test('a broken content pack does not stop the server from starting (D5)', async 
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'op-content-'));
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   fs.cpSync(path.join(ROOT, 'content'), dir, { recursive: true });
+  // Only the core files: a shipped quiz pack would (rightly) keep the quiz playable on its own.
+  fs.rmSync(path.join(dir, 'packs'), { recursive: true, force: true });
+  fs.mkdirSync(path.join(dir, 'packs'));
   fs.writeFileSync(path.join(dir, 'words.json'), '{ "packs": ');
   fs.writeFileSync(path.join(dir, 'questions.json'), '{ "categories": { "a": { "questions": [ { "q": "x" } ] } } }');
   const s = await startServer({ CONTENT_DIR: dir });

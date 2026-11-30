@@ -22,6 +22,13 @@ was too close to the true value. Nothing else looked wrong, but this was a revie
 Things a human reviewer should look at closely: record-style facts that can change (largest, longest, most), "about"
 figures, and questions that assume one country's customs (for example Halloween, the four seasons).
 
+## Trivia Mix (Open Trivia DB)
+
+`content/packs/opentdb.json` has 22 questions picked from one batch of 50 from the Open Trivia Database (CC BY-SA 4.0).
+True/false questions were left out (a quiz question needs three wrong answers), and so were ones that do not suit a
+family evening (violent games and films, a terror attack, adult cartoons) or are too niche (anime studios, album counts).
+The answers were read once against general knowledge, not checked against sources, so they need the same human check.
+
 ## Word Match and Word Builder (skimmed)
 
 All 120 Word Match items and 240 Word Builder clues were read once. Fixed: two Word Builder clues that gave away each

@@ -15,6 +15,12 @@ and distribute your adaptations under the same licence. The full licence text an
 
 Suggested credit: "Questions and word lists from OpenParlor, CC BY-SA 4.0".
 
+## Content from other sources
+
+- `content/packs/opentdb.json` ("Trivia Mix") contains questions from the [Open Trivia Database](https://opentdb.com),
+  licensed CC BY-SA 4.0. They were chosen for family play, some were reworded, some wrong answers changed, fun facts added,
+  and difficulty set for OpenParlor's tiers. Each question carries `"src": "opentdb"`.
+
 ## What this does and does not cover
 
 - It covers the **text** of the questions, prompts and word lists. Facts themselves are not owned by anyone.

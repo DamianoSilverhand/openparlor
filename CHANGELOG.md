@@ -14,6 +14,7 @@ First public version, preparing for 0.1.0.
 
 ### Games and play
 
+- Trivia Mix: a quiz topic of 22 questions from the Open Trivia Database (CC BY-SA 4.0), chosen for family play.
 - Neutral built-in content: 300 quiz questions, 120 prompts (plus an opt-in Grown-ups pack), 250 drawing words, 80 Word Builder
   words and 40 Word Match items per level. Still to be fact-checked by a person before release.
 
