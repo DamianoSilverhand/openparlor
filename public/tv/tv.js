@@ -23,7 +23,7 @@ function ensureGame(s) {
     loaded.set(id, mod);
     for (const ev of waiting.get(id) || []) if (mod.onEvent) mod.onEvent(ev);
     waiting.delete(id);
-    if (last) render(last);
+    if (last) drawScreen(last);
   }).catch((err) => {
     console.error(`Could not load the screens for "${id}"`, err);
     loading.set(id, null);
@@ -36,7 +36,7 @@ let info = null;
 let last = null;
 let current = { key: null, api: null };
 
-fetch('/api/info').then((r) => r.json()).then((i) => { info = i; if (last) render(last); });
+fetch('/api/info').then((r) => r.json()).then((i) => { info = i; if (last) drawScreen(last); });
 
 // People who are only watching: a count in the corner, and their emoji reactions floating up the screen.
 const audBadge = h('div', { class: 'aud-badge' });
@@ -74,8 +74,7 @@ const net = connect({
     m = last;
     audBadge.style.display = m.audienceCount > 0 ? 'block' : 'none';
     audBadge.textContent = `👀 ${m.audienceCount}`;
-    render(m);
-    cues(m);
+    drawScreen(m, true);
   },
 });
 
@@ -95,6 +94,23 @@ function showError(message) {
       h('button', { class: 'btn', onclick: () => (location.href = '/') }, 'Start a new room'),
     ),
   );
+}
+
+// One bad state (a bug in a game's screen, say) must not freeze the big screen for the whole room. The error is logged,
+// the broken screen is built again from scratch on the next update, and the sounds still play.
+function drawScreen(s, withCues = false) {
+  try {
+    render(s);
+  } catch (err) {
+    console.error('[tv] could not draw this screen:', err);
+    current.key = null;
+  }
+  if (!withCues) return;
+  try {
+    cues(s);
+  } catch (err) {
+    console.error('[tv] sound cue failed:', err);
+  }
 }
 
 function render(s) {

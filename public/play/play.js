@@ -22,7 +22,7 @@ function ensureGame(s) {
   }
   loading.set(id, import(meta.client.play).then((mod) => {
     loaded.set(id, mod);
-    if (last) render(last);
+    if (last) drawScreen(last);
   }).catch((err) => {
     console.error(`Could not load the screens for "${id}"`, err);
     loading.set(id, null);
@@ -316,8 +316,7 @@ if (!room) {
       } else if (m.t === 'state') {
         setServerNow(m.now);
         last = mergeState(last, m);
-        render(last);
-        cues(last);
+        drawScreen(last, true);
       }
     },
   });
@@ -326,6 +325,22 @@ if (!room) {
 // Phones stay awake while a game is on (and while the lobby waits), so nobody misses their turn.
 const wake = keepAwake();
 let wakeOn = false;
+
+// A bug in one screen must not leave the phone stuck: log it, and build the screen again from scratch on the next update.
+function drawScreen(s, withCues = false) {
+  try {
+    render(s);
+  } catch (err) {
+    console.error('[play] could not draw this screen:', err);
+    current.key = null;
+  }
+  if (!withCues) return;
+  try {
+    cues(s);
+  } catch (err) {
+    console.error('[play] sound cue failed:', err);
+  }
+}
 
 function render(s) {
   if (!wakeOn) { wakeOn = true; wake.start(); }
