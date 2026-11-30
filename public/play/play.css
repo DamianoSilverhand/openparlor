@@ -245,3 +245,5 @@
 .sheet .pick { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; font: inherit; font-weight: 800; padding: 8px 10px; background: var(--card); border: var(--border); border-radius: 12px; cursor: pointer; }
 .sheet .pick .avatar { --s: 2rem; }
 .tag.left { opacity: 0.45; text-decoration: line-through; }
+.taken { display: flex; flex-direction: column; gap: 8px; }
+.taken[hidden] { display: none; }

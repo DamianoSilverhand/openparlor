@@ -23,6 +23,43 @@ const write = (key, value) => {
   }
 };
 
+// ---- profile keys ------------------------------------------------------------------------------------------------------
+// A profile is yours on this device when the device holds one of its keys (given when you create it, claim it, unlock it
+// with its PIN, or import its file). The keys live here; nothing else on the page sees them.
+const KEYS = 'op:keys';
+const keys = () => {
+  const k = read(KEYS, {});
+  return k && typeof k === 'object' && !Array.isArray(k) ? k : {};
+};
+export const profileKey = (id) => (id && keys()[id]) || null;
+export const rememberKey = (id, key) => { if (id && key) write(KEYS, { ...keys(), [id]: key }); };
+export const forgetKey = (id) => { const k = keys(); delete k[id]; write(KEYS, k); };
+export const ownedProfiles = (list) => (list || []).filter((p) => profileKey(p.id));
+export const keyHeader = (id) => (profileKey(id) ? { 'X-Profile-Key': profileKey(id) } : {});
+
+const postJson = async (url, body, headers = {}) => {
+  const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) });
+  return r.json();
+};
+
+// Saves a name: { profile } (the key is remembered), or { error: 'taken', id, name, hasPin } when the name belongs to a
+// profile on another device, or { error } for anything else. Throws when offline.
+export async function saveProfile({ name, avatar, level }) {
+  const d = await postJson('/api/profiles', { name, avatar, level });
+  if (d.profile && d.key) rememberKey(d.profile.id, d.key);
+  return d;
+}
+
+// Unlocks someone's own profile on this device with its PIN: { profile } or { error }.
+export async function unlockProfile(id, pin) {
+  const d = await postJson(`/api/profiles/${id}/unlock`, { pin });
+  if (d.profile && d.key) rememberKey(d.profile.id, d.key);
+  return d;
+}
+
+// Sets or (with null) removes the PIN of a profile this device owns.
+export const setProfilePin = (id, pin) => postJson(`/api/profiles/${id}/pin`, { pin }, keyHeader(id));
+
 export const cachedProfiles = () => read(PROFILES, []);
 export const cacheProfiles = (list) => write(PROFILES, list);
 export const pending = () => read(QUEUE, []).length;
@@ -77,7 +114,7 @@ export function flush() {
       if (!queue.length) break;
       let res;
       try {
-        res = await fetch('/api/profiles/record', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(queue[0]) });
+        res = await fetch('/api/profiles/record', { method: 'POST', headers: { 'Content-Type': 'application/json', ...keyHeader(queue[0].id) }, body: JSON.stringify(queue[0]) });
       } catch {
         break; // offline: try again later
       }

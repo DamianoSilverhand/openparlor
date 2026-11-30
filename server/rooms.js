@@ -81,6 +81,13 @@ class Room {
     return null;
   }
 
+  // The seat of a profile that is in the room (not one that left).
+  byProfile(profileId) {
+    if (!profileId) return null;
+    for (const p of [...this.players.values(), ...this.audience.values()]) if (p.profileId === profileId && !p.left) return p;
+    return null;
+  }
+
   // The definition of the game currently picked.
   def() {
     return GAMES[this.gameId];

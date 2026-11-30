@@ -118,8 +118,8 @@ test('a result sent twice with the same run id is counted once', async (t) => {
   const s = await startServer();
   t.after(() => s.stop());
   const post = (p, body) => fetch(`${s.base}${p}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.json());
-  const { profile } = await post('/api/profiles', { name: 'Offliner', level: 'teen' });
-  const body = { id: profile.id, gameId: 'math', score: 700, runId: 'run-abc-123', playedAt: new Date().toISOString() };
+  const { profile, key } = await post('/api/profiles', { name: 'Offliner', level: 'teen' });
+  const body = { id: profile.id, key, gameId: 'math', score: 700, runId: 'run-abc-123', playedAt: new Date().toISOString() };
   const first = await post('/api/profiles/record', body);
   const second = await post('/api/profiles/record', body);
   assert.equal(first.isNewBest, true);
@@ -173,8 +173,9 @@ test('the offline queue keeps results while the network is down and sends each e
   global.fetch = (url, opts) => (online ? realFetch(`${s.base}${url}`, opts) : Promise.reject(new TypeError('offline')));
   t.after(() => { global.fetch = realFetch; delete global.localStorage; });
   const post = (p, body) => realFetch(`${s.base}${p}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.json());
-  const { profile } = await post('/api/profiles', { name: 'Queued', level: 'teen' });
+  const { profile, key } = await post('/api/profiles', { name: 'Queued', level: 'teen' });
   const offline = await import('../public/shared/offline.js');
+  offline.rememberKey(profile.id, key);
   offline.enqueue({ profileId: profile.id, gameId: 'clash', score: 800, streak: 2 });
   offline.enqueue({ profileId: profile.id, gameId: 'clash', score: 1200, streak: 5 });
   assert.equal(offline.pending(), 2);
@@ -182,7 +183,7 @@ test('the offline queue keeps results while the network is down and sends each e
   online = true;
   // Simulate a lost answer: the first result already reached the server, but the phone does not know.
   const first = JSON.parse(store.get('op:queue'))[0];
-  await post('/api/profiles/record', first);
+  await post('/api/profiles/record', { ...first, key });
   let synced = 0;
   offline.onSynced((n) => (synced += n));
   assert.equal(await offline.flush(), 0, 'online: the queue empties');
@@ -202,8 +203,9 @@ test('a result for a deleted profile is dropped so it cannot block the queue', a
   global.fetch = (url, opts) => realFetch(`${s.base}${url}`, opts);
   t.after(() => { global.fetch = realFetch; delete global.localStorage; });
   const post = (p, body) => realFetch(`${s.base}${p}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.json());
-  const { profile } = await post('/api/profiles', { name: 'Keeper', level: 'teen' });
+  const { profile, key } = await post('/api/profiles', { name: 'Keeper', level: 'teen' });
   const offline = await import('../public/shared/offline.js');
+  offline.rememberKey(profile.id, key);
   offline.enqueue({ profileId: 'p_deadbeef', gameId: 'math', score: 10 });
   offline.enqueue({ profileId: profile.id, gameId: 'math', score: 20 });
   assert.equal(await offline.flush(), 0);
@@ -221,8 +223,9 @@ test('a flush that found nothing to send does not stop later flushes from workin
   global.fetch = (url, opts) => realFetch(`${s.base}${url}`, opts);
   t.after(() => { global.fetch = realFetch; delete global.localStorage; });
   const post = (p, body) => realFetch(`${s.base}${p}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.json());
-  const { profile } = await post('/api/profiles', { name: 'Empty First', level: 'teen' });
+  const { profile, key } = await post('/api/profiles', { name: 'Empty First', level: 'teen' });
   const offline = await import('../public/shared/offline.js');
+  offline.rememberKey(profile.id, key);
   assert.equal(await offline.flush(), 0, 'nothing waiting');
   offline.enqueue({ profileId: profile.id, gameId: 'memory', score: 321 });
   assert.equal(await offline.flush(), 0, 'the result is sent by a later flush');

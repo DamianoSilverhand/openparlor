@@ -1,4 +1,5 @@
 require('./check-node');
+const crypto = require('crypto');
 const http = require('http');
 const https = require('https');
 const fs = require('fs');
@@ -237,16 +238,35 @@ async function handleRequest(req, res) {
       const out = profiles.importProfile(body);
       return out.error ? json(res, 400, out) : json(res, 200, out);
     }
-    const m = pathname.match(/^\/api\/profiles\/(p_[0-9a-f]{8})(?:\/(export|history))?$/);
+    const m = pathname.match(/^\/api\/profiles\/(p_[0-9a-f]{8})(?:\/(export|history|pin|unlock))?$/);
     if (m) {
       const [, id, what] = m;
       if (!profiles.get(id)) return json(res, 404, { error: 'profile not found' });
+      // Changing, exporting or deleting a profile needs one of its keys, sent in the X-Profile-Key header.
+      const key = req.headers['x-profile-key'];
+      const mine = profiles.owns(id, key);
       if (req.method === 'GET' && what === 'export') {
+        if (!mine) return json(res, 403, { error: 'This profile belongs to another device.' });
         res.setHeader('Content-Disposition', `attachment; filename="openparlor-${id}.json"`);
-        return json(res, 200, profiles.exportProfile(id));
+        return json(res, 200, profiles.exportProfile(id, key));
       }
       if (req.method === 'GET' && what === 'history') return json(res, 200, { games: history.forProfile(id, url.searchParams.get('limit')) });
-      if (req.method === 'DELETE' && !what) return json(res, 200, { deleted: profiles.remove(id) });
+      if (req.method === 'DELETE' && !what) {
+        if (!mine) return json(res, 403, { error: 'This profile belongs to another device.' });
+        return json(res, 200, { deleted: profiles.remove(id) });
+      }
+      if (req.method === 'POST' && what === 'pin') {
+        const body = await readBody(req);
+        if (body === null) return;
+        const out = profiles.setPin(id, key, body.pin === null ? null : body.pin);
+        return json(res, out.status || 200, out);
+      }
+      if (req.method === 'POST' && what === 'unlock') {
+        const body = await readBody(req);
+        if (body === null) return;
+        const out = profiles.unlock(id, body.pin);
+        return json(res, out.status || 200, out);
+      }
     }
   }
   if (pathname === '/api/profiles' && req.method === 'GET') {
@@ -257,15 +277,17 @@ async function handleRequest(req, res) {
     if (!config.profiles.enabled) return json(res, 404, { error: 'profiles are turned off' });
     const body = await readBody(req);
     if (body === null) return;
-    const p = profiles.upsert(body);
-    return p ? json(res, 200, { profile: p }) : json(res, 400, { error: 'bad profile' });
+    const out = profiles.save({ ...body, key: req.headers['x-profile-key'] || body.key });
+    return json(res, out.status || 200, out);
   }
   if (pathname === '/api/profiles/record' && req.method === 'POST') {
     if (!config.profiles.enabled) return json(res, 404, { error: 'profiles are turned off' });
     const body = await readBody(req);
     if (body === null) return;
+    if (!profiles.get(body.id)) return json(res, 404, { error: 'profile not found' });
+    if (!profiles.owns(body.id, req.headers['x-profile-key'] || body.key)) return json(res, 403, { error: 'This profile belongs to another device.' });
     const resObj = profiles.record(body.id, body.gameId, body.score, body.streak, 'solo', { runId: body.runId, playedAt: body.playedAt });
-    return resObj ? json(res, 200, resObj) : json(res, 404, { error: 'profile not found' });
+    return resObj ? json(res, 200, resObj) : json(res, 400, { error: 'unknown game' });
   }
   // Word Builder and Word Match read their word lists here: the core files plus anything in content/packs/.
   if (pathname === '/api/content/scramble' && req.method === 'GET') return json(res, 200, content.scramble);
@@ -353,7 +375,19 @@ wss.on('connection', (ws) => {
     if (msg.t === 'join') {
       const room = rooms.get(msg.room);
       if (!room) return fail('noroom', 'No room with that code. Check the TV and try again.');
+      // A profile is used only by a device that holds its key; anyone else plays as a guest (nothing saved to it).
+      const profileId = config.profiles.enabled && profiles.owns(msg.profileId, msg.profileKey) ? msg.profileId : null;
       let p = room.byToken(msg.token);
+      // The owner of a profile already in the room (a new phone, or a phone that lost its saved seat) takes that seat
+      // back instead of joining a second time as "Name 2". The old phone is told and stops.
+      const seat = !p && profileId ? room.byProfile(profileId) : null;
+      if (seat) {
+        room.send(seat.ws, { t: 'moved' });
+        if (seat.ws) seat.ws.close();
+        seat.ws = null;
+        seat.token = crypto.randomBytes(12).toString('hex');
+        p = seat;
+      }
       if (p) {
         if (p.ws && p.ws !== ws) p.ws.close();
         p.ws = ws;
@@ -364,7 +398,7 @@ wss.on('connection', (ws) => {
         const chose = msg.audience === true;
         const midGame = !!(room.game || room.briefing) && !room.def().lateJoin;
         const full = config.limits.maxPlayers > 0 && room.players.size >= config.limits.maxPlayers;
-        p = room.addPlayer(msg.name, msg.avatar, ws, msg.profileId, msg.level, { audience: chose || midGame || full, auto: !chose });
+        p = room.addPlayer(msg.name, msg.avatar, ws, profileId, msg.level, { audience: chose || midGame || full, auto: !chose });
       }
       ctx.room = room;
       ctx.pid = p.id;

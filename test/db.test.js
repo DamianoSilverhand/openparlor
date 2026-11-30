@@ -220,24 +220,30 @@ test('an unreadable old JSON file is left alone and does not stop the server', a
 test('the HTTP API: leaderboard, history, export, import and delete', async (t) => {
   const s = await startServer();
   t.after(() => s.stop());
-  const { profile } = await post(s.base, '/api/profiles', { name: 'Webby', avatar: 2, level: 'teen' });
-  await post(s.base, '/api/profiles/record', { id: profile.id, gameId: 'logic', score: 1500, streak: 3 });
+  const { profile, key } = await post(s.base, '/api/profiles', { name: 'Webby', avatar: 2, level: 'teen' });
+  assert.match(key, /^[0-9a-f]{32}$/, 'a new profile comes with a key for this device');
+  await post(s.base, '/api/profiles/record', { id: profile.id, key, gameId: 'logic', score: 1500, streak: 3 });
   const board = await (await fetch(`${s.base}/api/leaderboard?game=logic`)).json();
   assert.deepEqual(board.entries.map((e) => [e.name, e.best]), [['Webby', 1500]]);
   assert.equal((await fetch(`${s.base}/api/leaderboard?game=bogus`)).status, 400);
   assert.deepEqual((await (await fetch(`${s.base}/api/history`)).json()).games, []);
-  const exp = await fetch(`${s.base}/api/profiles/${profile.id}/export`);
+  const mine = { 'X-Profile-Key': key };
+  assert.equal((await fetch(`${s.base}/api/profiles/${profile.id}/export`)).status, 403, 'no key, no export');
+  const exp = await fetch(`${s.base}/api/profiles/${profile.id}/export`, { headers: mine });
   assert.match(exp.headers.get('content-disposition'), /attachment/);
   const bundle = await exp.json();
   assert.equal(bundle.profile.name, 'Webby');
+  assert.equal(bundle.key, key, 'the file carries the key, so importing it brings the profile along');
   assert.equal((await fetch(`${s.base}/api/profiles/p_00000000/export`)).status, 404);
   assert.equal((await fetch(`${s.base}/api/profiles/not-an-id`, { method: 'DELETE' })).status, 404);
   assert.equal((await post(s.base, '/api/profiles/import', { hello: 1 })).error.length > 0, true);
-  const del = await (await fetch(`${s.base}/api/profiles/${profile.id}`, { method: 'DELETE' })).json();
+  assert.equal((await fetch(`${s.base}/api/profiles/${profile.id}`, { method: 'DELETE' })).status, 403, 'no key, no delete');
+  const del = await (await fetch(`${s.base}/api/profiles/${profile.id}`, { method: 'DELETE', headers: mine })).json();
   assert.equal(del.deleted, true);
   assert.equal((await (await fetch(`${s.base}/api/profiles`)).json()).profiles.length, 0);
   const back = await post(s.base, '/api/profiles/import', bundle);
   assert.equal(back.profile.stats.bests.logic, 1500);
+  assert.match(back.key, /^[0-9a-f]{32}$/);
 });
 
 test('with profiles off, scores and history endpoints are off but group records stay', async (t) => {

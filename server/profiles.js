@@ -17,7 +17,7 @@ function shape(row, statRows) {
     if (s.best > 0) stats.bests[s.game_id] = s.best;
     stats.streaks[s.game_id] = { current: s.streak_current, best: s.streak_best, lastDate: s.streak_last_date, bestRun: s.best_run };
   }
-  return { id: row.id, name: row.name, avatar: row.avatar, level: bands.fromLegacy(row.band) || bands.ids[0], stats };
+  return { id: row.id, name: row.name, avatar: row.avatar, level: bands.fromLegacy(row.band) || bands.ids[0], hasPin: !!row.pin_hash, stats };
 }
 
 function list() {
@@ -43,6 +43,7 @@ const newId = (db) => {
   return id;
 };
 
+// Internal and for tests: creates or updates a profile with no ownership check. The app's endpoint uses save().
 function upsert({ id, name, avatar, level }) {
   const db = getDb();
   const n = clean(name, 14);
@@ -69,6 +70,94 @@ function upsert({ id, name, avatar, level }) {
     db.run('INSERT INTO profiles (id, name, avatar, band, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)', pid, n, av, band, now, now);
     return get(pid);
   });
+}
+
+// ---- who a profile belongs to ---------------------------------------------------------------------------------------
+// A profile can be used, changed, exported or deleted only from a device that holds one of its keys. The key is made when
+// the profile is created (or claimed, or unlocked with its PIN) and given to that device once; the server keeps a hash.
+const KEY_RE = /^[0-9a-f]{32}$/;
+const PIN_RE = /^\d{4,8}$/;
+const MAX_PIN_FAILS = 5;
+const PIN_LOCK_MS = 5 * 60 * 1000;
+const hashKey = (key) => crypto.createHash('sha256').update(key).digest('hex');
+
+function issueKey(db, profileId) {
+  const key = crypto.randomBytes(16).toString('hex');
+  db.run('INSERT INTO profile_keys (key_hash, profile_id, created_at) VALUES (?, ?, ?)', hashKey(key), profileId, new Date().toISOString());
+  return key;
+}
+
+// True when `key` is one of this profile's keys.
+function owns(id, key) {
+  if (typeof id !== 'string' || typeof key !== 'string' || !KEY_RE.test(key)) return false;
+  return !!getDb().get('SELECT 1 AS x FROM profile_keys WHERE key_hash = ? AND profile_id = ?', hashKey(key), id);
+}
+
+const claimed = (db, id) => !!db.get('SELECT 1 AS x FROM profile_keys WHERE profile_id = ?', id);
+
+// What the app calls when someone saves their name: { profile, key } or { error, status }.
+//   - With an id and its key: updates that profile (a name that belongs to someone else is refused).
+//   - A new name: creates the profile and returns its first key.
+//   - A name that exists: refused (409) unless the caller already holds its key. A profile from before keys existed has
+//     no key yet; the first device to use its name claims it.
+function save({ id, key, name, avatar, level }) {
+  const db = getDb();
+  const n = clean(name, 14);
+  if (!n) return { error: 'Enter a name.', status: 400 };
+  const band = bands.fromLegacy(level) || bands.ids[0];
+  const av = Number.isInteger(avatar) && avatar >= 0 && avatar < 12 ? avatar : 0;
+  const now = new Date().toISOString();
+  return db.transaction(() => {
+    if (id) {
+      if (!db.get('SELECT 1 AS x FROM profiles WHERE id = ?', id)) return { error: 'profile not found', status: 404 };
+      if (!owns(id, key)) return { error: 'This profile belongs to another device.', status: 403 };
+      if (db.get('SELECT id FROM profiles WHERE name = ? COLLATE NOCASE AND id <> ?', n, id)) return { error: 'That name belongs to someone else.', status: 409 };
+      db.run('UPDATE profiles SET name = ?, avatar = ?, band = ?, updated_at = ? WHERE id = ?', n, av, band, now, id);
+      return { profile: get(id), key };
+    }
+    const same = db.get('SELECT id, pin_hash FROM profiles WHERE name = ? COLLATE NOCASE', n);
+    if (same) {
+      if (owns(same.id, key)) return { profile: get(same.id), key };
+      if (!claimed(db, same.id)) return { profile: get(same.id), key: issueKey(db, same.id), claimed: true };
+      return { error: 'taken', status: 409, id: same.id, name: get(same.id).name, hasPin: !!same.pin_hash };
+    }
+    const pid = newId(db);
+    db.run('INSERT INTO profiles (id, name, avatar, band, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)', pid, n, av, band, now, now);
+    return { profile: get(pid), key: issueKey(db, pid) };
+  });
+}
+
+// The owner sets (or with pin null, removes) the PIN that unlocks the profile on another device.
+function setPin(id, key, pin) {
+  if (!owns(id, key)) return { error: 'This profile belongs to another device.', status: 403 };
+  if (pin !== null && (typeof pin !== 'string' || !PIN_RE.test(pin))) return { error: 'A PIN is 4 to 8 digits.', status: 400 };
+  let stored = null;
+  if (pin !== null) {
+    const salt = crypto.randomBytes(16).toString('hex');
+    stored = `${salt}:${crypto.scryptSync(pin, salt, 32).toString('hex')}`;
+  }
+  getDb().run('UPDATE profiles SET pin_hash = ?, pin_fails = 0, pin_locked_until = NULL WHERE id = ?', stored, id);
+  return { profile: get(id) };
+}
+
+// Someone on another device enters the PIN: a new key for that device, or an error. Five wrong tries lock it for five
+// minutes, which makes guessing a PIN slow.
+function unlock(id, pin) {
+  const db = getDb();
+  const row = typeof id === 'string' ? db.get('SELECT id, pin_hash, pin_fails, pin_locked_until FROM profiles WHERE id = ?', id) : null;
+  if (!row) return { error: 'profile not found', status: 404 };
+  if (!row.pin_hash) return { error: 'This profile has no PIN. Its owner can set one in Solo Practice.', status: 403 };
+  if (row.pin_locked_until && Date.parse(row.pin_locked_until) > Date.now()) return { error: 'Too many wrong PINs. Try again in a few minutes.', status: 429 };
+  const [salt, hash] = row.pin_hash.split(':');
+  const given = typeof pin === 'string' && PIN_RE.test(pin) ? crypto.scryptSync(pin, salt, 32) : null;
+  if (!given || !crypto.timingSafeEqual(given, Buffer.from(hash, 'hex'))) {
+    const fails = row.pin_fails + 1;
+    const lock = fails >= MAX_PIN_FAILS ? new Date(Date.now() + PIN_LOCK_MS).toISOString() : null;
+    db.run('UPDATE profiles SET pin_fails = ?, pin_locked_until = ? WHERE id = ?', lock ? 0 : fails, lock, id);
+    return { error: lock ? 'Too many wrong PINs. Try again in a few minutes.' : 'That PIN is not right.', status: lock ? 429 : 403 };
+  }
+  db.run('UPDATE profiles SET pin_fails = 0, pin_locked_until = NULL WHERE id = ?', id);
+  return { profile: get(id), key: issueKey(db, id) };
 }
 
 // Records one mini-game result: updates the personal best and the daily streak, and keeps the score for history.
@@ -134,7 +223,9 @@ function leaderboard(gameId, limit = 10) {
 }
 
 // ---- export and import of one person's data ---------------------------------------------------------------------------
-function exportProfile(id) {
+// The export carries the key of the device that made it, so importing the file elsewhere brings the profile with it.
+// Keep the file private: it works like the PIN.
+function exportProfile(id, key) {
   const db = getDb();
   const p = db.get('SELECT * FROM profiles WHERE id = ?', id);
   if (!p) return null;
@@ -142,14 +233,16 @@ function exportProfile(id) {
     format: 'openparlor-profile',
     version: 1,
     exportedAt: new Date().toISOString(),
+    key: owns(id, key) ? key : undefined,
     profile: { id: p.id, name: p.name, avatar: p.avatar, level: p.band, gamesPlayed: p.games_played },
     stats: db.all('SELECT game_id, best, plays, streak_current, streak_best, streak_last_date, best_run FROM profile_game_stats WHERE profile_id = ?', id).map((r) => ({ ...r })),
     scores: db.all('SELECT game_id, score, mode, played_at FROM scores WHERE profile_id = ? ORDER BY played_at', id).map((r) => ({ ...r })),
   };
 }
 
-// Adds an exported profile. An existing profile with the same id has its stats merged (best of both); otherwise a new
-// profile is created, with a numbered name if the name is taken.
+// Adds an exported profile. An existing profile with the same id has its stats merged (best of both), but only when the
+// file carries one of its keys (or the profile has no owner yet); otherwise a new profile is created, with a numbered
+// name if the name is taken. Returns { profile, key } with a key for this device.
 function importProfile(bundle) {
   const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
   if (!isObj(bundle) || bundle.format !== 'openparlor-profile' || bundle.version !== 1 || !isObj(bundle.profile)) return { error: 'This is not an OpenParlor profile export.' };
@@ -160,11 +253,14 @@ function importProfile(bundle) {
   const int = (v) => Math.max(0, Math.round(Number(v)) || 0);
   const db = getDb();
   const now = new Date().toISOString();
+  let key = null;
   const pid = db.transaction(() => {
     let target = typeof bundle.profile.id === 'string' && ID_RE.test(bundle.profile.id) ? db.get('SELECT id FROM profiles WHERE id = ?', bundle.profile.id) : null;
+    if (target && !owns(target.id, bundle.key) && claimed(db, target.id)) target = null; // someone else's profile: import as a new one
     let id;
     if (target) {
       id = target.id;
+      key = owns(id, bundle.key) ? bundle.key : issueKey(db, id);
     } else {
       let unique = name;
       for (let i = 2; db.get('SELECT 1 AS x FROM profiles WHERE name = ? COLLATE NOCASE', unique); i++) unique = `${name.slice(0, 12)} ${i}`;
@@ -172,6 +268,7 @@ function importProfile(bundle) {
       const band = bands.fromLegacy(bundle.profile.level) || bands.ids[0];
       const av = Number.isInteger(bundle.profile.avatar) && bundle.profile.avatar >= 0 && bundle.profile.avatar < 12 ? bundle.profile.avatar : 0;
       db.run('INSERT INTO profiles (id, name, avatar, band, games_played, created_at, updated_at) VALUES (?, ?, ?, ?, 0, ?, ?)', id, unique, av, band, now, now);
+      key = issueKey(db, id);
     }
     for (const s of stats) {
       if (!isObj(s) || !isGameId(s.game_id)) continue;
@@ -191,7 +288,7 @@ function importProfile(bundle) {
     db.run('UPDATE profiles SET games_played = MAX(games_played, ?), updated_at = ? WHERE id = ?', int(bundle.profile.gamesPlayed), now, id);
     return id;
   });
-  return { profile: get(pid) };
+  return { profile: get(pid), key };
 }
 
-module.exports = { list, get, upsert, record, remove, leaderboard, exportProfile, importProfile, registerGameIds, isGameId, ID_RE };
+module.exports = { list, get, upsert, save, owns, setPin, unlock, record, remove, leaderboard, exportProfile, importProfile, registerGameIds, isGameId, ID_RE };

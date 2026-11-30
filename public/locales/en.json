@@ -81,5 +81,18 @@
   "room.allow": "Hand over",
   "room.deny": "No",
   "room.hostAway": "{name}'s phone dropped. The game waits a moment for them to come back.",
-  "room.left": "left"
+  "room.left": "left",
+  "profile.pin": "PIN",
+  "profile.unlock": "Unlock",
+  "profile.taken": "{name} is someone else's profile. Choose another name, or ask them to set a PIN in Solo Practice so they can use it on this phone.",
+  "profile.takenPin": "{name} is a profile with a PIN. If it's yours, enter the PIN. Otherwise choose another name.",
+  "profile.offline": "Could not reach the server. Try again.",
+  "room.movedTitle": "Playing on another phone",
+  "room.movedBody": "Your profile joined this room from another phone, so this one has stopped.",
+  "solo.setPin": "Set a PIN",
+  "solo.changePin": "Change PIN",
+  "solo.removePin": "Remove PIN",
+  "solo.pinPrompt": "Choose a PIN of 4 to 8 digits. You'll need it to use {name} on another phone or tablet.",
+  "solo.pinSet": "PIN saved.",
+  "solo.pinRemoved": "PIN removed."
 }

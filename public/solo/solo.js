@@ -1,6 +1,6 @@
 import { h, avatar, AVATARS, soundToggle } from '/shared/ui.js';
 import '/shared/pwa.js';
-import { cachedProfiles, cacheProfiles, applyLocally, enqueue, flush, pending, startSync, onSynced } from '/shared/offline.js';
+import { cachedProfiles, cacheProfiles, applyLocally, enqueue, flush, pending, startSync, onSynced, ownedProfiles, saveProfile, unlockProfile, setProfilePin, keyHeader, rememberKey, forgetKey } from '/shared/offline.js';
 import { config, bands, bandLabel, tierOfBand } from '/shared/config.js';
 import { t } from '/shared/i18n.js';
 import { play as sfx } from '/shared/sound.js';
@@ -32,13 +32,13 @@ async function loadProfiles() {
   try {
     const r = await fetch('/api/profiles');
     const d = await r.json();
-    profiles = d.profiles || [];
-    cacheProfiles(profiles);
+    cacheProfiles(d.profiles || []);
     offline = false;
   } catch {
-    profiles = cachedProfiles();
     offline = true;
   }
+  // Only profiles that belong to this device (see offline.js).
+  profiles = ownedProfiles(cachedProfiles());
 }
 
 function profileScreen() {
@@ -61,25 +61,40 @@ function profileScreen() {
   drawLvl();
   drawAv();
 
+  const opened = async (p) => {
+    profile = p;
+    await loadProfiles();
+    hubScreen();
+  };
+  // A name that is someone's profile on another device: unlock it with its PIN, or choose another name.
+  const takenBox = h('div', { class: 'taken', hidden: true });
   const create = async () => {
     const n = name.value.trim();
     if (!n) return name.focus();
+    takenBox.hidden = true;
     let d;
     try {
-      const r = await fetch('/api/profiles', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: n, avatar: pick, level: lvl }),
-      });
-      d = await r.json();
+      d = await saveProfile({ name: n, avatar: pick, level: lvl });
     } catch {
       return alert(t('solo.needsConnection'));
     }
-    if (d.profile) {
-      profile = d.profile;
-      await loadProfiles();
-      hubScreen();
-    }
+    if (d.profile) return opened(d.profile);
+    if (d.error !== 'taken') return alert(d.error || t('solo.needsConnection'));
+    const pin = h('input', { class: 'input', type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: 8, placeholder: t('profile.pin') });
+    const msg = h('p', { class: 'status' });
+    const unlock = async () => {
+      const r = await unlockProfile(d.id, pin.value.trim()).catch(() => ({ error: t('profile.offline') }));
+      if (r.profile) return opened(r.profile);
+      msg.textContent = r.error;
+    };
+    pin.addEventListener('keydown', (e) => e.key === 'Enter' && unlock());
+    takenBox.replaceChildren(...[
+      h('div', { class: 'err' }, d.hasPin ? t('profile.takenPin', { name: d.name }) : t('profile.taken', { name: d.name })),
+      d.hasPin && pin,
+      d.hasPin && h('button', { class: 'btn block', onclick: unlock }, t('profile.unlock')),
+      msg,
+    ].filter(Boolean));
+    takenBox.hidden = false;
   };
 
   app.replaceChildren(
@@ -100,6 +115,7 @@ function profileScreen() {
       h('details', { class: 'card pad', open: profiles.length === 0 },
         h('summary', { style: { fontFamily: 'var(--display)', fontWeight: 800, cursor: 'pointer' } }, t('solo.addPerson')),
         h('div', { class: 'field', style: { marginTop: '12px' } }, h('label', null, 'Name'), name),
+        takenBox,
         bands.length > 1 && h('div', { class: 'field' }, h('label', null, t('level.label')), lvlSeg),
         h('div', { class: 'field' }, h('label', null, 'Animal'), grid),
         h('button', { class: 'btn block', style: { marginTop: '10px' }, onclick: create }, 'Save & Start'),
@@ -131,17 +147,55 @@ function hubScreen() {
         }),
       ),
       h('div', { class: 'data-links' },
-        h('a', { class: 'link', href: `/api/profiles/${profile.id}/export`, download: `openparlor-${profile.name}.json` }, t('solo.download')),
+        h('button', { class: 'link', onclick: downloadProfile }, t('solo.download')),
+        h('button', { class: 'link', onclick: () => changePin(true) }, profile.hasPin ? t('solo.changePin') : t('solo.setPin')),
+        profile.hasPin && h('button', { class: 'link', onclick: () => changePin(false) }, t('solo.removePin')),
         h('button', { class: 'link', onclick: deleteProfile }, t('solo.delete')),
       ),
     ),
   );
 }
 
+// The download needs this device's key, so it is fetched here and saved as a file.
+async function downloadProfile() {
+  try {
+    const r = await fetch(`/api/profiles/${profile.id}/export`, { headers: keyHeader(profile.id) });
+    if (!r.ok) throw new Error(String(r.status));
+    const url = URL.createObjectURL(await r.blob());
+    const a = h('a', { href: url, download: `openparlor-${profile.name}.json` });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  } catch {
+    alert(t('solo.needsConnection'));
+  }
+}
+
+// A PIN lets the owner use this profile on another phone or tablet.
+async function changePin(set) {
+  let pin = null;
+  if (set) {
+    pin = prompt(t('solo.pinPrompt', { name: profile.name }));
+    if (pin === null) return;
+    pin = pin.trim();
+  }
+  try {
+    const d = await setProfilePin(profile.id, pin);
+    if (!d.profile) return alert(d.error);
+    profile = { ...profile, hasPin: d.profile.hasPin };
+    alert(set ? t('solo.pinSet') : t('solo.pinRemoved'));
+    hubScreen();
+  } catch {
+    alert(t('solo.needsConnection'));
+  }
+}
+
 async function deleteProfile() {
   if (!confirm(t('solo.deleteConfirm', { name: profile.name }))) return;
   try {
-    await fetch(`/api/profiles/${profile.id}`, { method: 'DELETE' });
+    const r = await fetch(`/api/profiles/${profile.id}`, { method: 'DELETE', headers: keyHeader(profile.id) });
+    if (r.ok) forgetKey(profile.id);
   } catch {}
   profile = null;
   await loadProfiles();
@@ -154,6 +208,7 @@ function importProfile(input) {
   if (!file) return;
   file.text().then((text) => fetch('/api/profiles/import', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: text })).then((r) => r.json()).then(async (d) => {
     if (d.profile) {
+      rememberKey(d.profile.id, d.key);
       profile = d.profile;
       await loadProfiles();
       hubScreen();

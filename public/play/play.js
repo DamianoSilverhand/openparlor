@@ -7,6 +7,7 @@ import { config, bands, bandId, bandLabel } from '/shared/config.js';
 import { t } from '/shared/i18n.js';
 import { connect, mergeState } from '/shared/net.js';
 import { keepAwake } from '/shared/wake.js';
+import { ownedProfiles, profileKey, saveProfile, unlockProfile } from '/shared/offline.js';
 
 // Games are loaded on demand from the paths the server lists in s.games (see docs/GAME-SDK.md).
 const loaded = new Map();
@@ -81,6 +82,7 @@ function joinScreen(message) {
   const name = h('input', { class: 'input', maxlength: 14, placeholder: 'Your name', autocomplete: 'nickname', value: store.get('op:name') || '' });
   const grid = h('div', { class: 'avatars' });
   const savedBox = h('div', { class: 'prof-list' });
+  const nameLabel = h('label', null, t('profile.name')); // "Or enter a new name" once this phone's own profiles are listed
   const lvlSeg = h('div', { class: 'seg' });
   const drawLvl = () =>
     lvlSeg.replaceChildren(
@@ -102,12 +104,14 @@ function joinScreen(message) {
     store.set('op:name', n);
     store.set('op:avatar', av);
     if (level) store.set('op:level', level);
-    send({ t: 'join', room, name: n, avatar: av, level, profileId, audience: watch });
+    send({ t: 'join', room, name: n, avatar: av, level, profileId, profileKey: profileKey(profileId), audience: watch });
   };
 
+  // Only the profiles that belong to this phone are offered. Someone else's name cannot be picked from a list.
   if (config.profiles.enabled) fetch('/api/profiles').then((r) => r.json()).then((d) => {
-    const list = d.profiles || [];
+    const list = ownedProfiles(d.profiles);
     if (!list.length) return;
+    nameLabel.textContent = t('profile.orNew');
     savedBox.replaceChildren(
       h('label', { style: { display: 'block', fontFamily: 'var(--display)', fontWeight: 800, marginBottom: '6px' } }, t('profile.tap')),
       h('div', { class: 'prof-grid' },
@@ -121,24 +125,40 @@ function joinScreen(message) {
     );
   }).catch(() => {});
 
+  // A name that is already someone's profile on another phone: unlock it with its PIN, or choose another name.
+  const takenBox = h('div', { class: 'taken', hidden: true });
+  const showTaken = (d) => {
+    const pin = h('input', { class: 'input', type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: 8, placeholder: t('profile.pin') });
+    const msg = h('p', { class: 'status' });
+    const unlock = async () => {
+      const r = await unlockProfile(d.id, pin.value.trim()).catch(() => ({ error: t('profile.offline') }));
+      if (r.profile) return joinWith(r.profile.name, r.profile.avatar, r.profile.level, r.profile.id);
+      msg.textContent = r.error;
+    };
+    pin.addEventListener('keydown', (e) => e.key === 'Enter' && unlock());
+    takenBox.replaceChildren(...[
+      h('div', { class: 'err' }, d.hasPin ? t('profile.takenPin', { name: d.name }) : t('profile.taken', { name: d.name })),
+      d.hasPin && pin,
+      d.hasPin && h('button', { class: 'btn block', onclick: unlock }, t('profile.unlock')),
+      msg,
+    ].filter(Boolean));
+    takenBox.hidden = false;
+    if (d.hasPin) pin.focus();
+  };
+
   const submit = async () => {
     const n = name.value.trim();
     if (!n) return name.focus();
-    let profileId = null;
-    let useName = n;
-    let useAvatar = pick;
-    let useLevel = lvl;
-    if (config.profiles.enabled) try {
-      const r = await fetch('/api/profiles', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: n, avatar: pick, level: lvl }) });
-      const data = await r.json();
-      if (data.profile) {
-        profileId = data.profile.id;
-        useName = data.profile.name;
-        useAvatar = data.profile.avatar;
-        useLevel = data.profile.level;
-      }
-    } catch {}
-    joinWith(useName, useAvatar, useLevel, profileId);
+    takenBox.hidden = true;
+    if (config.profiles.enabled) {
+      let d = null;
+      try {
+        d = await saveProfile({ name: n, avatar: pick, level: lvl });
+      } catch {}
+      if (d && d.profile) return joinWith(d.profile.name, d.profile.avatar, d.profile.level, d.profile.id);
+      if (d && d.error === 'taken') return showTaken(d);
+    }
+    joinWith(n, pick, lvl, null); // profiles off, or the server could not save one: play without saving
   };
   name.addEventListener('keydown', (e) => e.key === 'Enter' && submit());
   mount('join', () => ({
@@ -147,7 +167,8 @@ function joinScreen(message) {
       h('h1', { class: 'title' }, `Room ${room}`),
       message && h('div', { class: 'err' }, message),
       savedBox,
-      h('div', { class: 'field' }, h('label', null, t('profile.orNew')), name),
+      h('div', { class: 'field' }, nameLabel, name),
+      takenBox,
       bands.length > 1 && h('div', { class: 'field' }, h('label', null, t('level.label')), lvlSeg),
       h('div', { class: 'field' }, h('label', null, 'Pick an animal'), grid),
       watchBtn,
@@ -282,6 +303,11 @@ if (!room) {
         joined = false;
         net.close();
         messageScreen('You were removed', 'The host took you out of the room. You can join again if that was a mistake.', { label: 'Join again', fn: () => location.reload() });
+      } else if (m.t === 'moved') {
+        store.del(saveKey);
+        joined = false;
+        net.close();
+        messageScreen(t('room.movedTitle'), t('room.movedBody'), { label: t('room.joinAgain'), fn: () => location.reload() });
       } else if (m.t === 'left') {
         store.del(saveKey);
         joined = false;
