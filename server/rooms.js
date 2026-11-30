@@ -27,6 +27,11 @@ function configuredDefaults(def) {
 const CODE_LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ';
 const BRIEF_MS = 30000;
 const AVATAR_COUNT = 12;
+// A player whose phone has been gone this long while the room is in the lobby is taken off the list, so old name tags do
+// not pile up, keep their name, or count towards the player limit. (During a game they stay until it ends.)
+const GHOST_MS = 3 * 60 * 1000;
+// How often one player may ask the host for the role.
+const ASK_EVERY_MS = 20000;
 
 class Room {
   constructor(code) {
@@ -46,6 +51,9 @@ class Room {
     this.settingsAll = {};
     for (const [id, def] of Object.entries(GAMES)) this.settingsAll[id] = { ...def.defaults, ...configuredDefaults(def) };
     this.touched = Date.now();
+    this.hostWait = null; // timer while the host's phone is away (see reassignHost)
+    this.autoPaused = false; // the room paused the game because the host dropped
+    this.hostAsk = null; // { id, at }: a player who asked to become host
   }
 
   get settings() {
@@ -134,6 +142,8 @@ class Room {
       case 'aud':
         if (this.game && typeof this.game.audienceVote === 'function') this.game.audienceVote(p.id, msg.idx);
         return;
+      case 'leave':
+        return this.removeParticipant(p, 'left');
     }
   }
 
@@ -186,11 +196,120 @@ class Room {
     return p;
   }
 
+  // Keeps the room with a host who is here. A host whose phone drops (screen locked, app switched, a Wi-Fi blip) keeps the
+  // role for config.host.graceSeconds, and a game in progress is paused meanwhile, so nobody can take the room over by
+  // waiting for a blip. If they are not back by then, the next player who is here becomes host. Someone who left or was
+  // removed passes it on at once.
   reassignHost() {
     const host = this.players.get(this.hostId);
-    if (host && host.connected) return;
-    const next = [...this.players.values()].find((p) => p.connected);
+    if (host && host.connected) return this.hostBack();
+    const graceMs = config.host.graceSeconds * 1000;
+    if (host && !host.left && host.leftAt && Date.now() - host.leftAt < graceMs) return this.waitForHost(host.leftAt + graceMs - Date.now());
+    this.clearHostWait();
+    this.autoPaused = false; // the new host decides when to resume
+    const next = this.nextHost();
     if (next) this.hostId = next.id;
+  }
+
+  // The player the host role goes to next: the first one who is here, other than `except`.
+  nextHost(except = null) {
+    return [...this.players.values()].find((p) => p.connected && !p.left && p.id !== except) || null;
+  }
+
+  gameCanPause() {
+    if (!this.game || typeof this.game.togglePause !== 'function') return false;
+    return typeof this.game.canPause === 'function' ? !!this.game.canPause() : this.game.phase !== 'final';
+  }
+
+  waitForHost(ms) {
+    if (this.game && !this.game.paused && this.gameCanPause()) {
+      this.game.togglePause();
+      this.autoPaused = true;
+    }
+    if (this.hostWait) return;
+    this.hostWait = setTimeout(() => {
+      this.hostWait = null;
+      this.reassignHost();
+      this.update();
+    }, Math.max(1, ms));
+    this.hostWait.unref();
+  }
+
+  clearHostWait() {
+    clearTimeout(this.hostWait);
+    this.hostWait = null;
+  }
+
+  // The host came back in time: carry on where the game was.
+  hostBack() {
+    this.clearHostWait();
+    if (this.autoPaused && this.game && this.game.paused) this.game.togglePause();
+    this.autoPaused = false;
+  }
+
+  setHost(id) {
+    this.hostId = id;
+    this.hostAsk = null;
+    this.clearHostWait();
+    this.autoPaused = false;
+  }
+
+  // A player asks for the host role. It is theirs at once if the host is away (or the room allows taking it); otherwise
+  // the host sees the request and decides.
+  askHost(p) {
+    if (!p || p.left || p.id === this.hostId) return;
+    const host = this.players.get(this.hostId);
+    if (config.host.allowClaim || !host || !host.connected) {
+      this.setHost(p.id);
+      return this.update();
+    }
+    const now = Date.now();
+    if (p.lastAsk && now - p.lastAsk < ASK_EVERY_MS) return;
+    p.lastAsk = now;
+    this.hostAsk = { id: p.id, at: now };
+    this.update();
+  }
+
+  // Someone leaves for good: the Leave button, or the host removing them. In the lobby they are simply gone. During a
+  // game they stay on the list, marked as left, until it ends, because the game may still point at them (the drawer,
+  // the author of an answer, a quiz team); games already treat them like someone whose phone is off. Their seat token
+  // stops working either way, so leaving cannot be undone by a reconnect.
+  removeParticipant(p, reason) {
+    const ws = p.ws;
+    p.ws = null;
+    p.token = null;
+    p.connected = false;
+    p.leftAt = Date.now();
+    if (this.hostAsk && this.hostAsk.id === p.id) this.hostAsk = null;
+    if (this.audience.delete(p.id)) {
+      // nothing else points at someone who was watching
+    } else if (this.game && this.players.has(p.id)) {
+      p.left = true;
+    } else {
+      this.players.delete(p.id);
+    }
+    if (p.id === this.hostId) {
+      const next = this.nextHost(p.id);
+      this.setHost(next ? next.id : null);
+    }
+    this.send(ws, { t: reason });
+    if (ws) ws.close();
+    this.playerChanged();
+  }
+
+  // Players gone from the lobby for a while are taken off, and so are watchers who left five minutes ago.
+  prune() {
+    const now = Date.now();
+    let changed = false;
+    for (const [id, p] of this.audience) {
+      if (!p.connected && p.leftAt && now - p.leftAt > 5 * 60 * 1000) changed = this.audience.delete(id) || changed;
+    }
+    if (!this.game && !this.briefing) {
+      for (const [id, p] of this.players) {
+        if (!p.connected && p.leftAt && now - p.leftAt > GHOST_MS && id !== this.hostId) changed = this.players.delete(id) || changed;
+      }
+    }
+    if (changed) this.update();
   }
 
   connectedCount() {
@@ -287,6 +406,8 @@ class Room {
   endGame() {
     if (this.game) this.game.destroy();
     this.game = null;
+    this.autoPaused = false;
+    for (const [id, p] of this.players) if (p.left) this.players.delete(id);
     for (const p of this.players.values()) p.score = 0;
     // People the room moved to the audience for this game (late arrivals, limited seats) get their seat back.
     for (const p of [...this.audience.values()]) if (p.autoAudience) this.moveToPlayers(p);
@@ -346,18 +467,36 @@ class Room {
           this.update();
         }
         return;
-      case 'claimHost':
-        if (config.host.allowClaim && !this.game && this.players.has(pid)) {
-          this.hostId = pid;
+      case 'askHost':
+      case 'claimHost': // the older name
+        return this.askHost(this.players.get(pid));
+      case 'answerHost': {
+        // The host says yes or no to a request. Yes only if the person asking is still here.
+        if (!isHost || !this.hostAsk) return;
+        const asker = this.players.get(this.hostAsk.id);
+        if (msg.yes === true && asker && asker.connected && !asker.left) this.setHost(asker.id);
+        else this.hostAsk = null;
+        this.update();
+        return;
+      }
+      case 'makeHost': {
+        // The host can hand over at any time, in a game too (for example before leaving early).
+        const to = this.players.get(msg.id);
+        if (isHost && to && to.connected && !to.left && to.id !== pid) {
+          this.setHost(to.id);
           this.update();
         }
         return;
-      case 'makeHost':
-        if (isHost && !this.game && this.players.has(msg.id)) {
-          this.hostId = msg.id;
-          this.update();
-        }
+      }
+      case 'leave': {
+        // Leaving for good. A host can say who takes over; otherwise it goes to the next player.
+        const me = this.participant(pid);
+        if (!me) return;
+        const to = this.players.get(msg.next);
+        if (isHost && to && to.connected && !to.left && to.id !== pid) this.setHost(to.id);
+        this.removeParticipant(me, 'left');
         return;
+      }
       case 'pause':
         if (isHost && this.game && typeof this.game.togglePause === 'function') {
           this.game.togglePause();
@@ -386,20 +525,13 @@ class Room {
         if ((isHost || this.atFinal()) && this.game && !this.startGame()) this.endGame();
         return;
       case 'lobby':
-        if (isHost || this.atFinal()) {
-          this.hostId = pid; // whoever heads back to the lobby can choose the next game
-          this.endGame();
-        }
+        // Anyone can head back once the game is over, but the host stays the host.
+        if (isHost || this.atFinal()) this.endGame();
         return;
       case 'kick': {
         if (!isHost || msg.id === pid) return;
         const p = this.participant(msg.id);
-        if (!p) return;
-        this.players.delete(p.id);
-        this.audience.delete(p.id);
-        this.send(p.ws, { t: 'kicked' });
-        if (p.ws) p.ws.close();
-        this.playerChanged();
+        if (p) this.removeParticipant(p, 'kicked');
         return;
       }
       case 'g':
@@ -453,7 +585,11 @@ class Room {
         score: p.score,
         level: p.level,
         connected: p.connected,
+        ...(p.left ? { left: true } : {}),
       })),
+      // The host's phone is away and the room is keeping the role for them for a moment.
+      hostAway: !!this.hostWait,
+      hostAsk: this.hostAsk && this.players.get(this.hostAsk.id) ? { id: this.hostAsk.id, name: this.players.get(this.hostAsk.id).name } : null,
     };
     const canPause = this.game ? (typeof this.game.canPause === 'function' ? this.game.canPause() : this.game.phase !== 'final') : false;
     const poll = this.game && this.game.poll ? this.game.pollState() : undefined;
@@ -475,8 +611,7 @@ class Room {
     }
     // Watchers see what the big screen shows (never a player's private state).
     for (const [id, p] of this.audience) {
-      if (!p.connected && p.leftAt && Date.now() - p.leftAt > 5 * 60 * 1000) this.audience.delete(id);
-      else if (p.ws) out(p.ws, { ...base, view: 'phone', me: p.id, audience: true, you: { id: p.id, name: p.name, avatar: p.avatar }, game: wrap(this.game && { ...this.game.tvState(), myVote: this.game.poll ? this.game.poll.votes.get(id) ?? null : null }) });
+      if (p.ws) out(p.ws, { ...base, view: 'phone', me: p.id, audience: true, you: { id: p.id, name: p.name, avatar: p.avatar }, game: wrap(this.game && { ...this.game.tvState(), myVote: this.game.poll ? this.game.poll.votes.get(id) ?? null : null }) });
     }
   }
 }
@@ -485,6 +620,7 @@ class Rooms {
   constructor() {
     this.map = new Map();
     setInterval(() => this.sweep(), 10 * 60 * 1000).unref();
+    setInterval(() => { for (const room of this.map.values()) room.prune(); }, 30 * 1000).unref();
   }
 
   // Returns null when the server is full of rooms (MAX_ROOMS). Empty rooms older than ten minutes are reclaimed first.
@@ -511,6 +647,7 @@ class Rooms {
         if (room.game) room.game.destroy();
         clearTimeout(room.briefTimer);
         clearTimeout(room.flushTimer);
+        room.clearHostWait();
         this.map.delete(code);
       }
     }

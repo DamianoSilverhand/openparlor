@@ -12,7 +12,8 @@
     "maxConnections": 2000
   },
   "host": {
-    "allowClaim": true
+    "allowClaim": false,
+    "graceSeconds": 45
   },
   "profiles": {
     "enabled": true

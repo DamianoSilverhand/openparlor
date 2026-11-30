@@ -231,3 +231,17 @@
 .more-note { text-align: center; color: var(--soft); font-weight: 700; margin: 2px 0; }
 .rank-list .r.gap { margin-top: 6px; border-style: dashed; }
 .brand-logo { display: block; height: 30px; width: auto; max-width: 70%; align-self: flex-start; margin-bottom: 2px; }
+
+/* room controls: leave, hand over host, and notices about the host */
+.room-bar { display: flex; justify-content: center; gap: 4px; flex-wrap: wrap; margin-top: 4px; }
+.room-bar .link { font-size: 0.9rem; padding: 6px 10px; }
+.room-notice { border: var(--border); border-radius: 12px; padding: 10px 12px; background: var(--card); box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px; font-weight: 700; }
+.room-notice[hidden] { display: none; }
+.room-notice.away { background: var(--mustard); color: var(--on-color); --soft: var(--on-color-soft); }
+.room-notice .row { display: flex; gap: 8px; }
+.room-notice .row .btn { flex: 1; padding: 0.6em; }
+.sheet-back { position: fixed; inset: 0; z-index: 40; background: rgba(29, 26, 23, 0.55); display: flex; align-items: flex-end; justify-content: center; padding: 12px; }
+.sheet { width: 100%; max-width: 520px; max-height: 85dvh; overflow: auto; padding: 18px; display: flex; flex-direction: column; gap: 10px; margin-bottom: env(safe-area-inset-bottom); }
+.sheet .pick { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; font: inherit; font-weight: 800; padding: 8px 10px; background: var(--card); border: var(--border); border-radius: 12px; cursor: pointer; }
+.sheet .pick .avatar { --s: 2rem; }
+.tag.left { opacity: 0.45; text-decoration: line-through; }

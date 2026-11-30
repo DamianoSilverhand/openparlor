@@ -22,6 +22,7 @@ export function connect({ onMessage, onOpen, onClose, banner = true }) {
   let up = false;
   let bannerEl = null;
   let bannerTimer = null;
+  let stopped = false; // closed on purpose (the player left or was removed): no more reconnecting
 
   const showBanner = (text) => {
     if (!banner) return;
@@ -66,7 +67,7 @@ export function connect({ onMessage, onOpen, onClose, banner = true }) {
   const open = () => {
     clearTimeout(retryTimer);
     retryTimer = null;
-    if (ws && ws.readyState <= 1) return; // already connecting or connected
+    if (stopped || (ws && ws.readyState <= 1)) return; // stopped, or already connecting or connected
     const socket = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`);
     ws = socket;
     socket.onopen = () => {
@@ -85,6 +86,7 @@ export function connect({ onMessage, onOpen, onClose, banner = true }) {
     socket.onclose = () => {
       if (ws !== socket) return;
       stopHeartbeat();
+      if (stopped) return;
       if (up) onClose && onClose();
       up = false;
       scheduleBanner();
@@ -115,5 +117,13 @@ export function connect({ onMessage, onOpen, onClose, banner = true }) {
       if (ws && ws.readyState === 1) ws.send(JSON.stringify(obj));
     },
     isUp: () => up,
+    // Close for good, without reconnecting.
+    close() {
+      stopped = true;
+      clearTimeout(retryTimer);
+      stopHeartbeat();
+      hideBanner();
+      if (ws) ws.close();
+    },
   };
 }

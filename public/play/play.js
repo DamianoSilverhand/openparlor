@@ -44,10 +44,11 @@ let joined = false;
 let net = null;
 
 function mount(key, build, s) {
+  roomControls(joined ? s : null);
   if (current.key === key) return current.api.update && current.api.update(s);
   if (current.api && current.api.destroy) current.api.destroy();
   current = { key, api: build(s) };
-  app.replaceChildren(current.api.el);
+  app.replaceChildren(notice, current.api.el, roomBar);
   window.scrollTo(0, 0);
 }
 const send = (o) => net && net.send(o);
@@ -158,14 +159,98 @@ function joinScreen(message) {
 // The brand logo (when one is configured) above the join screens.
 const brandLogo = () => config.brand.logo && h('img', { class: 'brand-logo', src: config.brand.logo, alt: config.brand.name });
 
-function messageScreen(title, body, action) {
+function messageScreen(title, body, action, second) {
   mount('msg:' + title, () => ({
     el: h('div', { class: 'screen' },
       h('h1', { class: 'title' }, title),
       h('p', { class: 'lead' }, body),
       action && h('button', { class: 'btn block', onclick: action.fn }, action.label),
+      second && h('button', { class: 'btn plain block', onclick: second.fn }, second.label),
     ),
   }));
+}
+
+// ---- room controls, under and above every screen once you are in a room ------------------------------------------
+// Below: Leave the room, and for the host, Hand over host (which works in a game too). Above: a host who has been asked
+// for the role answers here, and everyone sees when the host's phone has dropped and the room is waiting for them.
+const roomBar = h('div', { class: 'room-bar' });
+const notice = h('div', { class: 'room-notice', hidden: true });
+let sheetOpen = null;
+
+function roomControls(s) {
+  if (!s) {
+    roomBar.replaceChildren();
+    notice.hidden = true;
+    return;
+  }
+  const isHost = !s.audience && s.me === s.hostId;
+  const others = (s.players || []).filter((p) => p.id !== s.me && p.connected && !p.left);
+  roomBar.replaceChildren(...[
+    isHost && others.length > 0 && h('button', { class: 'link', onclick: () => openSheet('pass') }, t('room.passHost')),
+    h('button', { class: 'link', onclick: () => openSheet('leave') }, t('room.leave')),
+  ].filter(Boolean));
+  const host = (s.players || []).find((p) => p.id === s.hostId);
+  if (isHost && s.hostAsk) {
+    notice.className = 'room-notice';
+    notice.replaceChildren(
+      h('span', null, t('room.wantsHost', { name: s.hostAsk.name })),
+      h('div', { class: 'row' },
+        h('button', { class: 'btn', onclick: () => send({ t: 'answerHost', yes: true }) }, t('room.allow')),
+        h('button', { class: 'btn plain', onclick: () => send({ t: 'answerHost', yes: false }) }, t('room.deny')),
+      ),
+    );
+    notice.hidden = false;
+  } else if (!isHost && s.hostAway && host) {
+    notice.className = 'room-notice away';
+    notice.replaceChildren(h('span', null, t('room.hostAway', { name: host.name })));
+    notice.hidden = false;
+  } else {
+    notice.hidden = true;
+  }
+  if (sheetOpen) sheetOpen.update(s);
+}
+
+// A sheet over the screen. "leave": leave the room (a host also picks who takes over). "pass": hand over host and stay.
+function openSheet(mode) {
+  if (sheetOpen) sheetOpen.close();
+  const back = h('div', { class: 'sheet-back', onclick: (e) => e.target === back && close() });
+  const card = h('div', { class: 'card sheet', role: 'dialog', 'aria-modal': 'true' });
+  back.append(card);
+  function close() {
+    back.remove();
+    sheetOpen = null;
+  }
+  function update(s) {
+    const isHost = !s.audience && s.me === s.hostId;
+    if (mode === 'pass' && !isHost) return close();
+    const others = (s.players || []).filter((p) => p.id !== s.me && p.connected && !p.left).slice(0, 30);
+    const pick = (p, fn) => h('button', { class: 'pick', onclick: fn }, avatar(p), p.name);
+    const leave = (next) => { send({ t: 'leave', ...(next ? { next } : {}) }); close(); };
+    card.replaceChildren(...(mode === 'pass'
+      ? [
+        h('h2', null, t('room.passTitle')),
+        h('p', { class: 'lead' }, t('room.passBody')),
+        others.map((p) => pick(p, () => { send({ t: 'makeHost', id: p.id }); close(); })),
+        h('button', { class: 'btn plain block', onclick: close }, t('room.stay')),
+      ]
+      : isHost && others.length
+        ? [
+          h('h2', null, t('room.leaveTitle')),
+          h('p', { class: 'lead' }, t('room.leaveHostBody')),
+          others.map((p) => pick(p, () => leave(p.id))),
+          h('button', { class: 'btn red block', onclick: () => leave() }, t('room.leaveAny')),
+          h('button', { class: 'btn plain block', onclick: close }, t('room.stay')),
+        ]
+        : [
+          h('h2', null, t('room.leaveTitle')),
+          h('p', { class: 'lead' }, t('room.leaveBody')),
+          h('button', { class: 'btn red block', onclick: () => leave() }, t('room.leaveNow')),
+          h('button', { class: 'btn plain block', onclick: close }, t('room.stay')),
+        ]).flat());
+  }
+  sheetOpen = { close, update };
+  update(last);
+  document.body.append(back);
 }
 
 // ---- boot ------------------------------------------------------------------------------
@@ -195,7 +280,13 @@ if (!room) {
       } else if (m.t === 'kicked') {
         store.del(saveKey);
         joined = false;
+        net.close();
         messageScreen('You were removed', 'The host took you out of the room. You can join again if that was a mistake.', { label: 'Join again', fn: () => location.reload() });
+      } else if (m.t === 'left') {
+        store.del(saveKey);
+        joined = false;
+        net.close();
+        messageScreen(t('room.leftTitle'), t('room.leftBody'), { label: t('room.joinAgain'), fn: () => location.reload() }, { label: t('room.home'), fn: () => (location.href = '/') });
       } else if (m.t === 'state') {
         setServerNow(m.now);
         last = mergeState(last, m);
@@ -303,7 +394,7 @@ function lobby(s) {
           : 'Everyone ready? Choose your settings, then start.'
         : `Waiting for ${get(s.hostId) ? get(s.hostId).name : 'the host'} to start ${s.gameName}.`),
       h('div', { class: 'players' }, rosterFor(s, get).map((p) =>
-        h('span', { class: 'tag' + (p.connected ? '' : ' off') },
+        h('span', { class: 'tag' + (p.left ? ' left' : p.connected ? '' : ' off') },
           avatar(p),
           p.name,
           p.id === s.hostId && h('span', { class: 'host-pill' }, 'host'),
@@ -313,7 +404,7 @@ function lobby(s) {
       ).concat(s.players.length > ROSTER_MAX ? [h('span', { class: 'tag more' }, `+${s.players.length - ROSTER_MAX} more`)] : [])),
       s.audienceCount > 0 && h('p', { class: 'status' }, t('audience.watchingCount', { count: s.audienceCount })),
       !(isHost && s.players.length === 1) && h('button', { class: 'link', style: { alignSelf: 'flex-start', padding: '2px 0' }, onclick: () => send({ t: 'role', audience: true }) }, t('audience.watchOnly')),
-      !isHost && config.host.allowClaim && h('button', { class: 'link', style: { alignSelf: 'flex-start', padding: '2px 0' }, onclick: () => send({ t: 'claimHost' }) }, 'Take over as host'),
+      !isHost && h('button', { class: 'link', style: { alignSelf: 'flex-start', padding: '2px 0' }, onclick: (e) => { send({ t: 'askHost' }); if (!config.host.allowClaim && get(s.hostId) && get(s.hostId).connected) e.currentTarget.replaceWith(h('p', { class: 'status' }, t('room.asked'))); } }, config.host.allowClaim ? t('room.claimHost') : t('room.askHost')),
       s.usesLevels && bands.length > 1 && h('div', { class: 'card pad' },
         h('div', { class: 'seg-label', style: { marginTop: 0 } }, t('level.whoHolding')),
         me && !me.level && h('p', { class: 'lead', style: { fontSize: '0.9rem', color: 'var(--tomato)', fontWeight: 800, marginBottom: '6px' } }, t('level.pickOne')),

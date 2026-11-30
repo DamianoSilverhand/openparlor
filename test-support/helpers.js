@@ -59,7 +59,10 @@ function connect(server, code, name, extra = {}) {
     ws.on('error', reject);
     ws.on('message', (d) => {
       const m = JSON.parse(d);
-      if (m.t === 'welcome') welcomed = true;
+      if (m.t === 'welcome') {
+        welcomed = true;
+        c.welcome = m; // id and seat token
+      }
       if (m.t === 'state') {
         c.last = c.last ? { ...c.last, ...m } : m; // the server omits unchanged slow parts of the state
         if (welcomed || name === null) resolve(c); // ready once the first state has arrived

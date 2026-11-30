@@ -80,6 +80,11 @@ function load() {
   if (!isObj(cfg.gameDefaults)) cfg.gameDefaults = {};
   cfg.https = merge({ cert: null, key: null }, cfg.https);
   cfg.plugins = merge({ enabled: true }, cfg.plugins);
+  // The host role: whether anyone can take it without asking, and how long a host whose phone dropped keeps it.
+  cfg.host = merge({ allowClaim: false, graceSeconds: 45 }, cfg.host);
+  cfg.host.allowClaim = cfg.host.allowClaim === true;
+  if (env.HOST_GRACE_SECONDS !== undefined && env.HOST_GRACE_SECONDS !== '') cfg.host.graceSeconds = Number(env.HOST_GRACE_SECONDS);
+  cfg.host.graceSeconds = Number.isFinite(Number(cfg.host.graceSeconds)) ? Math.min(600, Math.max(0, Number(cfg.host.graceSeconds))) : 45;
   cfg.brand = merge({ name: 'OpenParlor', tagline: '', accent: null, logo: undefined }, cfg.brand);
   // A logo is a picture on this server (a path such as "/icons/logo.svg"). Only the default name gets the OpenParlor logo.
   if (cfg.brand.logo === undefined) cfg.brand.logo = cfg.brand.name === 'OpenParlor' ? '/icons/logo.svg' : null;
