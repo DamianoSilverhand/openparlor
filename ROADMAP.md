@@ -21,7 +21,6 @@ and priorities follow what people actually need.
 - **An optional internet mode** for people who want remote rooms: https only, longer room codes, rate limits per address,
   room PINs, host moderation and a name filter. Guests only; no accounts, no public lobby, no chat.
 - **A pack editor** in the browser for questions, prompts and words.
-- **A PIN for profiles**, so a name cannot be taken over by someone else in the room.
 - **More games and mini-games**, mostly as plugins: a bluffing game, Two Truths and a Lie, charades with the phone showing
   the secret word, a buzzer quiz, a speed-typing race.
 - **Party mode** that chains games with a running leaderboard, achievements, emoji reactions to the big screen, and an

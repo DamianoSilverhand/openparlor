@@ -30,7 +30,7 @@ Needs **Node 22.13 or newer** (`nvm use` picks the right one). Use `PORT=4000 np
 - **Quiz Show**: teams answer multiple-choice questions, with one double-points question each round and a final wager. Each question is aimed at one level, and the player on each team at that level locks the answer while teammates tap suggestions to help. The host can have the TV read questions aloud.
 - **Mini-Games**: quick rounds across 8 games (**Word Builder**, **Word Match**, **Number Dash**, **Logic Chain**, **Memory Match**, **Copy Cat**, **Colour Clash**, **Quick Tap**). Play as a ranked race, or together for a saved group record.
 
-Every game starts with a **How to play** screen on the TV and phones. The host can skip it, pause timers, pass host to someone else, or let anyone take over as host (this can be switched off).
+Every game starts with a **How to play** screen on the TV and phones. The host can skip it, pause timers and hand over to someone else at any time; other players can ask to be host, and the host says yes or no. If the host's phone drops, the game pauses and waits a moment for them. Anyone can leave the room from their phone.
 
 ## Use it like an app
 
@@ -72,7 +72,7 @@ Questions, prompts and word lists are plain JSON in `content/`. To add your own,
 
 ## Profiles, scores and Solo Practice
 
-If profiles are enabled (the default), tapping a saved profile on `/play` or `/solo` remembers your name, animal and band. Personal bests, daily streaks, every finished game and the group records are saved in a SQLite database (`data/openparlor.db`), with a daily backup. `/stats` shows the best scores and recent games, and each person can download or delete their own data. Turn profiles off in the config if you do not want anything saved about people. See [docs/DATA.md](docs/DATA.md).
+If profiles are enabled (the default), a profile remembers your name, animal and band. It belongs to the phone that made it: other phones cannot pick it or use its name, and an optional PIN lets you unlock it on another device. Personal bests, daily streaks, every finished game and the group records are saved in a SQLite database (`data/openparlor.db`), with a daily backup. `/stats` shows the best scores and recent games, and each person can download or delete their own data. Turn profiles off in the config if you do not want anything saved about people. See [docs/DATA.md](docs/DATA.md).
 
 ## Sound and theme
 

@@ -8,7 +8,8 @@ Set `DATA_DIR` to keep the data somewhere else. The `data/` folder is not commit
 
 | Table | Contents |
 |---|---|
-| `profiles` | Name, animal, band and play count for each saved profile. |
+| `profiles` | Name, animal, band and play count for each saved profile, and the PIN hash if one is set. |
+| `profile_keys` | A hash of each device key a profile has (see below). |
 | `profile_game_stats` | Personal best, plays and daily streak for each profile and mini-game. |
 | `scores` | Every mini-game score, from solo practice and from rooms. |
 | `records` | Group records for "play together" mini-games. |
@@ -25,11 +26,24 @@ Quiz questions, prompts and words are not in the database. They stay in JSON fil
 
 ## Your own data
 
-- **Download:** in Solo Practice, choose **Download my data** to get one profile as a JSON file.
-- **Import:** on the Solo Practice profile screen, choose **Import a profile**. If the profile still exists its scores are merged (the best of each is kept); otherwise it is added again, with a number after the name if the name is taken.
+- **Download:** in Solo Practice, choose **Download my data** to get one profile as a JSON file. The file contains this device's key for the profile, so keep it private: importing it on another device brings the profile with it.
+- **Import:** on the Solo Practice profile screen, choose **Import a profile**. If the profile still exists and the file carries one of its keys, its scores are merged (the best of each is kept); otherwise it is added as a new profile, with a number after the name if the name is taken.
 - **Delete:** **Delete my profile** removes the profile and its personal stats. Results of past room games stay, with the name but no link to the profile.
 
-The same things are available over HTTP: `GET /api/profiles/<id>/export`, `POST /api/profiles/import`, `DELETE /api/profiles/<id>`, `GET /api/profiles/<id>/history`, `GET /api/leaderboard?game=math`, `GET /api/history`, `GET /api/records`. They have no login, like the rest of the profile features, so anyone on the network can use them. Turn profiles off if that is a problem.
+## Who a profile belongs to
+
+There are no accounts. Instead, a profile belongs to the devices that hold one of its **keys**:
+
+- The device that creates a profile gets a key for it (the browser keeps it; the server keeps only a hash, in `profile_keys`).
+- Only a device with a key can play as the profile, rename it, save scores to it, download it or delete it. Everyone else sees only the profiles on their own device, and typing a name that is someone's profile is refused.
+- **A PIN** (optional, 4 to 8 digits, set in Solo Practice) lets the owner unlock the profile on another phone or tablet, which then gets a key of its own. Five wrong PINs lock the profile for five minutes. The PIN is stored as a salted scrypt hash.
+- A shared family tablet simply holds the keys of everyone who made a profile on it.
+- If the owner joins a room from a second phone, they take their own seat back instead of joining twice.
+- Profiles saved before keys existed have no owner yet. The first device that uses the name claims it (and can then set a PIN).
+
+This keeps people from playing as each other or wiping each other's scores at a party. It is not a login: someone with the device, or the exported file, has the profile.
+
+The same things are available over HTTP: `GET /api/profiles/<id>/export`, `POST /api/profiles/import`, `DELETE /api/profiles/<id>`, `POST /api/profiles/<id>/pin`, `POST /api/profiles/<id>/unlock`, `GET /api/profiles/<id>/history`, `GET /api/leaderboard?game=math`, `GET /api/history`, `GET /api/records`. Changing, exporting or deleting a profile needs the `X-Profile-Key` header; the history, leaderboard and records are readable by anyone on the network. Turn profiles off if that is a problem.
 
 ## Backups
 

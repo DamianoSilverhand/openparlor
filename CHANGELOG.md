@@ -28,6 +28,20 @@ First public version, preparing for 0.1.0.
 - Audience: people can choose to watch, the host can move players, latecomers watch until the game ends, and watchers send
   emoji reactions to the TV and vote in a quiz crowd poll. They never score. No limit on players by default.
 
+### Rooms and profiles (from a real game night)
+
+- **Leave the room** from any phone screen. A leaving host chooses who takes over. Someone who leaves or is removed during
+  a game stays listed as "left" until it ends, so the game carries on (removing the drawer used to stall Draw & Guess).
+- **The host cannot be taken over.** Players ask to be host and the host answers. Going back to the lobby no longer makes
+  you the host. A host whose phone drops keeps the role for 45 seconds while the game pauses. The host can hand over during
+  a game. `host.allowClaim` brings back instant takeovers.
+- **Profiles belong to their devices.** Each device gets its own key; only the phone that made a profile (or one unlocked
+  with its optional PIN) can play as it, change it, download it or delete it. A taken name is refused instead of shared.
+  Owners joining from a second phone get their own seat back.
+- Old name tags of people who left the lobby are cleared after three minutes.
+- The TV and phones keep working when one screen hits an error.
+- The keep-awake video fallback is no longer blocked by the content security policy.
+
 ### Configuration and content
 
 - Configurable bands (difficulty groups) with presets for family, classroom and party, a configurable brand name, limits and

@@ -22,14 +22,15 @@ A file that cannot be read or is not valid JSON is reported in the server log an
 | `limits.maxPlayers` | `0` | Seats per room. `0` means no limit (rooms of 100 are tested). When a limit is set, extra people join the audience instead of being turned away: they can react and vote, but not play. |
 | `limits.maxRooms` | `500` | Rooms at once (`MAX_ROOMS`). |
 | `limits.maxConnections` | `2000` | Browser connections at once (`MAX_CONNECTIONS`). |
-| `host.allowClaim` | `true` | Whether any player in the lobby can take over as host. Set `false` so only the host can pass host on. |
+| `host.allowClaim` | `false` | `false`: a player can only **ask** to be host, and the host answers Hand over or No. `true`: anyone can take the host role at once (the old behaviour). Either way the role passes on at once to whoever asks if the host's phone has been away longer than the grace period. |
+| `host.graceSeconds` | `45` | How long a host whose phone dropped (screen locked, app switched, Wi-Fi blip) keeps the role. A game in progress pauses meanwhile and carries on when they are back; after that the next player who is here becomes host (`HOST_GRACE_SECONDS`). |
 | `https.cert`, `https.key` | `null` | Paths to a certificate and key, to serve https (`HTTPS_CERT` and `HTTPS_KEY`). Without them the server uses `data/certs/cert.pem` and `key.pem` if they exist (`npm run cert` makes them), otherwise plain http. See [PWA.md](PWA.md). |
 | `plugins.enabled` | `true` | Load games and mini-games from `plugins/` (or `PLUGINS_DIR`). `false` loads only the built-in ones. |
 | `profiles.enabled` | `true` | Saved profiles, personal bests, streaks, scores and game history. `false` stores nothing about people (group records, which have no names, are still kept). |
 | `bands` | from the preset | The groups players choose from. See below. |
 | `gameDefaults` | `{}` | Default game settings, for example `{ "minigames": { "handicap": "off" } }`. Only values the game offers are accepted. |
 
-Environment variables: `PORT` (3100), `PRESET`, `PLUGINS_DIR`, `MAX_ROOMS`, `MAX_CONNECTIONS`, `MAX_PLAYERS`, `CONFIG_DIR`, `CONTENT_DIR`, `DATA_DIR`, `HTTPS_CERT`, `HTTPS_KEY`.
+Environment variables: `PORT` (3100), `PRESET`, `PLUGINS_DIR`, `MAX_ROOMS`, `MAX_CONNECTIONS`, `MAX_PLAYERS`, `HOST_GRACE_SECONDS`, `CONFIG_DIR`, `CONTENT_DIR`, `DATA_DIR`, `HTTPS_CERT`, `HTTPS_KEY`.
 
 ## Bands
 

@@ -16,8 +16,10 @@ The latest release (and the `main` branch) receives fixes.
 OpenParlor is built to run **on a home, classroom or party network** that you control, with guests who join by scanning a
 code. It is not yet designed to be exposed to the internet. In particular:
 
-- There is **no login**. Anyone who can reach the server can create a room, join one with its four-letter code, and use the
-  profile, score and history endpoints. Turn profiles off in the config (`"profiles": { "enabled": false }`) if you do not
+- There is **no login**. Anyone who can reach the server can create a room, join one with its four-letter code, and read
+  the scores and history. A profile can only be played as, changed, exported or deleted from a device that holds one of
+  its keys, or after entering its PIN (see docs/DATA.md); that stops people at a party from using each other's profiles,
+  but it is not an account system. Turn profiles off in the config (`"profiles": { "enabled": false }`) if you do not
   want anything about people saved.
 - **Plugins are trusted code** that runs inside the server with full access. Only install plugins you trust. There is no
   sandbox.
