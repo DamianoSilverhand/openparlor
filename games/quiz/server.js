@@ -107,10 +107,12 @@ class Quiz extends GameBase {
 
   // ---- helpers -----------------------------------------------------------
 
-  // Pick an unused question whose difficulty suits the tier it is aimed at.
-  pickQuestion(catId, level) {
+  // Pick an unused question whose difficulty suits the tier it is aimed at. `choiceOnly` skips true/false questions (the
+  // final wager should not come down to a coin flip).
+  pickQuestion(catId, level, { choiceOnly = false } = {}) {
     const prefs = PREF[level] || PREF.hard;
-    const free = (list) => shuffle(list).find((q) => !this.used.has(q));
+    const allowed = (q) => !choiceOnly || q.w.length === 3;
+    const free = (list) => shuffle(list).find((q) => !this.used.has(q) && allowed(q));
     const tryCat = (cat, t) => free((this.catMap[cat].questions || []).filter((q) => q.d === t));
     let q = null;
     for (const t of prefs) {
@@ -131,11 +133,13 @@ class Quiz extends GameBase {
       }
     }
     if (!q) {
+      if (!this.used.size) return null; // nothing at all fits (only possible with choiceOnly and true/false-only content)
       this.used.clear();
-      return this.pickQuestion(catId, level);
+      return this.pickQuestion(catId, level, { choiceOnly });
     }
     this.used.add(q);
-    const options = shuffle([q.a, ...q.w.slice(0, 3)]);
+    // True/false is always shown in that order; other questions are shuffled.
+    const options = q.w.length === 1 ? ['True', 'False'] : shuffle([q.a, ...q.w.slice(0, 3)]);
     return { q: q.q, options, correct: options.indexOf(q.a), d: q.d, fact: q.f || '', cat: catId };
   }
 
@@ -317,7 +321,7 @@ class Quiz extends GameBase {
     // An easy tier in the room makes the final question medium (or easy if everyone is easy); otherwise it is the hard one.
     const L = this.presentLevels;
     const finalLevel = L.includes('easy') ? (L.length === 1 ? 'easy' : 'medium') : 'hard';
-    this.cur = this.pickQuestion(cats[0], finalLevel);
+    this.cur = this.pickQuestion(cats[0], finalLevel, { choiceOnly: true }) || this.pickQuestion(cats[0], finalLevel);
     this.cur.double = false;
     this.gains = new Map();
     this.clearPoll();

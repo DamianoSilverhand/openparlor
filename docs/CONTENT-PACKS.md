@@ -25,6 +25,10 @@ Difficulty uses three tiers: `easy`, `medium` and `hard` (quiz questions use `d`
 
 Each question needs `q` (the question), `a` (the right answer), exactly three wrong answers in `w`, and a difficulty `d`. `f` is an optional fun fact shown after the answer. The right answer must not be repeated in `w`.
 
+**True or false:** write the statement as `q`, put `"True"` or `"False"` in `a` and the other one in `w`. It is always shown as True, then False. True/false questions are never used for the final wager, since a guess is right half the time.
+
+    { "q": "The Hundred Years' War lasted more than a hundred years.", "a": "True", "w": ["False"], "d": 2 }
+
 Aim for at least 10 questions per difficulty so a game does not run out.
 
 ## Who Said That? prompts

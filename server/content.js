@@ -31,13 +31,22 @@ function readJson(file, { optional = false } = {}, report = () => {}) {
   }
 }
 
+const TRUE_FALSE = new Set(['true', 'false']);
+
 // ---- checkers: each returns the cleaned data and calls report(where, message) for every problem -----------------------
 function checkQuestion(x, where, report) {
   const bad = (m) => (report(where, m), false);
   if (!isObj(x)) return bad('is not an object');
   if (!isStr(x.q)) return bad('needs a question text "q"');
   if (!isStr(x.a)) return bad('needs a right answer "a"');
-  if (!Array.isArray(x.w) || x.w.length !== 3 || !x.w.every(isStr)) return bad('needs exactly three wrong answers in "w"');
+  // A true/false question has one wrong answer: "a" is True or False and "w" is the other. It is shown as True, False.
+  const tf = Array.isArray(x.w) && x.w.length === 1 && isStr(x.w[0]) && TRUE_FALSE.has(x.a.trim().toLowerCase()) && TRUE_FALSE.has(x.w[0].trim().toLowerCase());
+  if (tf) {
+    x.a = x.a.trim().toLowerCase() === 'true' ? 'True' : 'False';
+    x.w = [x.a === 'True' ? 'False' : 'True'];
+  } else if (!Array.isArray(x.w) || x.w.length !== 3 || !x.w.every(isStr)) {
+    return bad('needs exactly three wrong answers in "w" (or, for true/false, "a": "True" or "False" and the other in "w")');
+  }
   const all = [x.a, ...x.w].map((s) => s.trim().toLowerCase());
   if (new Set(all).size !== all.length) return bad('has a repeated answer option');
   if (![1, 2, 3].includes(x.d)) return bad('needs a difficulty "d" of 1 (easy), 2 (medium) or 3 (hard)');
