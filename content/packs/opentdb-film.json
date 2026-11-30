@@ -1,0 +1,2244 @@
+{
+  "type": "quiz",
+  "id": "opentdb-film",
+  "name": "Film",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 11, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "Which 1994 film did Roger Ebert famously hate, saying \"I hated hated hated hated hated this movie\"?",
+      "a": "North",
+      "w": [
+        "3 Ninjas Kick Back",
+        "The Santa Clause",
+        "Richie Rich"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following films was directed by Ivan Reitman, written by Gary Ross, featured Kevin Kline, and was released in 1993?",
+      "a": "Dave",
+      "w": [
+        "John",
+        "Will",
+        "Carl"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which 90s comedy has cameo appearances from Meat Loaf, Alice Cooper and Chris Farley?",
+      "a": "Wayne's World",
+      "w": [
+        "Bill & Ted's Excellent Adventure",
+        "Dumb and Dumber",
+        "Austin Powers: International Man of Mystery"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 2012 film, \"The Lorax\", who is the antagonist?",
+      "a": "Aloysius O'Hare",
+      "w": [
+        "Ted Wiggins",
+        "The Once-Ler",
+        "Grammy Norma"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the original 1977 cut of Star Wars, Han Solo shoots first in his scene with Greedo.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+      "a": "The Collector",
+      "w": [
+        "Doctor Strange",
+        "The Grandmaster",
+        "Scarlet Witch"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed the 2017 movie \"The Shape of Water\"?",
+      "a": "Guillermo del Toro",
+      "w": [
+        "Steven Spielberg",
+        "James Cameron",
+        "Martin Scorsese"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The movie \"The Nightmare before Christmas\" was all done with physical objects.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year was the first Transformers film (the animated one) released?",
+      "a": "1986",
+      "w": [
+        "2007",
+        "1984",
+        "2009"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Lilo's last name from Lilo and Stitch?",
+      "a": "Pelekai",
+      "w": [
+        "Anoaʻi",
+        "Kealoha",
+        "Kuʻulei"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first movie to ever use a Wilhelm Scream?",
+      "a": "Distant Drums",
+      "w": [
+        "Treasure of the Sierra Madre",
+        "The Charge at Feather River",
+        "Indiana Jones"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these actors does NOT appear in the 1998 movie \"Saving Private Ryan\"?",
+      "a": "Ralph Fiennes",
+      "w": [
+        "Tom Hanks",
+        "Vin Diesel",
+        "Matt Damon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following movies was not based on a novel by Stephen King?",
+      "a": "The Thing",
+      "w": [
+        "Carrie",
+        "Misery",
+        "The Green Mile"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What movie starring Bruce Willis contains the line \"I see dead people\"?",
+      "a": "The Sixth Sense",
+      "w": [
+        "The Fifth Element",
+        "Die Hard",
+        "Armageddon"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these actors has NOT played Spider-Man in the films?",
+      "a": "Michael Cera",
+      "w": [
+        "Tobey Maguire",
+        "Andrew Garfield",
+        "Tom Holland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Leonardo Di Caprio won his first Best Actor Oscar for his performance in which film?",
+      "a": "The Revenant",
+      "w": [
+        "The Wolf Of Wall Street",
+        "Shutter Island",
+        "Inception"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 2016 Disney animated film 'Moana' is based on which culture?",
+      "a": "Polynesian",
+      "w": [
+        "Native American",
+        "Japanese",
+        "Nordic"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1974 Christmas flick \"The Year Without a Santa Claus,\" what are the names of the two elves who help Mrs. Claus save Christmas?",
+      "a": "Jingle & Jangle",
+      "w": [
+        "Buddy & Bobby",
+        "Holly & Jolly",
+        "Snowflake & Icicle"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The film Mad Max: Fury Road features the Dies Irae from which composer's requiem?",
+      "a": "Verdi",
+      "w": [
+        "Mozart",
+        "Berlioz",
+        "Brahms"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is frozen at the end of the movie \"Goldeneye\"?",
+      "a": "Boris Grishenko",
+      "w": [
+        "James Bond",
+        "Natalya Simonova",
+        "Alec Trevelyan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the last Marx Brothers film to feature Zeppo?",
+      "a": "Duck Soup",
+      "w": [
+        "A Night at the Opera",
+        "A Day at the Races",
+        "Monkey Business"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "This movie contains the quote, \"What we've got here is a failure to communicate.\"",
+      "a": "Cool Hand Luke",
+      "w": [
+        "Bonnie and Clyde",
+        "The Graduate",
+        "In the Heat of the Night"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who voiced the character Draco in the 1996 movie 'DragonHeart'?",
+      "a": "Sean Connery",
+      "w": [
+        "Dennis Quaid",
+        "Pete Postlethwaite",
+        "Brian Thompson"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who did the score to the original Blade Runner?",
+      "a": "Vangelis",
+      "w": [
+        "Kitaro",
+        "Yanni",
+        "Enya"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "This movie contains the quote, \"Houston, we have a problem.\"",
+      "a": "Apollo 13",
+      "w": [
+        "The Right Stuff",
+        "Capricorn One",
+        "Marooned"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The color of the pills in the Matrix were Blue and Yellow.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the original script of \"The Matrix\", the machines used humans as additional computing power instead of batteries.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In The Lord of the Rings: The Fellowship of the Ring, which one of the following characters from the book was left out of the film?",
+      "a": "Tom Bombadil",
+      "w": [
+        "Strider",
+        "Barliman Butterbur",
+        "Celeborn"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What superhero has been played in film by actors Michael Keaton, Val Kilmer, George Clooney and Christian Bale?",
+      "a": "Batman",
+      "w": [
+        "Superman",
+        "Iron Man",
+        "Spiderman"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+      "a": "Rabbits",
+      "w": [
+        "Dogs",
+        "Rats",
+        "Bats"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who plays the character of Po in the Kung Fu Panda movies?",
+      "a": "Jack Black",
+      "w": [
+        "Seth Rogen",
+        "Jackie Chan",
+        "Dustin Hoffman"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1979 British film \"Quadrophenia\" what is the name of the seaside city the mods are visiting?",
+      "a": "Brighton",
+      "w": [
+        "Eastbourne",
+        "Mousehole",
+        "Bridlington"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what movie does Eddie Murphy swap identities with Dan Aykroyd?",
+      "a": "Trading Places",
+      "w": [
+        "Ghostbusters",
+        "Coming to America",
+        "The Blues Brothers"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year was the movie \"Police Academy\" released?",
+      "a": "1984",
+      "w": [
+        "1986",
+        "1985",
+        "1983"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the movie \"Blade Runner\", what is the term used for human-like androids ?",
+      "a": "Replicants",
+      "w": [
+        "Cylons",
+        "Synthetics",
+        "Skinjobs"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what Disney movie can you spot the character \"Pac-Man\" in if you look closely enough in some scenes?",
+      "a": "Tron",
+      "w": [
+        "Big Hero 6",
+        "Fantasia",
+        "Monsters, Inc."
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Darth Vader's famous reveal to Luke is iconic. But which of these is the right one?",
+      "a": "\"No. I am your father.\"",
+      "w": [
+        "\"Luke, I am your father.\"",
+        "\"You're wrong. I am your father.\"",
+        "\"The truth is that I am your father.\""
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which DC superhero was NOT included in the 2017 movie \"Justice League\"?",
+      "a": "Green Arrow",
+      "w": [
+        "Batman",
+        "Cyborg",
+        "Wonder Woman"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these Disney classics was released in 1970?",
+      "a": "The Aristocats",
+      "w": [
+        "One Hundred and One Dalmatians",
+        "The Fox and the Hound",
+        "The Little Mermaid"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the original Star Wars trilogy, Alec Guinness provided the voice for Darth Vader.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"The Hobbit,\" who was head of the White Council?",
+      "a": "Saruman",
+      "w": [
+        "Lady Galadriel",
+        "Gandalf",
+        "Elrond"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Queen song `A Kind Of Magic` is featured in which 1986 film?",
+      "a": "Highlander",
+      "w": [
+        "Flash Gordon",
+        "Labyrinth",
+        "Howard the Duck"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The film \"2001: A Space Odyssey\" was released on December 31st, 2000.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Han Solo's co-pilot and best friend, \"Chewbacca\", is an Ewok.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which retired American football quarterback played himself in 'Ace Ventura: Pet Detective' and 'Little Nicky'?",
+      "a": "Dan Marino",
+      "w": [
+        "John Elway",
+        "Tom Brady",
+        "Joe Montana"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Velma Kelly and Roxie Hart are the protagonists of which Oscar winning movie?",
+      "a": "Chicago",
+      "w": [
+        "Dreamgirls",
+        "Cabaret",
+        "All That Jazz"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
+      "a": "Drums",
+      "w": [
+        "Saxophone",
+        "Violin",
+        "Actual Live Birds Singing"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who played Deputy Marshal Samuel Gerard in the 1993 film \"The Fugitive\"?",
+      "a": "Tommy Lee Jones",
+      "w": [
+        "Harrison Ford",
+        "Harvey Keitel",
+        "Martin Landau"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The movie \"Tron\" received an Oscar nomination for Best Visual Effects.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Avengers: Infinity War, where was the Soul Stone located?",
+      "a": "Vormir",
+      "w": [
+        "Xandar",
+        "Knowhere",
+        "Asgard"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the island that \"Jurassic Park\" is built on?",
+      "a": "Isla Nublar",
+      "w": [
+        "Isla Sorna",
+        "Isla Muerta",
+        "Isla Pena"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Finding Nemo, what was the name of Nemo's mom?",
+      "a": "Coral",
+      "w": [
+        "Sandy",
+        "Pearl",
+        "Shelly"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the movie Gremlins, after what time of day should you not feed Mogwai?",
+      "a": "Midnight",
+      "w": [
+        "Evening",
+        "Morning",
+        "Afternoon"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+      "a": "1997",
+      "w": [
+        "1996",
+        "1998",
+        "1999"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these movies did Jeff Bridges not star in?",
+      "a": "The Hateful Eight",
+      "w": [
+        "Tron: Legacy",
+        "The Giver",
+        "True Grit"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Tron: Legacy, Kevin Flynn wrote a program to create the perfect system. What was the program's name?",
+      "a": "Clu",
+      "w": [
+        "Tron",
+        "MCP",
+        "Quorra"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What were the Chilled Monkey Brains made from during Indiana Jones and the Temple of Doom?",
+      "a": "Custard and Raspberry Sauce",
+      "w": [
+        "Strawberry Ice Cream",
+        "Cherry Yogurt",
+        "Raspberry Sorbet"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the film \"Interstellar\", how long did they spend on Miller's planet?",
+      "a": "23 years, 4 months, and 8 days",
+      "w": [
+        "15 years, 2 months, and 15 days",
+        "10 months and 6 days",
+        "26 years, 4 months, and 10 days"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to the Star Wars lore, what is Han Solo's home planet?",
+      "a": "Corellia",
+      "w": [
+        "Tatooine",
+        "Naboo",
+        "Coruscant"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does TIE stand for in reference to the TIE Fighter in \"Star Wars\"?",
+      "a": "Twin Ion Engine",
+      "w": [
+        "Twin Iron Engine",
+        "Twin Intercepter Engine",
+        "Twin Inception Engine"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who voiced Metalbeard in \"The Lego Movie\"?",
+      "a": "Nick Offerman",
+      "w": [
+        "Liam Neeson",
+        "Morgan Freeman",
+        "Will Arnet"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "When does \"Rogue One: A Star Wars Story\" take place chronologically in the series?",
+      "a": "Between Episode 3 and 4",
+      "w": [
+        "After Episode 6",
+        "Before Episode 1",
+        "Between Episode 4 and 5"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the main protagonist in, the 1985 film, Back to the Future?",
+      "a": "Marty McFly",
+      "w": [
+        "Emmett \"Doc\" Brown",
+        "Biff Tannen",
+        "George McFly"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these Movies was NOT released in 1996?",
+      "a": "Gladiator",
+      "w": [
+        "Independence Day",
+        "The Rock",
+        "Mission: Impossible"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following movies was not based on a book?",
+      "a": "Citizen Kane",
+      "w": [
+        "The Godfather",
+        "Forrest Gump",
+        "Jurassic Park"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1979 British film \"Quadrophenia\" what is the name of the main protagonist?",
+      "a": "Jimmy Cooper",
+      "w": [
+        "Pete Townshend",
+        "Franc Roddam",
+        "Archie Bunker"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these films is NOT set in Los Angeles?",
+      "a": "RoboCop",
+      "w": [
+        "Blade Runner",
+        "The Terminator",
+        "Predator 2"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed Marvel's Avengers Endgame?",
+      "a": "The Russo Brothers",
+      "w": [
+        "Zack Snyder",
+        "Joss Whedon",
+        "Kevin Feige"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the queen's pet in A Bug's Life?",
+      "a": "Aphie",
+      "w": [
+        "Flik",
+        "Hopper",
+        "Dot"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these movies is NOT considered to be part of the Marvel Cinematic Universe?",
+      "a": "Fantastic Four (2015)",
+      "w": [
+        "Spider-Man: Homecoming (2017)",
+        "The Incredible Hulk (2008)",
+        "Captain Marvel (2019)"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which boxer was famous for striking the gong in the introduction to J. Arthur Rank films?",
+      "a": "Bombardier Billy Wells",
+      "w": [
+        "Freddie Mills",
+        "Terry Spinks",
+        "Don Cockell"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who played the female lead in the 1933 film \"King Kong\"?",
+      "a": "Fay Wray",
+      "w": [
+        "Jean Harlow",
+        "Vivien Leigh",
+        "Mae West"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which sci-fi cult films plot concerns aliens attempting to prevent humans from creating a doomsday weapon?",
+      "a": "Plan 9 from Outer Space",
+      "w": [
+        "The Man from Planet X",
+        "It Came from Outer Space",
+        "The Day The Earth Stood Still"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the correct phrase for the Latin saying \"Romanes Eunt Domus\" in Monty Python's Life of Brian?",
+      "a": "Romani Ite Domum",
+      "w": [
+        "Romans Go Home",
+        "Roxani Ite Domum",
+        "Tomate Ite Domum"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the movie \"Back to the Future,\" what speed does Doc Brown's DeLorean need to reach in order to travel through time?",
+      "a": "88 mph",
+      "w": [
+        "77 mph",
+        "100 mph",
+        "70 mph"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?",
+      "a": "Harry Potter",
+      "w": [
+        "Ted",
+        "Spy Kids",
+        "Pirates of the Caribbean"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+      "a": "Alan Alda",
+      "w": [
+        "Eddie Murphy",
+        "Alec Baldwin",
+        "Kevin Nealon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In 2012, which movie won every category in the 32nd \"Golden Raspberry Awards\"?",
+      "a": "Jack and Jill",
+      "w": [
+        "The Girl with the Dragon Tattoo",
+        "Thor",
+        "The King's Speech"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who played Batman in the 1997 film \"Batman and Robin\"?",
+      "a": "George Clooney",
+      "w": [
+        "Michael Keaton",
+        "Val Kilmer",
+        "Christian Bale"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Big Hero 6, what were Baymax's motions modeled after?",
+      "a": "Baby penguins",
+      "w": [
+        "Baby monkeys",
+        "Baby ostriches",
+        "Baby bears"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Stanley Kubrick's \"Dr. Strangelove\" (1964) originally ended with a large pie fight in the war room.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the movie \"V for Vendetta,\" what is the date that masked vigilante \"V\" urges people to remember?",
+      "a": "November 5th",
+      "w": [
+        "November 6th",
+        "November 4th",
+        "September 5th"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The word \"Inception\" came from the 2010 blockbuster hit \"Inception\".",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"Jurassic World\", what is the name of the dinosaur that is a genetic hybrid?",
+      "a": "Indominus Rex",
+      "w": [
+        "Mosasaurus",
+        "Pteranodon",
+        "Tyrannosaurus Rex"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who wrote and directed the 1986 film 'Platoon'?",
+      "a": "Oliver Stone",
+      "w": [
+        "Francis Ford Coppola",
+        "Stanley Kubrick",
+        "Michael Cimino"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actors made up the trio in \"The Good, the Bad, and the Ugly\"?",
+      "a": "Clint Eastwood, Eli Wallach, and Lee Van Cleef",
+      "w": [
+        "Sergio Leone, Ennio Morricone, and Tonino Delli Colli",
+        "Yul Brynner, Steve McQueen, and Charles Bronson",
+        "Aldo Giuffrè, Mario Brega, and Luigi Pistilli"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which director directed the movie \"Pan's Labyrinth\"?",
+      "a": "Guillermo Del Toro",
+      "w": [
+        "Alfonso Cuarón",
+        "Alejandro González Iñárritu",
+        "Alejandro Jodorowsky"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1964 film \"Zulu\", what song does the British Army company sing before the final battle?",
+      "a": "Men of Harlech",
+      "w": [
+        "Scotland the Brave",
+        "Colonel Bogey March",
+        "The British Grenadiers"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which film does Humphrey Bogart say the famous line, \"Here's looking at you, kid\"?",
+      "a": "Casablanca",
+      "w": [
+        "The Maltese Falcon",
+        "The Treasure of the Sierra Madre",
+        "Citizen Kane"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Humphrey Bogart's middle name?",
+      "a": "DeForest",
+      "w": [
+        "DeWinter",
+        "Steven",
+        "Bryce"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The original ending of \"Little Shop Of Horrors\" has the plants taking over the world.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Batman villain is Mark Hamill known for having voiced?",
+      "a": "The Joker",
+      "w": [
+        "Two-Face",
+        "Bane",
+        "Hush"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?",
+      "a": "The Vikings",
+      "w": [
+        "The Long Ships",
+        "Prince Valiant",
+        "Spartacus"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What character in the Winnie the Pooh films was added by Disney and does not appear in the original books?",
+      "a": "Gopher",
+      "w": [
+        "Tigger",
+        "Heffalumps",
+        "Rabbit"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the movie \"Spaceballs\", what are the Spaceballs attempting to steal from Planet Druidia?",
+      "a": "Air",
+      "w": [
+        "The Schwartz",
+        "Princess Lonestar",
+        "Meatballs"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which musical artist had a prominent role in the 2017 film \"Kingsman: The Golden Circle\"?",
+      "a": "Elton John",
+      "w": [
+        "Lady Gaga",
+        "Rihanna",
+        "Justin Bieber"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 1939 movie \"The Wizard of Oz\" contained a horse that changed color, what material did they use to achieve this effect?",
+      "a": "Gelatin",
+      "w": [
+        "Dye",
+        "Paint",
+        "CGI Effect"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year did the movie \"Napoleon Dynamite\" come out?",
+      "a": "2004",
+      "w": [
+        "2002",
+        "2003",
+        "2005"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+      "a": "Ford Falcon",
+      "w": [
+        "Holden Monaro",
+        "Chrysler Valiant Charger",
+        "Pontiac Firebird"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name of the planet in \"Aliens\"?",
+      "a": "LV-426",
+      "w": [
+        "Weyland Yutani Corporation Base",
+        "FR-838",
+        "DI-621"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who played Thanos in Avengers: Infinity War and Avengers: End Game?",
+      "a": "Josh Brolin",
+      "w": [
+        "Tom Hiddleston",
+        "Adam Sandler",
+        "Sean Gunn"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the wifi password given to Stephen Strange in Doctor Strange?",
+      "a": "Shambala",
+      "w": [
+        "Peace",
+        "Ancient",
+        "Chakra"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1984 movie \"The Terminator\", what model number is the Terminator portrayed by Arnold Schwarzenegger?",
+      "a": "T-800",
+      "w": [
+        "I-950",
+        "T-888",
+        "T-1000"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
+      "a": "Terry",
+      "w": [
+        "Tommy",
+        "Teddy",
+        "Toto"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which 1955 film does Frank Sinatra play Nathan Detroit?",
+      "a": "Guys and Dolls",
+      "w": [
+        "Anchors Aweigh",
+        "From Here to Eternity",
+        "High Society"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which movie did NOT feature the late actor John Candy?",
+      "a": "Ghostbusters",
+      "w": [
+        "Little Shop Of Horrors",
+        "Home Alone",
+        "Planes Trains and Automobiles"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actor played the main character in the 1990 film \"Edward Scissorhands\"?",
+      "a": "Johnny Depp",
+      "w": [
+        "Clint Eastwood",
+        "Leonardo DiCaprio",
+        "Ben Stiller"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Brendan Fraser starred in the following movies, except which one?",
+      "a": "Titanic",
+      "w": [
+        "Monkeybone",
+        "Encino Man",
+        "Mrs. Winterbourne"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "George Lucas directed the entire original Star Wars trilogy.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the foley artist who designed the famous sounds of Star Wars, including Chewbacca's roar and R2-D2's beeps and whistles?",
+      "a": "Ben Burtt",
+      "w": [
+        "Ken Burns",
+        "Ralph McQuarrie",
+        "Miranda Keyes"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who performed the opening theme song for the James Bond 007 movie \"Goldfinger\"?",
+      "a": "Shirley Bassey",
+      "w": [
+        "Tom Jones",
+        "John Barry",
+        "Sheena Easton"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
+      "a": "San Fransokyo",
+      "w": [
+        "San Tokyo",
+        "Tokysisco",
+        "Sankyo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Joan Cusack starred in the 2009 disaster movie, \"2012\".",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was another suggested name for, the 1985 film, Back to the Future?",
+      "a": "Spaceman From Pluto",
+      "w": [
+        "Hill Valley Time Travelers",
+        "The Time Travelers",
+        "The Lucky Man"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?",
+      "a": "Dirty Harry",
+      "w": [
+        "Indiana Jones",
+        "James Bond",
+        "Harry Potter"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What film did James Cameron's Avatar dethrone as the highest-grossing film ever?",
+      "a": "Titanic",
+      "w": [
+        "Star Wars",
+        "Gone with the Wind",
+        "Jaws"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actor auditioned for the role of Luke Skywalker?",
+      "a": "Kurt Russell",
+      "w": [
+        "Christopher Lambert",
+        "Laurence Fishburne",
+        "James Remar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
+      "a": "October 21, 2015",
+      "w": [
+        "August 28, 2015",
+        "July 20, 2015",
+        "January 25, 2015"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which film has been critically regarded as the best film of all time?",
+      "a": "Citizen Kane",
+      "w": [
+        "Avatar",
+        "The Godfather Part II",
+        "The Room"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Shaquille O'Neal appeared in the 1997 film \"Space Jam\".",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+      "a": "Gale",
+      "w": [
+        "Perkins",
+        "Day",
+        "Parker"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+      "a": "Harrison Ford",
+      "w": [
+        "Michael J. Fox",
+        "Andy Kaufman",
+        "Arnold Schwarzenegger"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is revealed to be the villain at the end of the first live action Scooby Doo movie?",
+      "a": "Scrappy Doo",
+      "w": [
+        "Old Man Mason",
+        "The Local News Team",
+        "Fred"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "7-Eleven stores were temporarily converted into Kwik E-marts to promote the release of what movie?",
+      "a": "The Simpsons Movie",
+      "w": [
+        "Spider-Man 3",
+        "Shrek the Third",
+        "Ratatouille"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 2010 film \"The Social Network\" is a biographical drama film about MySpace founder Tom Anderson.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Super Mario Bros. Movie (2023), who plays Toad?",
+      "a": "Keegan-Michael Key",
+      "w": [
+        "Seth Rogen",
+        "Charlie Day",
+        "Jack Black"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who starred in the film 1973 movie \"Enter The Dragon\"?",
+      "a": "Bruce Lee",
+      "w": [
+        "Jackie Chan",
+        "Jet Li",
+        "Yun-Fat Chow"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?",
+      "a": "Ming Tea",
+      "w": [
+        "Cough Fi",
+        "Spear Mint",
+        "Mister E"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which film does Robin Williams' character disguise himself as a woman?",
+      "a": "Mrs. Doubtfire",
+      "w": [
+        "Old Dogs",
+        "Jumanji",
+        "Awakenings"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?",
+      "a": "Jean-Claude Van Damme",
+      "w": [
+        "Chuck Norris",
+        "Steven Seagal",
+        "Scott Adkins"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+      "a": "Tom Cruise",
+      "w": [
+        "Johnny Depp",
+        "Sean Connery",
+        "Pierce Brosnan"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is not the name of a \"Bond Girl\"?",
+      "a": "Vanessa Kensington",
+      "w": [
+        "Pam Bouvier",
+        "Mary Goodnight",
+        "Wai Lin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which stand-up comedian voiced the talking parrot \"Iago\" in Disney's 1992 adaptation of Aladdin?",
+      "a": "Gilbert Gottfried",
+      "w": [
+        "Robin Williams",
+        "Pauly Shore",
+        "Jonathan Freeman"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+      "a": "War Operation Plan Response",
+      "w": [
+        "Self Evolving Thought Helix",
+        "Master Control Program",
+        "West Campus Analog Computer"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the birth name of Michael Keaton?",
+      "a": "Michael Douglas",
+      "w": [
+        "Michael Fox",
+        "Michael Richards",
+        "Michael Kane"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the title of the first Bond movie, released in 1962?",
+      "a": "Dr. No",
+      "w": [
+        "From Russia with Love",
+        "Goldfinger",
+        "Thunderball"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "There aren't any live-action clones in \"Star Wars: Episode III - Revenge of the Sith\".",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Star Wars, what's the name of the new Government created after the defeat of the Galactic Empire?",
+      "a": "The New Republic",
+      "w": [
+        "The Rebel Alliance",
+        "The Crimson Dawn",
+        "The First Order"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In \"Jurassic World\", which company purchases InGen and creates Jurassic World?",
+      "a": "Masrani Global Corporation",
+      "w": [
+        "Biology Synthetics Technologies",
+        "International Genetics Incorporated",
+        "International Genetic Technologies"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which former Star Trek actor directed Three Men and a Baby (1987)?",
+      "a": "Leonard Nimoy",
+      "w": [
+        "William Shatner",
+        "George Takei",
+        "James Doohan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first feature-length computer-animated movie?",
+      "a": "Toy Story",
+      "w": [
+        "Tron",
+        "Lion king",
+        "101 Dalmatians"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Leonardo DiCaprio won an Oscar for Best Actor in 2004's \"The Aviator\".",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Xenomorph from the science fiction film \"Alien\" has acidic blood.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How much money did the 2019 Marvel movie \"Avengers: Endgame\" gross for it's record-breaking worldwide opening weekend?",
+      "a": "1.2 billion USD",
+      "w": [
+        "640 million USD",
+        "456 million USD",
+        "392 million USD"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which town is the setting for the Disney movie The Love Bug (1968)?",
+      "a": "San Francisco",
+      "w": [
+        "Los Angeles",
+        "Sacramento",
+        "San Jose"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following James Bond villains is not affiliated with the SPECTRE organization?",
+      "a": "Auric Goldfinger",
+      "w": [
+        "Dr. Julius No",
+        "Rosa Klebb",
+        "Emilio Largo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the species of the \"Predator\" in the 1987 movie \"Predator\"?",
+      "a": "Yautja",
+      "w": [
+        "Xenomorph",
+        "Praetorian",
+        "Phocrex"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the director of \"Scott Pilgrim vs. the World (2010)\"?",
+      "a": "Edgar Wright",
+      "w": [
+        "Phil Lord",
+        "Chris Miller",
+        "Seth Rogen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the robot in the 1951 science fiction film classic 'The Day the Earth Stood Still'?",
+      "a": "Gort",
+      "w": [
+        "Robby",
+        "Colossus",
+        "Box"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie \"Batman\"?",
+      "a": "Michael Keaton",
+      "w": [
+        "George Clooney",
+        "Val Kilmer",
+        "Adam West"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How old was Laurence Fishburne when Francis Ford Coppola cast him in Apocalypse Now (1979)?",
+      "a": "14",
+      "w": [
+        "16",
+        "18",
+        "20"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+      "a": "Isengard",
+      "w": [
+        "Rivendell",
+        "Mordor",
+        "Moria"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When was the movie 'Con Air' released?",
+      "a": "1997",
+      "w": [
+        "1985",
+        "1999",
+        "1990"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following was not one of \"The Magnificent Seven\"?",
+      "a": "Clint Eastwood",
+      "w": [
+        "Steve McQueen",
+        "Charles Bronson",
+        "Robert Vaughn"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "This movie contains the quote, \"Nobody puts Baby in a corner.\"",
+      "a": "Dirty Dancing",
+      "w": [
+        "Three Men and a Baby",
+        "Ferris Bueller's Day Off",
+        "Pretty in Pink"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?",
+      "a": "Ewan McGregor",
+      "w": [
+        "Alec Guinness",
+        "Hayden Christensen",
+        "Liam Neeson"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which Marvel superhero did Chris Evans play prior to his role as Captain America?",
+      "a": "Human Torch",
+      "w": [
+        "Cyclops",
+        "Iceman",
+        "Daredevil"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who portrayed Han Solo in the Star Wars main film series?",
+      "a": "Harrison Ford",
+      "w": [
+        "Peter Cushing",
+        "Mark Hamill",
+        "Alec Guinness"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which movie includes a giant bunny-like spirit who has magic powers including growing trees?",
+      "a": "My Neighbor Totoro",
+      "w": [
+        "Hop",
+        "Rise of the Guardians",
+        "Alice in Wonderland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+      "a": "The Muppets Take Manhattan",
+      "w": [
+        "The Great Muppet Caper",
+        "The Muppet Christmas Carol",
+        "The Muppet Movie"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the birth name of Michael Caine?",
+      "a": "Maurice Micklewhite",
+      "w": [
+        "Morris Coleman",
+        "Carl Myers",
+        "Martin Michaels"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the main antagonist of Christopher Nolan's 2012 film \"The Dark Knight Rises\"?",
+      "a": "Bane",
+      "w": [
+        "The Joker",
+        "CIA",
+        "The Riddler"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1951 movie \"The Day The Earth Stood Still\" which US city did the alien spaceship land in?",
+      "a": "Washington D.C.",
+      "w": [
+        "Los Angeles",
+        "New York",
+        "Philadelphia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of James Dean's character in the 1955 movie \"Rebel Without a Cause\"?",
+      "a": "Jim Stark",
+      "w": [
+        "Ned Stark",
+        "Jim Kane",
+        "Frank Stark"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+      "a": "Wilson",
+      "w": [
+        "Friday",
+        "Jones",
+        "Billy"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who plays \"Bruce Wayne\" in the 2008 movie \"The Dark Knight\"?",
+      "a": "Christian Bale",
+      "w": [
+        "Michael Caine",
+        "Ron Dean",
+        "Heath Ledger"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "About how much money did it cost for Tommy Wiseau to make his masterpiece \"The Room\" (2003)?",
+      "a": "$6 Million",
+      "w": [
+        "$20,000",
+        "$1 Million",
+        "$10 Million"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Disney's first full-length animated film?",
+      "a": "Snow White and the Seven Dwarfs",
+      "w": [
+        "Pinocchio",
+        "Dumbo",
+        "Fantasia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the main character of \"The Iron Giant\"?",
+      "a": "Hogarth Hughes",
+      "w": [
+        "Kent Mansley",
+        "Dean McCoppin",
+        "Annie Hughes"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Matt Damon played an astronaut stranded on an extraterrestrial planet in both of the movies Interstellar and The Martian.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What type of cheese, loved by Wallace and Gromit, had it's sale prices rise after their successful short films?",
+      "a": "Wensleydale",
+      "w": [
+        "Cheddar",
+        "Moon Cheese",
+        "Edam"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who plays Jack Burton in the movie \"Big Trouble in Little China?\"",
+      "a": "Kurt Russell",
+      "w": [
+        "Patrick Swayze",
+        "John Cusack",
+        "Harrison Ford"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the first \"Star Wars\" film by release order?",
+      "a": "A New Hope",
+      "w": [
+        "The Phantom Menace",
+        "The Force Awakens",
+        "Revenge of the Sith"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Mulan (1998), who is the leader of the Huns?",
+      "a": "Shan Yu",
+      "w": [
+        "Chien-Po",
+        "Li Shang",
+        "Fa Zhou"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed the movie \"Alien\"?",
+      "a": "Ridley Scott",
+      "w": [
+        "Christopher Nolan",
+        "Michael Bay",
+        "James Cameron"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed the movies \"Pulp Fiction\", \"Reservoir Dogs\" and \"Django Unchained\"?",
+      "a": "Quentin Tarantino",
+      "w": [
+        "Martin Scorsese",
+        "Steven Spielberg",
+        "James Cameron"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+      "a": "1992 Ford Explorer XLT",
+      "w": [
+        "1992 Toyota Land Cruiser",
+        "1992 Jeep Wrangler YJ Sahar",
+        "Mercedes M-Class"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What breed of dog was Marley in the film \"Marley & Me\" (2008)?",
+      "a": "Labrador Retriever",
+      "w": [
+        "Golden Retriever",
+        "Dalmatian",
+        "Shiba Inu"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year was the first Indian movie submitted for an Oscar?",
+      "a": "1957",
+      "w": [
+        "1962",
+        "1938",
+        "1954"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following actors does not play a role in the movie \"The Usual Suspects?\"",
+      "a": "Steve Buscemi",
+      "w": [
+        "Kevin Spacey",
+        "Benicio Del Toro",
+        "Gabriel Byrne"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who provided a majority of the songs and lyrics for \"Spirit: Stallion of the Cimarron\"?",
+      "a": "Bryan Adams",
+      "w": [
+        "Smash Mouth",
+        "Oasis",
+        "Air Supply"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Sean Connery wasn't in \"Indiana Jones and the Kingdom of the Crystal Skull\" because he found retirement too enjoyable.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What did Alfred Hitchcock use as blood in the film \"Psycho\"?",
+      "a": "Chocolate syrup",
+      "w": [
+        "Ketchup",
+        "Red food coloring",
+        "Maple syrup"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which actress portrayed Dr. Grace Augustine in the James Cameron movie \"Avatar\"?",
+      "a": "Sigourney Weaver",
+      "w": [
+        "Zoe Saldana",
+        "Michelle Rodriguez",
+        "Jessica Chastain"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was Marilyn Monroe`s character's first name in the film \"Some Like It Hot\"?",
+      "a": "Sugar",
+      "w": [
+        "Honey",
+        "Caramel",
+        "Candy"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What city did the monster attack in the film, \"Cloverfield\"?",
+      "a": "New York, New York",
+      "w": [
+        "Las Vegas, Nevada",
+        "Chicago, Illinois",
+        "Orlando, Florida"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who voices the main character Blu in the 2011 animated film \"Rio\"?",
+      "a": "Jesse Eisenberg",
+      "w": [
+        "Michael Cera",
+        "Jonah Hill",
+        "Zach Galifianakis"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Max Schreck, a famous German silent film actor, plays a famous monster in which 1922 film?",
+      "a": "Nosferatu",
+      "w": [
+        "Frankenstein",
+        "The Headless Horseman",
+        "Häxan"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
+      "a": "Atreyu",
+      "w": [
+        "Atrayu",
+        "Atraiyu",
+        "Atraeyu"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+      "a": "BB-8",
+      "w": [
+        "BB-3",
+        "AA-A",
+        "R2-D2"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+      "a": "Steven Spielberg",
+      "w": [
+        "Stanley Kubrick",
+        "James Cameron",
+        "Tim Burton"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+      "a": "Dysentery",
+      "w": [
+        "Anemia",
+        "Constipation",
+        "Acid Reflux"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed the 2015 movie \"The Revenant\"?",
+      "a": "Alejandro G. Iñárritu",
+      "w": [
+        "Christopher Nolan",
+        "David Fincher",
+        "Wes Anderson"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who directed the 1973 film \"American Graffiti\"?",
+      "a": "George Lucas",
+      "w": [
+        "Ron Howard",
+        "Francis Ford Coppola",
+        "Steven Spielberg"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year did Clint Eastwood star as Inspector Harry Callahan in the film \"Dirty Harry\"?",
+      "a": "1971",
+      "w": [
+        "1975",
+        "1983",
+        "1969"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the \"Jurassic Park\" universe, what is the name of the island that contains InGen's Site B?",
+      "a": "Isla Sorna",
+      "w": [
+        "Isla Nublar",
+        "Isla Pena",
+        "Isla Muerta"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these films are shot entirely in one-take?",
+      "a": "Russian Ark",
+      "w": [
+        "Good Will Hunting",
+        "Birdman",
+        "Schindler's List"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which movie released in 2016 features Superman and Batman fighting?",
+      "a": "Batman v Superman: Dawn of Justice",
+      "w": [
+        "Batman v Superman: Superapocalypse",
+        "Batman v Superman: Black of Knight",
+        "Batman v Superman: Knightfall"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the original Star Wars trilogy, David Prowse was the actor who physically portrayed Darth Vader.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "At the end of the 2001 film \"Rat Race\", whose concert do the contestants crash?",
+      "a": "Smash Mouth",
+      "w": [
+        "Bowling for Soup",
+        "Sum 41",
+        "Linkin Park"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which was the first of Alfred Hitchcock's movies to be filmed in colour?",
+      "a": "Rope",
+      "w": [
+        "Psycho",
+        "Vertigo",
+        "Rebecca"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the 1971 film \"Willy Wonka & the Chocolate Factory\", who played Willy Wonka?",
+      "a": "Gene Wilder",
+      "w": [
+        "Shia LeBouf",
+        "Peter Ostrum",
+        "Johnny Depp"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to \"Star Wars\" lore, which planet does Obi-Wan Kenobi come from?",
+      "a": "Stewjon",
+      "w": [
+        "Alderaan",
+        "Tatooine",
+        "Naboo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The 1996 film 'Fargo' is primarily set in which US state?",
+      "a": "Minnesota",
+      "w": [
+        "North Dakota",
+        "South Dakota",
+        "Wisconsin"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+      "a": "Benjamin Franklin Gates",
+      "w": [
+        "Thomas Jefferson Walker",
+        "George Washington Swanson",
+        "John Quincy Beckett"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first monster to appear alongside Godzilla?",
+      "a": "Anguirus",
+      "w": [
+        "King Kong",
+        "Mothra",
+        "King Ghidora"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
+      "a": "New Zealand",
+      "w": [
+        "Scotland",
+        "Canada",
+        "Iceland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    }
+  ]
+}
