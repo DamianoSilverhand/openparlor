@@ -25,7 +25,8 @@
     "icons": "node scripts/make-icons.js",
     "licenses": "node scripts/licenses.js",
     "lint": "eslint .",
-    "review": "node --disable-warning=ExperimentalWarning scripts/export-review.js"
+    "review": "node --disable-warning=ExperimentalWarning scripts/export-review.js",
+    "import:opentdb": "node scripts/import-opentdb.js"
   },
   "dependencies": {
     "qrcode": "^1.5.4",

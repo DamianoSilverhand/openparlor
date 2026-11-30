@@ -151,10 +151,13 @@ function checkPack(json, file, report) {
     return data && TIERS.some((t) => data[t].length) ? { type, data } : bad(`needs a "${key}" object with easy, medium or hard lists`);
   }
   if (typeof json.id !== 'string' || !ID_RE.test(json.id)) return bad('needs an "id" of lowercase letters, numbers, - or _ (up to 40)');
-  if (!meta.name) return bad('needs a "name"');
+  // A quiz pack can add its questions to a topic that already exists ("addTo": "music") instead of making a new one.
+  const addTo = type === 'quiz' && json.addTo !== undefined ? json.addTo : null;
+  if (addTo !== null && (typeof addTo !== 'string' || !ID_RE.test(addTo))) return bad('"addTo" must be the id of a quiz topic, for example "music"');
+  if (!meta.name && !addTo) return bad('needs a "name"');
   if (type === 'quiz') {
     const questions = checkQuestionList(json.questions, file, report);
-    return questions.length ? { type, id: json.id, data: { ...meta, questions } } : bad('has no valid questions');
+    return questions.length ? { type, id: json.id, addTo, data: { ...meta, questions } } : bad('has no valid questions');
   }
   if (type === 'prompts') {
     const prompts = checkPromptList(json.prompts, file, report);
@@ -174,13 +177,30 @@ function readPacks(report) {
 
 function mergePacks(banks, packs, report) {
   const into = { quiz: banks.questions, prompts: banks.prompts, words: banks.words };
+  const ids = new Set();
+  const additions = [];
   for (const p of packs) {
     if (p.type === 'scramble' || p.type === 'literacy') {
       for (const t of TIERS) banks[p.type][t].push(...p.data[t]);
-    } else if (into[p.type][p.id]) {
+    } else if (into[p.type][p.id] || ids.has(`${p.type}:${p.id}`)) {
       report(p.data.source, `id "${p.id}" is already used by another pack and was skipped`);
+    } else if (p.addTo) {
+      ids.add(`${p.type}:${p.id}`);
+      additions.push(p); // after every new topic is in, so a pack can add to a topic from another pack
     } else {
+      ids.add(`${p.type}:${p.id}`);
       into[p.type][p.id] = p.data;
+    }
+  }
+  for (const p of additions) {
+    const topic = banks.questions[p.addTo];
+    if (topic) {
+      banks.questions[p.addTo] = { ...topic, questions: [...topic.questions, ...p.data.questions] };
+    } else if (p.data.name) {
+      report(p.data.source, `"addTo" topic "${p.addTo}" was not found, so the questions are a topic of their own`);
+      into.quiz[p.id] = p.data;
+    } else {
+      report(p.data.source, `"addTo" topic "${p.addTo}" was not found and the pack has no "name", so it was skipped`);
     }
   }
 }
