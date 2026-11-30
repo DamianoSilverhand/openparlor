@@ -8,7 +8,8 @@ and priorities follow what people actually need.
 - **More audience features.** Rooms of 100 work today (audience mode, scaled games, smaller updates, tested with 100
   simulated phones). Still to do: crowd polls beyond the quiz, a way to choose how many seats each game has from the lobby,
   and checking big rooms on real TVs and phones.
-- **Human fact-check of the content.** The first-release bank is written (300 quiz questions, 120 prompts, 250 drawing
+- **Human fact-check of the content.** The quiz now also has 1,895 reviewed Open Trivia DB questions (see docs/FACT-CHECK.md).
+  The first-release bank is written (300 quiz questions, 120 prompts, 250 drawing
   words, 80 Word Builder words and 40 Word Match items per band) but was drafted with AI help, so every quiz answer needs
   checking against a source before 0.1.0. Next: more topics, and community packs.
 - **Interface text in the string table.** Most screens still have English text inline; moving it to `public/locales/` makes

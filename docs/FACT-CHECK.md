@@ -35,6 +35,28 @@ slightly larger than Pluto's" (Open Trivia DB says true, but with Pluto's measur
 "Minecraft can be played with a VR headset" (support ended in 2025). Statements were reworded where the original was
 loose, for example the date Germany surrendered became a question about VE Day.
 
+## The Open Trivia DB topics
+
+`content/packs/opentdb-*.json` hold 1,849 questions imported with `npm run import:opentdb` from 15 Open Trivia DB
+categories (about 3,200 questions before filtering). Every question was read once:
+
+- The word filter in the importer dropped questions about violence, drugs, alcohol, gambling, horror and similar.
+- The review then dropped adult films, shows and lyrics; atrocities, terror attacks, nuclear weapons and deaths;
+  politically charged topics; hobby-only trivia (Magic: The Gathering, engine codes, record labels); disputed or
+  ambiguous claims; and questions that gave each other away or repeated one already in the game.
+- Joke wrong answers were replaced, spellings fixed, and the easy ones for young children marked as difficulty 1.
+
+Errors found in Open Trivia DB itself and fixed or dropped (so expect more): chromosomes (23 pairs, not 23), adult teeth,
+the sphere formula (volume, not area), "integration is the reverse of derivation", ribosomes and DNA, El Niño's
+direction, the number of UN members (193), the year the White House burned (1814), the Eureka Rebellion (1854), the
+first object in space, Disney's first CGI film, and "water is not blue". Out of date and dropped or reworded: England's
+top scorer, the seven-title Formula One record, Tennessee's largest city, Norway and Slovakia's populations, a
+Rolls-Royce that now exists, and who has the most fast-food restaurants.
+
+What a reviewer should check first: anything with "largest", "most", "first", "record" or a recent year; populations;
+sports results; and true/false statements, which can be wrong in a way the wording hides. The review files with every
+decision (kept, dropped and why) are in `output/opentdb/` after running the importer, which is not committed.
+
 ## Word Match and Word Builder (skimmed)
 
 All 120 Word Match items and 240 Word Builder clues were read once. Fixed: two Word Builder clues that gave away each

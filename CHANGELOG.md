@@ -17,6 +17,12 @@ First public version, preparing for 0.1.0.
 - Trivia Mix: a quiz topic of 46 questions (22 multiple choice, 24 true/false) from the Open Trivia Database (CC BY-SA
   4.0), chosen for family play.
 - True/false quiz questions: one wrong answer, always shown as True then False, never used for the final wager.
+- 1,849 more quiz questions from 15 Open Trivia Database categories, each filtered and reviewed for family play. Seven new
+  topics (Film, History, Mythology, Art, Board Games, Vehicles, Cartoons & Animation) and more questions for General
+  Knowledge, Science, Geography, Sports, Music, Animals, Words & Stories and Numbers & Logic. The quiz now has 18 topics
+  and 2,195 questions.
+- Quiz packs can add to an existing topic (`"addTo"`), and `npm run import:opentdb` fetches, filters and publishes Open
+  Trivia DB categories in reviewable steps.
 - Neutral built-in content: 300 quiz questions, 120 prompts (plus an opt-in Grown-ups pack), 250 drawing words, 80 Word Builder
   words and 40 Word Match items per level. Still to be fact-checked by a person before release.
 
