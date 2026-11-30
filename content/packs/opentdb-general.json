@@ -1,0 +1,2872 @@
+{
+  "type": "quiz",
+  "id": "opentdb-general",
+  "addTo": "general",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Questions from the Open Trivia Database (https://opentdb.com), category 9, CC BY-SA 4.0. Filtered and reviewed for family play; some reworded, difficulty set for OpenParlor's tiers.",
+  "questions": [
+    {
+      "q": "\"Ananas\" is mostly used as the word for Pineapple in other languages.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Xanthophobia is the fear of what color?",
+      "a": "Yellow",
+      "w": [
+        "Blue",
+        "Red",
+        "Green"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "On a dartboard, what number is directly opposite No. 1?",
+      "a": "19",
+      "w": [
+        "20",
+        "12",
+        "15"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many furlongs are there in a mile?",
+      "a": "Eight",
+      "w": [
+        "Two",
+        "Four",
+        "Six"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In past times, what would a gentleman keep in his fob pocket?",
+      "a": "Watch",
+      "w": [
+        "Money",
+        "Keys",
+        "Notebook"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When you cry in space, your tears stick to your face.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Antibiotics are generally taken to combat what?",
+      "a": "Bacterial infections",
+      "w": [
+        "Viruses",
+        "Migraines",
+        "Muscular pains"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is real haggis made of?",
+      "a": "Sheep's Heart, Liver and Lungs",
+      "w": [
+        "Sheep's Heart, Kidneys and Lungs",
+        "Sheep's Liver, Kidneys and Eyes",
+        "Whole Sheep"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Coleslaw originated from which European country?",
+      "a": "The Netherlands",
+      "w": [
+        "United Kingdom",
+        "Denmark",
+        "Germany"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the full meaning of RAM?",
+      "a": "Random Access Memory",
+      "w": [
+        "Random Assist Memory",
+        "Rand Assist Mandate",
+        "Ram"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Area 51 is located in which US state?",
+      "a": "Nevada",
+      "w": [
+        "Arizona",
+        "New Mexico",
+        "Utah"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does a milliner make and sell?",
+      "a": "Hats",
+      "w": [
+        "Shoes",
+        "Belts",
+        "Shirts"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?",
+      "a": "Petronas Twin Towers, Malaysia",
+      "w": [
+        "Emirates Towers, United Arab Emirates",
+        "Huaguoyuan Towers, China",
+        "Palm Towers, Qatar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which film star has his statue in Leicester Square?",
+      "a": "Charlie Chaplin",
+      "w": [
+        "Paul Newman",
+        "Rowan Atkinson",
+        "Alfred Hitchcock"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these anatomical terms refers to the tail end of the creature?",
+      "a": "Caudal",
+      "w": [
+        "Ventral",
+        "Proximal",
+        "Coronal"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these companies does NOT manufacture automobiles?",
+      "a": "Ducati",
+      "w": [
+        "Nissan",
+        "GMC",
+        "Fiat"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which American president appears on a one dollar bill?",
+      "a": "George Washington",
+      "w": [
+        "Thomas Jefferson",
+        "Abraham Lincoln",
+        "Benjamin Franklin"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Hyundai Motor Company was founded in which country?",
+      "a": "South Korea",
+      "w": [
+        "Russia",
+        "Japan",
+        "China"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Original Jack-o-Lanterns were actually hollowed out turnips.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which country was the Michelin tire company founded in 1889?",
+      "a": "France",
+      "w": [
+        "United Kingdom",
+        "Italy",
+        "Germany"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many cards are there in a standard deck of playing cards?",
+      "a": "52",
+      "w": [
+        "32",
+        "40",
+        "64"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What Latin phrase roughly translates to \"seize the day\"?",
+      "a": "Carpe diem",
+      "w": [
+        "Memento mori",
+        "Plus ultra",
+        "Sic semper tyrannis"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the official language in Barcelona beside Spanish?",
+      "a": "Catalan",
+      "w": [
+        "Galician",
+        "French",
+        "Basque"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When did the website \"Facebook\" launch?",
+      "a": "2004",
+      "w": [
+        "2005",
+        "2003",
+        "2006"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Astraphobia is the irrational fear of what?",
+      "a": "Thunder",
+      "w": [
+        "Rain",
+        "Wind",
+        "Snow"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which river flows through the Scottish city of Glasgow?",
+      "a": "Clyde",
+      "w": [
+        "Tay",
+        "Dee",
+        "Tweed"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "There are 86400 seconds in a day.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is the IATA code for Manchester Airport?",
+      "a": "MAN",
+      "w": [
+        "EGLL",
+        "LHR",
+        "EGCC"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who invented the first ever chocolate bar, in 1847?",
+      "a": "Joseph Fry",
+      "w": [
+        "Andrew Johnson",
+        "John Cadbury",
+        "John Tyler"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the author of Jurassic Park?",
+      "a": "Michael Crichton",
+      "w": [
+        "Peter Benchley",
+        "Chuck Paluhniuk",
+        "Irvine Welsh"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Ping-Pong originated in England",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "This field is sometimes known as “The Dismal Science.”",
+      "a": "Economics",
+      "w": [
+        "Philosophy",
+        "Politics",
+        "Physics"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which sign of the zodiac is represented by the Crab?",
+      "a": "Cancer",
+      "w": [
+        "Libra",
+        "Virgo",
+        "Sagittarius"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the full title of the Prime Minister of the UK?",
+      "a": "First Lord of the Treasury",
+      "w": [
+        "Duke of Cambridge",
+        "Her Majesty's Loyal Opposition",
+        "Manager of the Crown Estate"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A pasodoble is a type of Italian pasta sauce.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these is the name of a Japanese system of alternative medicine, literally meaning \"finger pressure\"?",
+      "a": "Shiatsu",
+      "w": [
+        "Ukiyo",
+        "Majime",
+        "Ikigai"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the founder of \"The Lego Group\"?",
+      "a": "Ole Kirk Christiansen",
+      "w": [
+        "Jens Niels Christiansen",
+        "Kirstine Christiansen",
+        "Gerhardt Kirk Christiansen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following blood component forms a plug at the site of injuries?",
+      "a": "Platelets",
+      "w": [
+        "Red blood cells",
+        "White blood cells",
+        "Blood plasma"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year was the first Apple iPod introduced?",
+      "a": "2001",
+      "w": [
+        "2000",
+        "1999",
+        "1998"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Italian word for \"tomato\"?",
+      "a": "Pomodoro",
+      "w": [
+        "Aglio",
+        "Cipolla",
+        "Peperoncino"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which sign of the zodiac comes between Virgo and Scorpio?",
+      "a": "Libra",
+      "w": [
+        "Gemini",
+        "Taurus",
+        "Capricorn"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Linus Pauling, one of the only winners of multiple Nobel Prizes, earned his Nobel Prizes in Chemistry and what?",
+      "a": "Peace",
+      "w": [
+        "Physics",
+        "Economics",
+        "Physiology/Medicine"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "To which language family does Kazakh belong?",
+      "a": "Turkic",
+      "w": [
+        "Mongolic",
+        "Indo-European",
+        "Uralic"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What organ of the body produces bile?",
+      "a": "Liver",
+      "w": [
+        "Gallbladder",
+        "Pancreas",
+        "Stomach"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Earth is located in which galaxy?",
+      "a": "The Milky Way Galaxy",
+      "w": [
+        "The Mars Galaxy",
+        "The Galaxy Note",
+        "The Black Hole"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What nuts are used in the production of marzipan?",
+      "a": "Almonds",
+      "w": [
+        "Peanuts",
+        "Walnuts",
+        "Pistachios"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The CEO of tech company Apple following Steve Jobs is named Tim Apple.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The color orange is named after the fruit.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Earl Grey tea is black tea flavoured with what?",
+      "a": "Bergamot oil",
+      "w": [
+        "Lavender",
+        "Vanilla",
+        "Honey"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Michael Jackson invented the moonwalk.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Scotland voted to become an independent country during the referendum from September 2014.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A doctor with a PhD is a doctor of what?",
+      "a": "Philosophy",
+      "w": [
+        "Psychology",
+        "Phrenology",
+        "Physical Therapy"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the extra pedal on a manual or standard transmission car?",
+      "a": "Clutch",
+      "w": [
+        "Shifter",
+        "Booster",
+        "Parking Brake"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo.\" is a grammatically correct sentence.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What word represents the letter 'T' in the NATO phonetic alphabet?",
+      "a": "Tango",
+      "w": [
+        "Target",
+        "Taxi",
+        "Turkey"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "March 10th is also known as Mar10 Day.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Cucumbers are usually more than 90% water.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What direction does the Statue of Liberty face?",
+      "a": "Southeast",
+      "w": [
+        "Southwest",
+        "Northwest",
+        "Northeast"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which chemical element, number 11 in the Periodic table, has the symbol Na?",
+      "a": "Sodium",
+      "w": [
+        "Carbon",
+        "Lead",
+        "Nitrogen"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year did Halley's Comet, which will not appear again until the year 2061, previously approach Earth?",
+      "a": "1986",
+      "w": [
+        "2001",
+        "1942",
+        "1909"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Ecuador uses the Mexican Peso as its currency.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does the Latin phrase \"Veni, vidi, vici\" translate into English?",
+      "a": "I came, I saw, I conquered",
+      "w": [
+        "See no evil, hear no evil, speak no evil",
+        "Life, liberty, and happiness",
+        "Past, present, and future"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The word \"dozen\" usually refers to a group of how many objects?",
+      "a": "12",
+      "w": [
+        "6",
+        "20",
+        "10"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the French word for \"fish\"?",
+      "a": "poisson",
+      "w": [
+        "fiche",
+        "escargot",
+        "mer"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mountain has the highest peak in North America?",
+      "a": "Denali, USA",
+      "w": [
+        "Mount Saint Elias, US/Canada border",
+        "Mount Logan, Canada",
+        "Pico de Orizaba, Mexico"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The phrase \"accident waiting to happen\" is an example of what type of figure of speech?",
+      "a": "Idiom",
+      "w": [
+        "Simile",
+        "Metaphor",
+        "Analogy"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the original name of the search engine \"Google\"?",
+      "a": "BackRub",
+      "w": [
+        "CatMassage",
+        "SearchPro",
+        "Netscape Navigator"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these fast-food chains is NOT mainly known to sell pizza?",
+      "a": "Wendy's",
+      "w": [
+        "Domino's",
+        "Little Caesars",
+        "Papa John's"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year was Queen Elizabeth II born?",
+      "a": "1926",
+      "w": [
+        "1923",
+        "1929",
+        "1930"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Great Wall of China is visible from the moon.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following nations was NOT a belligerent in World War I?",
+      "a": "Denmark",
+      "w": [
+        "Portugal",
+        "Greece",
+        "Romania"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do sailors call the left side of a boat?",
+      "a": "Port",
+      "w": [
+        "Starboard",
+        "Bow",
+        "Stern"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these is not a typical European sword design?",
+      "a": "Scimitar",
+      "w": [
+        "Falchion",
+        "Ulfberht",
+        "Flamberge"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the unit of currency in Laos?",
+      "a": "Kip",
+      "w": [
+        "Ruble",
+        "Konra",
+        "Dollar"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What nation produces roughly 40% of the world’s vanilla?",
+      "a": "Madagascar",
+      "w": [
+        "Indonesia",
+        "China",
+        "Mexico"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "This is the correct spelling of \"Supercalifragilisticexpialidocious\".",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Video streaming website YouTube was purchased in it's entirety by Facebook for US$1.65 billion in stock.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The word \"news\" originates from the first letters of the 4 main directions on a compass (North, East, West, South).",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In a standard set of playing cards, which is the only king without a moustache?",
+      "a": "Hearts",
+      "w": [
+        "Spades",
+        "Diamonds",
+        "Clubs"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In blood typing, the (+) and (-) marker after an A, B, AB, or O is called Rh factor. Which of the following is the source of its discovery?",
+      "a": "Rhesus Monkeys",
+      "w": [
+        "Rheumatism Patients",
+        "Red-Haired People",
+        "Rhizomes"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the most frequently used letter in the english alphabet?",
+      "a": "E",
+      "w": [
+        "A",
+        "I",
+        "O"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Gouda cheese is from which European country?",
+      "a": "The Netherlands",
+      "w": [
+        "Belgium",
+        "Germany",
+        "France"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Before the 19th Century, the \"Living Room\" was originally called the...",
+      "a": "Parlor",
+      "w": [
+        "Open Room",
+        "Sitting Room",
+        "Loft"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The term \"scientist\" was coined in which year?",
+      "a": "1833",
+      "w": [
+        "1933",
+        "1942",
+        "1796"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following languages does NOT use gender as a part of its grammar?",
+      "a": "Turkish",
+      "w": [
+        "German",
+        "Danish",
+        "Polish"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the romanized Arabic word for \"moon\"?",
+      "a": "Qamar",
+      "w": [
+        "Najma",
+        "Kawkab",
+        "Shams"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The New York Times slogan is, “All the News That’s Fit to…”",
+      "a": "Print",
+      "w": [
+        "Digest",
+        "Look",
+        "Read"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "When someone is inexperienced they are said to be what color?",
+      "a": "Green",
+      "w": [
+        "Red",
+        "Blue",
+        "Yellow"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the very first video uploaded to YouTube?",
+      "a": "Me at the zoo",
+      "w": [
+        "tribute",
+        "carrie rides a truck",
+        "Her new puppy from great grandpa vern."
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Chartreuse is a color between yellow and what?",
+      "a": "Green",
+      "w": [
+        "Red",
+        "Black",
+        "Purple"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Fields Medal, one of the most sought after awards in mathematics, is awarded every how many years?",
+      "a": "4",
+      "w": [
+        "3",
+        "5",
+        "6"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The architect known as Le Corbusier was an important figure in what style of architecture?",
+      "a": "Modernism",
+      "w": [
+        "Neoclassical",
+        "Baroque",
+        "Gothic Revival"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name given to Indian food cooked over charcoal in a clay oven?",
+      "a": "Tandoori",
+      "w": [
+        "Biryani",
+        "Pani puri",
+        "Tiki masala"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Swedish word for \"window\"?",
+      "a": "Fönster",
+      "w": [
+        "Hål",
+        "Skärm",
+        "Ruta"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which one of these Swedish companies was founded in 1943?",
+      "a": "IKEA",
+      "w": [
+        "H & M",
+        "Lindex",
+        "Clas Ohlson"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "When someone is cowardly, they are said to have what color belly?",
+      "a": "Yellow",
+      "w": [
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which canal connects the Mediterranean Sea with the Red Sea?",
+      "a": "Suez Canal",
+      "w": [
+        "Panama Canal",
+        "Sinai Canal",
+        "Qaraqum Canal"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where did the pineapple plant originate?",
+      "a": "South America",
+      "w": [
+        "Hawaii",
+        "Europe",
+        "Asia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following British Monarchs never appeared on a circulated pound sterling coin?",
+      "a": "Edward VIII",
+      "w": [
+        "Victoria",
+        "George VI",
+        "Charles II"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year was Apple Inc. founded?",
+      "a": "1976",
+      "w": [
+        "1978",
+        "1980",
+        "1974"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The New York Subway is the oldest underground in the world.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which restaurant's mascot is a clown?",
+      "a": "McDonald's",
+      "w": [
+        "Whataburger",
+        "Burger King",
+        "Sonic"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which year did Ghana gain independence?",
+      "a": "1957",
+      "w": [
+        "1947",
+        "1960",
+        "1958"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In Scandinavian languages, the letter Å means river.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these holidays is NOT usually celebrated in the month of December?",
+      "a": "Thanksgiving",
+      "w": [
+        "Christmas",
+        "Kwanzaa",
+        "Hanukkah"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The National Animal of Scotland is the Unicorn.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Death Valley's Badwater Basin is North America's point of lowest elevation at how many feet below sea level?",
+      "a": "282 feet",
+      "w": [
+        "79 feet",
+        "1,640 feet",
+        "12,092 feet"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the romanized Japanese word for \"university\"?",
+      "a": "Daigaku",
+      "w": [
+        "Toshokan",
+        "Jimusho",
+        "Shokudou"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What technology is named after a tenth-century ruler of Denmark and Norway?",
+      "a": "Bluetooth",
+      "w": [
+        "Wi-Fi",
+        "GPS",
+        "Internet"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In which country was the 1992 Summer Olympics Games held?",
+      "a": "Spain",
+      "w": [
+        "Russia",
+        "Korea",
+        "USA"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Out of these four buildings, which one is the tallest, with a height of 2,717 ft (828 m)?",
+      "a": "Burj Khalifa, United Arab Emirates",
+      "w": [
+        "Shanghai Tower, China",
+        "Lotte World Tower, South Korea",
+        "Ping An Finance Centre, China"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which language is most widely spoken in Switzerland?",
+      "a": "German",
+      "w": [
+        "French",
+        "Italian",
+        "Swiss"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Coca-Cola's original colour was green.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do the letters of the fast food chain KFC stand for?",
+      "a": "Kentucky Fried Chicken",
+      "w": [
+        "Kentucky Fresh Cheese",
+        "Kibbled Freaky Cow",
+        "Kiwi Food Cut"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Flag of the European Union has how many stars on it?",
+      "a": "12",
+      "w": [
+        "10",
+        "14",
+        "16"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Cuba's official, most widely spoken language?",
+      "a": "Spanish",
+      "w": [
+        "Portuguese",
+        "French",
+        "Italian"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the star sign of someone born on Valentines day?",
+      "a": "Aquarius",
+      "w": [
+        "Pisces",
+        "Capricorn",
+        "Scorpio"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does the F stand for in the FBI?",
+      "a": "Federal",
+      "w": [
+        "Foreign",
+        "Formal",
+        "First"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does VR stand for?",
+      "a": "Virtual Reality",
+      "w": [
+        "Very Real",
+        "Visual Recognition",
+        "Voice Recognition"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following presidents is not on Mount Rushmore?",
+      "a": "John F. Kennedy",
+      "w": [
+        "Theodore Roosevelt",
+        "Abraham Lincoln",
+        "Thomas Jefferson"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do sailors call the front of a boat?",
+      "a": "Bow",
+      "w": [
+        "Stern",
+        "Port",
+        "Starboard"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mountain has the highest peak in Africa?",
+      "a": "Mount Kilimanjaro, Tanzania",
+      "w": [
+        "Mount Kenya, Kenya",
+        "Mount Stanley, DR Congo/Uganda",
+        "Mount Speke, Uganda"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Zodiac symbol for Gemini?",
+      "a": "Twins",
+      "w": [
+        "Fish",
+        "Scales",
+        "Maiden"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which country has the Union Jack in its flag?",
+      "a": "New Zealand",
+      "w": [
+        "South Africa",
+        "Canada",
+        "Hong Kong"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Originally another word for poppy, coquelicot is a shade of what?",
+      "a": "Red",
+      "w": [
+        "Green",
+        "Blue",
+        "Pink"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the longest bridge in the world?",
+      "a": "Danyang–Kunshan Grand Bridge, China",
+      "w": [
+        "Lake Pontchartrain Causeway, United States",
+        "King Fahd Causeway Bridge I, Saudi Arabia",
+        "Sultan Abdul Halim Muadzam Shah Bridge, Malaysia"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the most commonly used noun in the English language?",
+      "a": "Time",
+      "w": [
+        "Home",
+        "Water",
+        "Man"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Gumbo is a stew that originated in Louisiana.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest living species of penguin?",
+      "a": "Emperor",
+      "w": [
+        "King",
+        "Gentoo",
+        "Adele"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the soft drink Pepsi originally introduced as?",
+      "a": "Brad's Drink",
+      "w": [
+        "Pepsin Pop",
+        "Carolina Cola",
+        "Pepsin Syrup"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The American company \"Campbell's\" is most well known for making what food product?",
+      "a": "Canned soups",
+      "w": [
+        "Chocolate",
+        "Soft drinks",
+        "Sausages"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "All Souls and Merton are constituent colleges of what university?",
+      "a": "Oxford",
+      "w": [
+        "Cambridge",
+        "Manchester",
+        "Leeds"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of NASA’s most famous space telescope?",
+      "a": "Hubble Space Telescope",
+      "w": [
+        "Big Eye",
+        "Death Star",
+        "Millenium Falcon"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do the Dutch call their language?",
+      "a": "Nederlands",
+      "w": [
+        "Dansk",
+        "Deutsch",
+        "Hollander"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many colors are there in a rainbow?",
+      "a": "7",
+      "w": [
+        "8",
+        "9",
+        "10"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?",
+      "a": "Richard Branson",
+      "w": [
+        "Alan Sugar",
+        "Donald Trump",
+        "Bill Gates"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What year was Walt Disney born?",
+      "a": "1901",
+      "w": [
+        "1902",
+        "1903",
+        "1900"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The term \"Spam\" came before the food product \"Spam\".",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Lego Group was founded in 1932.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the romanized Russian word for \"winter\"?",
+      "a": "Zima",
+      "w": [
+        "Leto",
+        "Vesna",
+        "Osen'"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Studies suggest that approximately 40% of the world population is left-handed.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which item of clothing is usually worn by a Scotsman at a wedding?",
+      "a": "Kilt",
+      "w": [
+        "Toga",
+        "Sarong",
+        "Poncho"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Swedish word \"Grunka\" means what in English?",
+      "a": "Thing",
+      "w": [
+        "People",
+        "Place",
+        "Pineapple"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Jingle Bells was originally meant for Thanksgiving",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Bulls are attracted to the color red.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Luxembourgish is a real language.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these American singers and songwriters won a Nobel Prize in Literature?",
+      "a": "Bob Dylan",
+      "w": [
+        "Buddy Holly",
+        "Johnny Cash",
+        "Alice Cooper"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which logical fallacy means to attack the character of your opponent rather than their arguments?",
+      "a": "Ad hominem",
+      "w": [
+        "Post hoc ergo propter hoc",
+        "Tu quoque",
+        "Argumentum ad populum"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following correctly describes Japanese word order?",
+      "a": "Subject Object Verb",
+      "w": [
+        "Subject Verb Object",
+        "Verb Subject Object",
+        "Verb Object Subject"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What geometric shape is generally used for stop signs?",
+      "a": "Octagon",
+      "w": [
+        "Hexagon",
+        "Circle",
+        "Triangle"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the most-visited website out of these options?",
+      "a": "Google",
+      "w": [
+        "YouTube",
+        "Facebook",
+        "Wikipedia"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?",
+      "a": "Bullfighting",
+      "w": [
+        "Fiestas",
+        "Flamenco",
+        "Mariachi"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does the \"G\" mean in \"G-Man\"?",
+      "a": "Government",
+      "w": [
+        "Going",
+        "Ghost",
+        "Geronimo"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Nephelococcygia\" is the practice of doing what?",
+      "a": "Finding shapes in clouds",
+      "w": [
+        "Sleeping with your eyes open",
+        "Breaking glass with your voice",
+        "Swimming in freezing water"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",
+      "a": "I. M. Pei",
+      "w": [
+        "Pascale Guédot",
+        "Frank Gehry",
+        "Wang Shu"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The likeness of which president is featured on the rare $2 bill of USA currency?",
+      "a": "Thomas Jefferson",
+      "w": [
+        "Martin Van Buren",
+        "Ulysses Grant",
+        "John Quincy Adams"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What kind of aircraft was developed by Igor Sikorsky in the United States in 1942?",
+      "a": "Helicopter",
+      "w": [
+        "Stealth Blimp",
+        "Jet",
+        "Space Capsule"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is on display in the Madame Tussaud's museum in London?",
+      "a": "Wax sculptures",
+      "w": [
+        "Designer clothing",
+        "Unreleased film reels",
+        "Vintage cars"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many syllables make up a haiku?",
+      "a": "17",
+      "w": [
+        "15",
+        "10",
+        "21"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What planet is not named after a Greek or Roman god?",
+      "a": "Earth",
+      "w": [
+        "Jupiter",
+        "Mars",
+        "Mercury"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When was Nintendo founded?",
+      "a": "September 23rd, 1889",
+      "w": [
+        "October 19th, 1891",
+        "March 4th, 1887",
+        "December 27th, 1894"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+      "a": "Jumping over an office chair",
+      "w": [
+        "Jumping backwards over a desk",
+        "Standing on his head",
+        "Typing on a keyboard during a handstand"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?",
+      "a": "United Kingdom",
+      "w": [
+        "Australia",
+        "New Zealand",
+        "Canada"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which type of cutlery is most suited for eating soup?",
+      "a": "Spoon",
+      "w": [
+        "Fork",
+        "Knife",
+        "Chopsticks"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mountain has the highest peak in Europe?",
+      "a": "Mount Elbrus, Russia",
+      "w": [
+        "Shkhara, Georgia",
+        "Mount Ararat, Turkey",
+        "Mont Blanc, France"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Of the following months, which has the most amount of days?",
+      "a": "December",
+      "w": [
+        "April",
+        "September",
+        "November"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mountain has the highest peak in Australia?",
+      "a": "Mount Kosciuszko, New South Wales",
+      "w": [
+        "Mount Ossa, Tasmania",
+        "Mount Bartle Frere, Queensland",
+        "Mount Zeil, Northern Territory"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Gum arabic\" is a natural gum consisting of the hardened sap of which tree species?",
+      "a": "Acacia",
+      "w": [
+        "Palm",
+        "Ficus",
+        "Eucalyptus"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Pluto is a planet.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Quran is the holy book of which Abrahamic religion?",
+      "a": "Islam",
+      "w": [
+        "Christianity",
+        "Judaism",
+        "Rastafarianism"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the official language of Brazil?",
+      "a": "Portuguese",
+      "w": [
+        "Brazilian",
+        "Spanish",
+        "English"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the first ever London Underground line to be built?",
+      "a": "Metropolitan Line",
+      "w": [
+        "Circle Line",
+        "Bakerloo Line",
+        "Victoria Line"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What element has the chemical symbol Kr?",
+      "a": "Krypton",
+      "w": [
+        "Kerosine",
+        "Kineticium",
+        "Curium"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?",
+      "a": "Empire State Building, United States",
+      "w": [
+        "Bank of China Tower, Hong Kong",
+        "Federation Tower, Russia",
+        "Gevora Hotal, United Arab Emirates"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The tale of Robin Hood originates from which country?",
+      "a": "England",
+      "w": [
+        "France",
+        "Portugal",
+        "Scotland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of Poland in Polish?",
+      "a": "Polska",
+      "w": [
+        "Pupcia",
+        "Polszka",
+        "Póland"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "If you are traveling at a speed of 80 mph, how long will it take you to drive 80 miles?",
+      "a": "60 minutes",
+      "w": [
+        "90 minutes",
+        "30 minutes",
+        "50 minutes"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "When was the Playstation 3 released?",
+      "a": "November 11, 2006",
+      "w": [
+        "January 8, 2007",
+        "December 25, 2007",
+        "July 16, 2006"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "If someone said \"you are olid\", what would they mean?",
+      "a": "You smell extremely unpleasant.",
+      "w": [
+        "You are out of shape/weak.",
+        "Your appearance is repulsive.",
+        "You are incomprehensible/an idiot."
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the romanized Korean word for \"heart\"?",
+      "a": "Simjang",
+      "w": [
+        "Aejeong",
+        "Jeongsin",
+        "Segseu"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What do the letters in the GMT time zone stand for?",
+      "a": "Greenwich Mean Time",
+      "w": [
+        "Global Meridian Time",
+        "General Median Time",
+        "Glasgow Man Time"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"A3\", \"B1\", and \"Legal\" are typical names of sizes for what object?",
+      "a": "Paper",
+      "w": [
+        "Airplanes",
+        "Law books",
+        "Phone screens"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these words refers to something made, distributed, or sold illegally?",
+      "a": "Bootleg",
+      "w": [
+        "Bootblack",
+        "Bootlace",
+        "Bootstrap"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following carbonated soft drinks were introduced first?",
+      "a": "Dr. Pepper",
+      "w": [
+        "Coca-Cola",
+        "Sprite",
+        "Mountain Dew"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is considered the \"Father of Modern Philosophy\"?",
+      "a": "René Descartes",
+      "w": [
+        "Plato",
+        "Albert Einstein",
+        "Antoine Lavoiser"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the shape of the toy invented by Hungarian professor Ernő Rubik?",
+      "a": "Cube",
+      "w": [
+        "Sphere",
+        "Cylinder",
+        "Pyramid"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following is not an Ivy League University?",
+      "a": "Stanford",
+      "w": [
+        "University of Pennsylvania",
+        "Harvard",
+        "Princeton"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which mountain has the highest peak in South America?",
+      "a": "Aconcagua, Argentina",
+      "w": [
+        "Ojos del Salado, Argentina/Chile border",
+        "Monte Pissis, Argentina",
+        "Huascarán, Peru"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the highest number of Michelin stars a restaurant can receive?",
+      "a": "Three",
+      "w": [
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Located in Chile, El Teniente is the world's largest underground mine for what metal?",
+      "a": "Copper",
+      "w": [
+        "Iron",
+        "Nickel",
+        "Silver"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Vietnam's national flag is a red star in front of a yellow background.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "French is an official language in Canada.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In what year did Canada stop producing the penny?",
+      "a": "2012",
+      "w": [
+        "2013",
+        "2011",
+        "2010"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "In ancient Greece, if your job were a \"hippeus\" which of these would you own?",
+      "a": "Horse",
+      "w": [
+        "Weave",
+        "Guitar",
+        "Boat"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Rolex is a company that specializes in what type of product?",
+      "a": "Watches",
+      "w": [
+        "Cars",
+        "Computers",
+        "Sports equipment"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "In the Morse code, which letter is indicated by 3 dots?",
+      "a": "S",
+      "w": [
+        "O",
+        "A",
+        "C"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the French word for \"hat\"?",
+      "a": "Chapeau",
+      "w": [
+        "Bonnet",
+        "Écharpe",
+        "Casque"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the Spanish word for \"donkey\"?",
+      "a": "Burro",
+      "w": [
+        "Caballo",
+        "Toro",
+        "Perro"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The word \"abulia\" means which of the following?",
+      "a": "The inability to make decisions",
+      "w": [
+        "The inability to stand up",
+        "The inability to concentrate on anything",
+        "A fear of open spaces"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
+      "a": "Big Mouth Billy Bass",
+      "w": [
+        "Big Billy Bass",
+        "Singing Fish",
+        "Sardeen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Number 16 Bus Shelter\" was a child's name that was approved by the New Zealand government.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What character was once considered to be the 27th letter of the alphabet?",
+      "a": "Ampersand",
+      "w": [
+        "Interrobang",
+        "Tilde",
+        "Pilcrow"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What are Panama hats made out of?",
+      "a": "Straw",
+      "w": [
+        "Silk",
+        "Hemp",
+        "Flax"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which best selling toy of 1983 caused hysteria, resulting in riots breaking out in stores?",
+      "a": "Cabbage Patch Kids",
+      "w": [
+        "Transformers",
+        "Care Bears",
+        "Rubik’s Cube"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Canadian $1 coin is colloquially known as a what?",
+      "a": "Loonie",
+      "w": [
+        "Boolie",
+        "Foolie",
+        "Moodie"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the three astronauts of the Apollo 11 spaceflight did NOT walk on the moon?",
+      "a": "Michael Collins",
+      "w": [
+        "Buzz Aldrin",
+        "Neil Armstrong",
+        "None of them"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to the BBPA, what is the most common pub name in the UK?",
+      "a": "Red Lion",
+      "w": [
+        "Royal Oak",
+        "White Hart",
+        "King's Head"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the perimeter of a circle more commonly known as?",
+      "a": "Circumference",
+      "w": [
+        "Diameter",
+        "Radius",
+        "Arc"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the Jewish New Year?",
+      "a": "Rosh Hashanah",
+      "w": [
+        "Elul",
+        "New Year",
+        "Succoss"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The scientific name for the Southern Lights is Aurora Australis?",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Haggis is traditionally eaten on Burns Night.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the defining characteristic of someone who is described as hirsute?",
+      "a": "Hairy",
+      "w": [
+        "Rude",
+        "Funny",
+        "Tall"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Happy Face was created by commercial artist Harvey Ball.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the currency of Poland?",
+      "a": "Złoty",
+      "w": [
+        "Ruble",
+        "Euro",
+        "Krone"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Only a small percentage of the world's population is lactose intolerant.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following landmarks is not located in New York City?",
+      "a": "Lincoln Memorial",
+      "w": [
+        "Empire State Building",
+        "Times Square",
+        "Central Park"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What machine element is located in the center of fidget spinners?",
+      "a": "Bearings",
+      "w": [
+        "Axles",
+        "Gears",
+        "Belts"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is the youngest person to receive a Nobel Prize?",
+      "a": "Malala Yousafzai",
+      "w": [
+        "Lawrence Bragg",
+        "Werner Heisenberg",
+        "Yasser Arafat"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Nutella is produced by the German company Ferrero.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "A pencil's lead is typically made from graphite, not lead",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "What company owns Outlook?",
+      "a": "Microsoft",
+      "w": [
+        "Google",
+        "Apple",
+        "Yahoo"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Romanian belongs to the Romance language family, shared with French, Spanish, Portuguese and Italian.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the shortest month of the year?",
+      "a": "February",
+      "w": [
+        "December",
+        "April",
+        "September"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Terry Gilliam was an animator that worked with which British comedy group?",
+      "a": "Monty Python",
+      "w": [
+        "The Goodies‎",
+        "The League of Gentlemen‎",
+        "The Penny Dreadfuls"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does the 'S' stand for in the abbreviation SIM, as in SIM card?",
+      "a": "Subscriber",
+      "w": [
+        "Single",
+        "Secure",
+        "Solid"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following card games revolves around numbers and basic math?",
+      "a": "Uno",
+      "w": [
+        "Go Fish",
+        "Twister",
+        "Munchkin"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "In a standard Gregorian calendar, how many months begin with the letter 'J'?",
+      "a": "Three",
+      "w": [
+        "Four",
+        "Five",
+        "Two"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "A statue of Charles Darwin sits in what London museum?",
+      "a": "Natural History Museum",
+      "w": [
+        "Tate",
+        "British Museum",
+        "Science Museum"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the name of the currency used in Ethiopia?",
+      "a": "Birr",
+      "w": [
+        "Dirham",
+        "U.S. Dollar",
+        "Rand"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which essential condiment is also known as Japanese horseradish?",
+      "a": "Wasabi",
+      "w": [
+        "Mentsuyu",
+        "Karashi",
+        "Ponzu"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the German word for \"spoon\"?",
+      "a": "Löffel",
+      "w": [
+        "Gabel",
+        "Messer",
+        "Essstäbchen"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What does a funambulist walk on?",
+      "a": "A Tight Rope",
+      "w": [
+        "Broken Glass",
+        "Balls",
+        "The Moon"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the currency of India and Pakistan as well as a few other Asian countries?",
+      "a": "Rupee",
+      "w": [
+        "Riyal",
+        "Peso",
+        "Dinar"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Named after the mallow flower, mauve is a shade of what?",
+      "a": "Purple",
+      "w": [
+        "Red",
+        "Brown",
+        "Pink"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "A criminal who has “cooked the books” has engaged in what kind of illegal behavior?",
+      "a": "Accounting Fraud",
+      "w": [
+        "Money Laundering",
+        "Extortion",
+        "Blackmail"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The Sun rises from the North.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "After how many years would you celebrate your crystal anniversary?",
+      "a": "15",
+      "w": [
+        "20",
+        "10",
+        "25"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?",
+      "a": "Spruce Goose",
+      "w": [
+        "Noah's Ark",
+        "Fat Man",
+        "Trojan Horse"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What was the name given to Japanese military dictators who ruled the country through the 12th and 19th Century?",
+      "a": "Shogun",
+      "w": [
+        "Ninja",
+        "Samurai",
+        "Shinobi"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Pure water effectively conducts electricity",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is a Burgee?",
+      "a": "A flag",
+      "w": [
+        "A rope",
+        "A window",
+        "A type of food"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is a co-founder of music streaming service Spotify?",
+      "a": "Daniel Ek",
+      "w": [
+        "Sean Parker",
+        "Felix Miller",
+        "Michael Breidenbruecker"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "If a person's hair is described as 'Titian', what colour is it?",
+      "a": "Red",
+      "w": [
+        "Blonde",
+        "Brunette",
+        "Black"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "\"Santa Claus\" is a variety of melon.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is Cynophobia the fear of?",
+      "a": "Dogs",
+      "w": [
+        "Birds",
+        "Flying",
+        "Germs"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these Indian languages is not part of the Indo-European language family?",
+      "a": "Tamil",
+      "w": [
+        "Hindi",
+        "Punjabi",
+        "Urdu"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "All strawberries are red.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "How would one say goodbye in Spanish?",
+      "a": "Adiós",
+      "w": [
+        "Hola",
+        "Au Revoir",
+        "Salir"
+      ],
+      "d": 1,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of these colours is NOT featured in the logo for Google?",
+      "a": "Pink",
+      "w": [
+        "Yellow",
+        "Blue",
+        "Green"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which of the following Ivy League universities has its official motto in Hebrew as well as in Latin?",
+      "a": "Yale University",
+      "w": [
+        "Princeton University",
+        "Harvard University",
+        "Columbia University"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "An eggplant is a vegetable.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to the nursery rhyme, what fruit did Little Jack Horner pull out of his Christmas pie?",
+      "a": "Plum",
+      "w": [
+        "Apple",
+        "Peach",
+        "Pear"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the largest rapid transit system in the world by number of stations, with 472 stations in operation?",
+      "a": "New York City Subway",
+      "w": [
+        "Shanghai Metro",
+        "London Underground",
+        "Berlin U-Bahn"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which product did Nokia, the telecommunications company, originally sell?",
+      "a": "Paper",
+      "w": [
+        "Phones",
+        "Computers",
+        "Processors"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "How many notes are there on a standard grand piano?",
+      "a": "88",
+      "w": [
+        "98",
+        "108",
+        "78"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "According to Sherlock Holmes, \"If you eliminate the impossible, whatever remains, however improbable, must be the...\"",
+      "a": "Truth",
+      "w": [
+        "Answer",
+        "Cause",
+        "Source"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "The words \"bungalow\" and \"shampoo\" originate from the languages of which country?",
+      "a": "India",
+      "w": [
+        "Papua New Guinea",
+        "Ethiopia",
+        "China"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Where is Apple Inc. headquartered?",
+      "a": "Cupertino, California",
+      "w": [
+        "Redwood City, California",
+        "Redmond, Washington",
+        "Santa Monica, CA"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What English word means to \"think deeply\"?",
+      "a": "Contemplate",
+      "w": [
+        "Confiscate",
+        "Constipate",
+        "Condensate"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "What is the romanized Chinese word for \"airplane\"?",
+      "a": "Feiji",
+      "w": [
+        "Qiche",
+        "Zongxian",
+        "Huojian"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Furby was released in 1998.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who was the 1st President of Mexico?",
+      "a": "Guadalupe Victoria",
+      "w": [
+        "Benito Juárez",
+        "Miguel Hidalgo Y Costilla",
+        "Vicente Guerrero"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "What fruit is a traditional ingredient of a Black Forest Gateau?",
+      "a": "Cherries",
+      "w": [
+        "Apricots",
+        "Raisins",
+        "Apples"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Popcorn was invented in 1871 by Frederick W. Rueckheim in the USA where he sold the snack on the streets of Chicago.",
+      "a": "False",
+      "w": [
+        "True"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Which month is Black History Month in the US?",
+      "a": "February",
+      "w": [
+        "May",
+        "November",
+        "August"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Francis Bacon died from a fatal case of pneumonia while he was attempting to preserve meat by stuffing a chicken with snow.",
+      "a": "True",
+      "w": [
+        "False"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "The early part of which decade, did the Goth Subculture begin?",
+      "a": "1980s",
+      "w": [
+        "1990s",
+        "2000s",
+        "1970s"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    },
+    {
+      "q": "Who is depicted on the US hundred dollar bill?",
+      "a": "Benjamin Franklin",
+      "w": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson"
+      ],
+      "d": 2,
+      "src": "opentdb"
+    },
+    {
+      "q": "Foie gras is a French delicacy typically made from what part of a duck or goose?",
+      "a": "Liver",
+      "w": [
+        "Heart",
+        "Stomach",
+        "Intestines"
+      ],
+      "d": 3,
+      "src": "opentdb"
+    }
+  ]
+}

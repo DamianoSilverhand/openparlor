@@ -92,17 +92,6 @@
       "src": "opentdb"
     },
     {
-      "q": "What is the chemical formula for water?",
-      "a": "H2O",
-      "w": [
-        "CO2",
-        "H2O2",
-        "CH4"
-      ],
-      "d": 1,
-      "src": "opentdb"
-    },
-    {
       "q": "How many legs is it biologically impossible for a centipede to have?",
       "a": "100",
       "w": [
