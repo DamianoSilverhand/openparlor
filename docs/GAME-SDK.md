@@ -118,7 +118,10 @@ Rules of thumb:
 - Optional methods: `onPlayerChange()` (someone joined, left or reconnected), `onTvConnect(ws)` (a TV connected or reconnected: send it anything it needs to catch up), `onDestroy()` (clear any timers of your own).
 - Custom messages to the TV: `room.toTvs({ t: 'game', game: 'my-game', ev: 'something', ... })`. They reach `onEvent` in your `tv.js`.
 
-When a game reaches `'final'`, the room saves everyone's score to the history automatically.
+When a game reaches `'final'`, the room saves everyone's score to the history automatically. Two optional extras make it read better on the scores page:
+
+- **`teamName(pid)`** on your game class, for a game played in teams: return the name of that player's team. The scores page then lists the teams instead of a row of tied players.
+- **`summary(settings)`** on the object your `server.js` exports: return a few words about what the host chose, shown after the game's name (the quiz returns its topic, as in "Quiz Show · Film").
 
 ### Big rooms and the audience
 

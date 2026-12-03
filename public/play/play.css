@@ -216,6 +216,17 @@
 /* scores page */
 .stat-card h2, .stat-card h3 { margin-bottom: 8px; font-size: 1.1rem; }
 .stat-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 4px 0; font-weight: 700; }
+.stat-row > span { min-width: 0; overflow-wrap: anywhere; }
+.stat-note { display: block; color: var(--soft); font-weight: 600; font-size: 0.8rem; font-family: var(--body); }
+.stat-band { color: var(--soft); margin-left: 6px; }
+.stat-who { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; }
+.stat-who::-webkit-details-marker { display: none; }
+.stat-who::after { content: '▾'; margin-left: auto; transition: transform 0.15s; }
+.stat-card[open] > .stat-who::after { transform: rotate(180deg); }
+.stat-who b { font-family: var(--display); font-weight: 800; font-size: 1.1rem; }
+.stat-who > span { min-width: 0; overflow-wrap: anywhere; }
+.stat-card > .stat-who ~ * { margin-top: 12px; }
+.stat-card > .stat-who ~ .stat-row { margin-top: 0; }
 .data-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 18px; }
 .import-link { cursor: pointer; display: inline-block; margin-top: 10px; }
 

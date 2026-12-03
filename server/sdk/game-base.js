@@ -82,6 +82,12 @@ class GameBase {
     return { labels: this.poll.labels, counts, total: this.poll.votes.size, open: this.poll.open };
   }
 
+  // For games played in teams: the name of this player's team, so the scores page lists teams instead of tied players.
+  // null means everyone plays for themselves.
+  teamName() {
+    return null;
+  }
+
   // Players who are currently connected.
   connected() {
     return [...this.room.players.values()].filter((p) => p.connected);

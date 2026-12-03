@@ -141,6 +141,19 @@ test('history: a room game is saved once when it reaches the final screen', () =
   assert.equal(after.results.find((r) => r.name === 'Hist One').profileId, null, 'the result stays, unlinked');
 });
 
+test('history: a team game is also listed by team, and a game without teams is not', () => {
+  const base = { gameId: 'quiz', startedAt: Date.now() - 1000, endedAt: Date.now() };
+  const person = (name, score, rank, team = null) => ({ profileId: null, name, band: 'adult', score, rank, team });
+  history.recordGame({ ...base, roomCode: 'TEAM', settings: { cats: 'music' }, results: [person('Ann', 900, 0, 'Red Foxes'), person('Bo', 900, 0, 'Red Foxes'), person('Cy', 400, 2, 'Blue Whales'), person('Di', 400, 2, 'Green Frogs'), person('Late', 0, 4)] });
+  history.recordGame({ ...base, roomCode: 'SOLO', settings: {}, results: [person('Ann', 900, 0), person('Bo', 100, 1)] });
+  const games = history.recent(10);
+  const teams = games.find((g) => g.roomCode === 'TEAM');
+  assert.deepEqual(teams.teams.map((t) => [t.name, t.score, t.rank, t.members]), [['Red Foxes', 900, 0, ['Ann', 'Bo']], ['Blue Whales', 400, 1, ['Cy']], ['Green Frogs', 400, 1, ['Di']]], 'equal scores share a place');
+  assert.equal(teams.results.length, 5, 'every player is still listed');
+  assert.deepEqual(teams.settings, { cats: 'music' });
+  assert.equal(games.find((g) => g.roomCode === 'SOLO').teams, null);
+});
+
 test('export and import: stats merge into the same profile, or make a new one', () => {
   const a = profiles.upsert({ name: 'Porter' });
   profiles.record(a.id, 'memory', 700);

@@ -91,6 +91,11 @@ class Quiz extends GameBase {
     }
     this.solo = k === n;
   }
+  // For the scores page: null when everyone plays solo.
+  teamName(pid) {
+    const t = this.solo ? null : this.team(this.teamOf.get(pid));
+    return t ? t.name : null;
+  }
   team(id) {
     return this.teams.find((t) => t.id === id);
   }
@@ -499,5 +504,7 @@ module.exports = {
     { key: 'read', label: 'Read questions aloud on the TV', values: [['off', 'Off'], ['on', 'On']] },
     { key: 'cats', label: 'Topics', values: [['mix', 'Mix'], ...Object.entries(CATS).map(([k, v]) => [k, v.name])] },
   ],
+  // Shown after the game's name on the scores page: the topic, when the host chose one.
+  summary: (settings) => (CATS[settings.cats] ? CATS[settings.cats].name : ''),
   create: (room) => new Quiz(room),
 };

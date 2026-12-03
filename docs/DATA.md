@@ -13,7 +13,7 @@ Set `DATA_DIR` to keep the data somewhere else. The `data/` folder is not commit
 | `profile_game_stats` | Personal best, plays and daily streak for each profile and mini-game. |
 | `scores` | Every mini-game score, from solo practice and from rooms. |
 | `records` | Group records for "play together" mini-games. |
-| `games`, `game_results` | Every finished room game and each player's score and rank. Names are kept as played, including guests who had no profile. |
+| `games`, `game_results` | Every finished room game and each player's score, rank and team (for games played in teams). Names are kept as played, including guests who had no profile. |
 | `meta`, `schema_migrations` | Bookkeeping. |
 
 If `profiles.enabled` is `false` in the config, nothing about people is saved: no profiles, scores or game history. Group records (a total per game and group size, with no names) are still kept.
@@ -22,7 +22,9 @@ Quiz questions, prompts and words are not in the database. They stay in JSON fil
 
 ## Scores page
 
-`/stats` shows the best scores for each mini-game, the most recent games and the group records.
+`/stats` starts with **Your scores**: the profiles on this device, with their personal bests and latest room games. Below it are the best scores for each mini-game that has any (plugins included), the most recent games (by team when there were teams) and the group records. Games played before teams were saved list each player with their team's score.
+
+With no connection, the page shows the personal bests saved on this device.
 
 ## Your own data
 

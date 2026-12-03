@@ -47,6 +47,9 @@ First public version, preparing for 0.1.0.
 - **Profiles belong to their devices.** Each device gets its own key; only the phone that made a profile (or one unlocked
   with its optional PIN) can play as it, change it, download it or delete it. A taken name is refused instead of shared.
   Owners joining from a second phone get their own seat back.
+- **Scores page:** starts with your own profiles (personal bests and latest room games), names games and quiz topics, lists
+  quiz results by team, shows only mini-games that have scores (plugins included) and labels each group record with its
+  group size and handicap setting.
 - Old name tags of people who left the lobby are cleared after three minutes.
 - The TV and phones keep working when one screen hits an error.
 - The keep-awake video fallback is no longer blocked by the content security policy.

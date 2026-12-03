@@ -402,7 +402,7 @@ class Room {
       let rank = 0;
       const results = ranked.map((p, i) => {
         if (i === 0 || p.score !== ranked[i - 1].score) rank = i;
-        return { profileId: p.profileId, name: p.name, band: p.level, score: p.score, rank };
+        return { profileId: p.profileId, name: p.name, band: p.level, score: p.score, rank, team: typeof g.teamName === 'function' ? g.teamName(p.id) : null };
       });
       history.recordGame({ gameId: this.gameId, roomCode: this.code, startedAt: g.startedAt || Date.now(), endedAt: Date.now(), settings: this.settings, results });
     } catch (err) {

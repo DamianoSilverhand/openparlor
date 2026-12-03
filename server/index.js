@@ -166,6 +166,19 @@ setInterval(() => {
   for (const [ip, hits] of roomHits) if (!hits.some((t) => now - t < 60000)) roomHits.delete(ip);
 }, 60000).unref();
 
+// A finished game for the scores page: the name of the game and what was chosen (the quiz topic), instead of ids. A game
+// that is no longer installed keeps its id.
+function named({ settings, ...g }) {
+  const def = GAMES[g.game];
+  let detail = '';
+  try {
+    if (def && typeof def.summary === 'function') detail = String(def.summary(settings) || '').slice(0, 60);
+  } catch (err) {
+    console.error(`[games] ${g.game}: summary() failed: ${err.message}`);
+  }
+  return { ...g, gameName: def ? def.name : g.game, detail };
+}
+
 async function handleRequest(req, res) {
   for (const [k, v] of Object.entries(SECURITY_HEADERS)) res.setHeader(k, v);
   let url;
@@ -231,7 +244,7 @@ async function handleRequest(req, res) {
       if (!profiles.isGameId(game)) return json(res, 400, { error: 'unknown game' });
       return json(res, 200, { game, entries: profiles.leaderboard(game, url.searchParams.get('limit')) });
     }
-    if (pathname === '/api/history' && req.method === 'GET') return json(res, 200, { games: history.recent(url.searchParams.get('limit')) });
+    if (pathname === '/api/history' && req.method === 'GET') return json(res, 200, { games: history.recent(url.searchParams.get('limit')).map(named) });
     if (pathname === '/api/profiles/import' && req.method === 'POST') {
       const body = await readBody(req);
       if (body === null) return;
@@ -250,7 +263,7 @@ async function handleRequest(req, res) {
         res.setHeader('Content-Disposition', `attachment; filename="openparlor-${id}.json"`);
         return json(res, 200, profiles.exportProfile(id, key));
       }
-      if (req.method === 'GET' && what === 'history') return json(res, 200, { games: history.forProfile(id, url.searchParams.get('limit')) });
+      if (req.method === 'GET' && what === 'history') return json(res, 200, { games: history.forProfile(id, url.searchParams.get('limit')).map(named) });
       if (req.method === 'DELETE' && !what) {
         if (!mine) return json(res, 403, { error: 'This profile belongs to another device.' });
         return json(res, 200, { deleted: profiles.remove(id) });

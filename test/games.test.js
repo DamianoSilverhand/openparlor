@@ -28,3 +28,19 @@ for (const [id, settings] of GAMES) {
     assert.equal(games[0].results.length, 4);
   });
 }
+
+test('the history names the game, the quiz topic and the teams', async (t) => {
+  const s = await startServer({ TIME_SCALE: '0.02' });
+  t.after(() => s.stop());
+  await playGame(s, 'quiz', { settings: { rounds: 2, teams: 2, cats: 'music' } });
+  await playGame(s, 'quiz', { settings: { rounds: 2, teams: 'solo', cats: 'mix' } });
+  const [solo, teams] = (await (await fetch(`${s.base}/api/history`)).json()).games;
+  assert.equal(teams.gameName, 'Quiz Show');
+  assert.equal(teams.detail, 'Music');
+  assert.equal(teams.teams.length, 2);
+  assert.deepEqual(teams.teams.flatMap((x) => x.members).sort(), teams.results.map((r) => r.name).sort(), 'everyone is on one team');
+  for (const x of teams.teams) for (const r of teams.results.filter((y) => y.team === x.name)) assert.equal(r.score, x.score);
+  assert.equal(teams.settings, undefined, 'the raw settings stay on the server');
+  assert.equal(solo.teams, null, 'everyone for themselves');
+  assert.equal(solo.detail, '', 'a mix has no single topic');
+});

@@ -1,7 +1,7 @@
 // Finished room games and each player's result, kept in the database.
 const { getDb } = require('./db');
 
-// results: [{ profileId, name, band, score, rank }]
+// results: [{ profileId, name, band, score, rank, team }]. team is the team's name in a team game, otherwise empty.
 function recordGame({ gameId, roomCode, startedAt, endedAt, settings, results }) {
   const db = getDb();
   return db.transaction(() => {
@@ -13,23 +13,50 @@ function recordGame({ gameId, roomCode, startedAt, endedAt, settings, results })
     for (const r of results.slice(0, 500)) {
       // A profile that was deleted in the meantime is stored without a link.
       const pid = r.profileId && db.get('SELECT 1 AS x FROM profiles WHERE id = ?', r.profileId) ? r.profileId : null;
-      db.run('INSERT INTO game_results (game_ref, profile_id, name, band, score, rank) VALUES (?, ?, ?, ?, ?, ?)', ref, pid, String(r.name).slice(0, 14), r.band || null, Math.round(r.score) || 0, r.rank);
+      db.run('INSERT INTO game_results (game_ref, profile_id, name, band, score, rank, team) VALUES (?, ?, ?, ?, ?, ?, ?)', ref, pid, String(r.name).slice(0, 14), r.band || null, Math.round(r.score) || 0, r.rank, r.team ? String(r.team).slice(0, 40) : null);
     }
     return ref;
   });
 }
 
+// Everyone on a team has the team's score, so a team game is also given as one entry per team: [{ name, score, rank, members }].
+// Someone who was never put on a team (they dropped out before it started) is left out. null when there were no teams.
+function byTeam(results) {
+  if (!results.some((r) => r.team)) return null;
+  const teams = new Map();
+  for (const r of results) {
+    if (!r.team) continue;
+    if (!teams.has(r.team)) teams.set(r.team, { name: r.team, score: r.score, members: [] });
+    teams.get(r.team).members.push(r.name);
+  }
+  const list = [...teams.values()].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+  return list.map((t) => ({ ...t, rank: list.findIndex((x) => x.score === t.score) }));
+}
+
+const parse = (json) => {
+  try {
+    return JSON.parse(json) || {};
+  } catch {
+    return {};
+  }
+};
+
 function withResults(games) {
   const db = getDb();
-  return games.map((g) => ({
-    id: g.id,
-    game: g.game_id,
-    roomCode: g.room_code,
-    startedAt: g.started_at,
-    endedAt: g.ended_at,
-    players: g.player_count,
-    results: db.all('SELECT profile_id AS profileId, name, band, score, rank FROM game_results WHERE game_ref = ? ORDER BY rank, name', g.id).map((r) => ({ ...r })),
-  }));
+  return games.map((g) => {
+    const results = db.all('SELECT profile_id AS profileId, name, band, score, rank, team FROM game_results WHERE game_ref = ? ORDER BY rank, name', g.id).map((r) => ({ ...r }));
+    return {
+      id: g.id,
+      game: g.game_id,
+      roomCode: g.room_code,
+      startedAt: g.started_at,
+      endedAt: g.ended_at,
+      players: g.player_count,
+      settings: parse(g.settings),
+      results,
+      teams: byTeam(results),
+    };
+  });
 }
 
 function recent(limit = 20) {
